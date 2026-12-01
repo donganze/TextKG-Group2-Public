@@ -43,7 +43,7 @@
 │   ├── tf3_cnki_keyword_trend.ipynb
 │   ├── 论文阅读总结_LongLiveTheScientists.pptx
 │   ├── fig1~fig4*.png         # 主题趋势四张成品图
-│   └── *.txt / *.xlsx         # 文本、词表与示例数据（运行依赖）
+│   └── *.txt / *.xlsx         # 文本、词表与 CNKI 导出数据（运行依赖）
 ├── 第3讲-词云与可视化/         # 已提交
 │   ├── README.md
 │   ├── wordcloud_huangxuhua.ipynb
