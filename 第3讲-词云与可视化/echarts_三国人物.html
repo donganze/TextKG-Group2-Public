@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>第3讲 作业② · ECharts 四图：《三国演义》的人物关系</title>
+<script src="./echarts.min.js"></script>
+<style>
+  :root { --ink:#1A2230; --muted:#6B7789; --line:#E3E8F0; --bg:#F5F7FA; --accent:#1E4FA8; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:34px 40px 46px; background:var(--bg); color:var(--ink);
+         font-family:"Microsoft YaHei","PingFang SC",-apple-system,"Segoe UI",sans-serif; }
+  header, .grid, footer { max-width:1180px; margin-left:auto; margin-right:auto; }
+  h1 { font-size:25px; margin:0 0 8px; }
+  .sub { color:var(--muted); font-size:13.5px; line-height:1.9; margin-bottom:20px; }
+  .sub b { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 18px 10px;
+          box-shadow:0 1px 2px rgba(26,34,48,.04); }
+  .card.wide { grid-column:span 2; }
+  .card h2 { font-size:15px; margin:0 0 4px; }
+  .tag { display:inline-block; font-size:11px; color:#fff; background:var(--accent);
+         border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:2px; }
+  .note { font-size:12.5px; color:var(--muted); line-height:1.85; margin:2px 0 8px; }
+  #c1 { height:520px; } #c2,#c3 { height:350px; } #c4 { height:420px; }
+  footer { margin-top:18px; color:var(--muted); font-size:12px; line-height:1.9; }
+</style>
+</head>
+<body>
+<header>
+  <h1>《三国演义》的人物关系：四个视角</h1>
+  <div class="sub">
+    底本为全本一百二十回，人名按「本名 + 字 + 别称」合并统计（如關羽／關公／雲長），
+    共 <b id="m-node"></b> 位人物、<b id="m-ch"></b> 回正文。
+    四张图分别回答：谁与谁同场、谁在哪一段占戏、谁的戏最多、谁在什么时候在场。
+  </div>
+</header>
+
+<div class="grid">
+  <div class="card wide">
+    <h2><span class="tag">关系图</span>同回共现网络</h2>
+    <div class="note">节点＝人物，大小＝出场回数；连线＝两人出现在同一回，粗细＝同回次数（≥<span id="m-edge"></span> 次才画）。颜色按阵营分。
+      注意：这是「同一回里都出现过」的弱关系，不等于两人见过面。</div>
+    <div id="c1"></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag">折线</span>六位主线人物的戏份推移</h2>
+    <div class="note">每 10 回为一段，统计该段内有几回出现此人。看的是“接力”：谁在前段占场，谁在后段接棒。</div>
+    <div id="c2"></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag">柱状</span>十三人总出场回数</h2>
+    <div class="note">按出场回数降序，颜色同阵营。曹操在一百二十回里出现 <b id="m-cao"></b> 回，是全书第一。</div>
+    <div id="c3"></div>
+  </div>
+
+  <div class="card wide">
+    <h2><span class="tag">区间条</span>每个人物的活跃区间</h2>
+    <div class="note">左端＝首次登场，右端＝最后一次出场，条长＝在场跨度。看不到条的位置，就看不出「谁中途退场、谁后段才来」。</div>
+    <div id="c4"></div>
+  </div>
+</div>
+
+<footer>
+  图由 Apache ECharts 5 绘制；人名合并规则与统计口径见本目录 README 第三节。<br>
+  同回共现只是「同处一回」，不代表直接互动；若要测互动，需要按段落做共现或抽对话关系。
+</footer>
+
+<script>
+const D = {"meta": {"chapters": 120, "nodes": 13, "edges": 71, "minEdge": 3}, "graph": {"categories": [{"name": "蜀", "itemStyle": {"color": "#2E8B57"}}, {"name": "魏", "itemStyle": {"color": "#1E4FA8"}}, {"name": "吳", "itemStyle": {"color": "#C0392B"}}, {"name": "群雄", "itemStyle": {"color": "#8E6C8A"}}], "nodes": [{"name": "曹操", "value": 86, "symbolSize": 58.0, "category": "魏", "label": {"show": true}}, {"name": "劉備", "value": 77, "symbolSize": 54.276015157675424, "category": "蜀", "label": {"show": true}}, {"name": "諸葛亮", "value": 71, "symbolSize": 51.745101230599666, "category": "蜀", "label": {"show": true}}, {"name": "關羽", "value": 60, "symbolSize": 46.989437903111444, "category": "蜀", "label": {"show": true}}, {"name": "孫權", "value": 56, "symbolSize": 45.217946865990044, "category": "吳", "label": {"show": true}}, {"name": "張飛", "value": 49, "symbolSize": 42.05503271778872, "category": "蜀", "label": {"show": true}}, {"name": "趙雲", "value": 49, "symbolSize": 42.05503271778872, "category": "蜀", "label": {"show": true}}, {"name": "司馬懿", "value": 29, "symbolSize": 32.440483923142594, "category": "魏", "label": {"show": true}}, {"name": "呂布", "value": 28, "symbolSize": 31.930002105673804, "category": "群雄", "label": {"show": false}}, {"name": "馬超", "value": 21, "symbolSize": 28.243914275288823, "category": "蜀", "label": {"show": false}}, {"name": "周瑜", "value": 20, "symbolSize": 27.698654492143593, "category": "吳", "label": {"show": false}}, {"name": "黃忠", "value": 16, "symbolSize": 25.45908396341397, "category": "蜀", "label": {"show": false}}, {"name": "龐統", "value": 10, "symbolSize": 21.867810940399046, "category": "蜀", "label": {"show": false}}], "links": [{"source": "劉備", "target": "張飛", "value": 48, "lineStyle": {"width": 5.6, "opacity": 0.6228571428571429}}, {"source": "劉備", "target": "曹操", "value": 72, "lineStyle": {"width": 8.0, "opacity": 0.7085714285714286}}, {"source": "劉備", "target": "關羽", "value": 53, "lineStyle": {"width": 6.1, "opacity": 0.6585714285714286}}, {"source": "張飛", "target": "曹操", "value": 44, "lineStyle": {"width": 5.2, "opacity": 0.5942857142857143}}, {"source": "張飛", "target": "關羽", "value": 40, "lineStyle": {"width": 4.8, "opacity": 0.5657142857142857}}, {"source": "曹操", "target": "關羽", "value": 53, "lineStyle": {"width": 6.1, "opacity": 0.6585714285714286}}, {"source": "呂布", "target": "曹操", "value": 25, "lineStyle": {"width": 3.3, "opacity": 0.45857142857142863}}, {"source": "劉備", "target": "呂布", "value": 21, "lineStyle": {"width": 2.9000000000000004, "opacity": 0.43000000000000005}}, {"source": "呂布", "target": "張飛", "value": 14, "lineStyle": {"width": 2.2, "opacity": 0.38}}, {"source": "呂布", "target": "關羽", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "劉備", "target": "孫權", "value": 42, "lineStyle": {"width": 5.0, "opacity": 0.5800000000000001}}, {"source": "劉備", "target": "趙雲", "value": 36, "lineStyle": {"width": 4.4, "opacity": 0.5371428571428571}}, {"source": "孫權", "target": "張飛", "value": 25, "lineStyle": {"width": 3.3, "opacity": 0.45857142857142863}}, {"source": "孫權", "target": "趙雲", "value": 30, "lineStyle": {"width": 3.8, "opacity": 0.49428571428571433}}, {"source": "孫權", "target": "關羽", "value": 34, "lineStyle": {"width": 4.2, "opacity": 0.5228571428571429}}, {"source": "張飛", "target": "趙雲", "value": 31, "lineStyle": {"width": 3.9000000000000004, "opacity": 0.5014285714285714}}, {"source": "趙雲", "target": "關羽", "value": 32, "lineStyle": {"width": 4.0, "opacity": 0.5085714285714286}}, {"source": "曹操", "target": "馬超", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "呂布", "target": "趙雲", "value": 8, "lineStyle": {"width": 1.6, "opacity": 0.3371428571428572}}, {"source": "曹操", "target": "趙雲", "value": 36, "lineStyle": {"width": 4.4, "opacity": 0.5371428571428571}}, {"source": "劉備", "target": "周瑜", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "呂布", "target": "周瑜", "value": 4, "lineStyle": {"width": 1.2000000000000002, "opacity": 0.3085714285714286}}, {"source": "呂布", "target": "孫權", "value": 7, "lineStyle": {"width": 1.5, "opacity": 0.33}}, {"source": "周瑜", "target": "孫權", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "周瑜", "target": "張飛", "value": 12, "lineStyle": {"width": 2.0, "opacity": 0.36571428571428577}}, {"source": "周瑜", "target": "曹操", "value": 19, "lineStyle": {"width": 2.7, "opacity": 0.4157142857142857}}, {"source": "孫權", "target": "曹操", "value": 41, "lineStyle": {"width": 4.8999999999999995, "opacity": 0.572857142857143}}, {"source": "劉備", "target": "龐統", "value": 10, "lineStyle": {"width": 1.8, "opacity": 0.3514285714285714}}, {"source": "張飛", "target": "龐統", "value": 7, "lineStyle": {"width": 1.5, "opacity": 0.33}}, {"source": "曹操", "target": "龐統", "value": 10, "lineStyle": {"width": 1.8, "opacity": 0.3514285714285714}}, {"source": "趙雲", "target": "龐統", "value": 7, "lineStyle": {"width": 1.5, "opacity": 0.33}}, {"source": "關羽", "target": "龐統", "value": 5, "lineStyle": {"width": 1.3, "opacity": 0.3157142857142857}}, {"source": "劉備", "target": "諸葛亮", "value": 44, "lineStyle": {"width": 5.2, "opacity": 0.5942857142857143}}, {"source": "張飛", "target": "諸葛亮", "value": 28, "lineStyle": {"width": 3.5999999999999996, "opacity": 0.48000000000000004}}, {"source": "曹操", "target": "諸葛亮", "value": 47, "lineStyle": {"width": 5.5, "opacity": 0.6157142857142857}}, {"source": "諸葛亮", "target": "趙雲", "value": 41, "lineStyle": {"width": 4.8999999999999995, "opacity": 0.572857142857143}}, {"source": "諸葛亮", "target": "關羽", "value": 33, "lineStyle": {"width": 4.1, "opacity": 0.5157142857142858}}, {"source": "諸葛亮", "target": "龐統", "value": 8, "lineStyle": {"width": 1.6, "opacity": 0.3371428571428572}}, {"source": "孫權", "target": "諸葛亮", "value": 45, "lineStyle": {"width": 5.3, "opacity": 0.6014285714285714}}, {"source": "周瑜", "target": "諸葛亮", "value": 16, "lineStyle": {"width": 2.4000000000000004, "opacity": 0.3942857142857143}}, {"source": "周瑜", "target": "關羽", "value": 12, "lineStyle": {"width": 2.0, "opacity": 0.36571428571428577}}, {"source": "劉備", "target": "司馬懿", "value": 10, "lineStyle": {"width": 1.8, "opacity": 0.3514285714285714}}, {"source": "司馬懿", "target": "周瑜", "value": 3, "lineStyle": {"width": 1.1, "opacity": 0.30142857142857143}}, {"source": "司馬懿", "target": "孫權", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "司馬懿", "target": "張飛", "value": 6, "lineStyle": {"width": 1.4, "opacity": 0.3228571428571429}}, {"source": "司馬懿", "target": "曹操", "value": 13, "lineStyle": {"width": 2.1, "opacity": 0.3728571428571429}}, {"source": "司馬懿", "target": "諸葛亮", "value": 24, "lineStyle": {"width": 3.2, "opacity": 0.45142857142857146}}, {"source": "司馬懿", "target": "趙雲", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "司馬懿", "target": "關羽", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "周瑜", "target": "趙雲", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "呂布", "target": "諸葛亮", "value": 8, "lineStyle": {"width": 1.6, "opacity": 0.3371428571428572}}, {"source": "周瑜", "target": "龐統", "value": 3, "lineStyle": {"width": 1.1, "opacity": 0.30142857142857143}}, {"source": "孫權", "target": "龐統", "value": 7, "lineStyle": {"width": 1.5, "opacity": 0.33}}, {"source": "劉備", "target": "黃忠", "value": 15, "lineStyle": {"width": 2.3, "opacity": 0.3871428571428572}}, {"source": "周瑜", "target": "黃忠", "value": 3, "lineStyle": {"width": 1.1, "opacity": 0.30142857142857143}}, {"source": "孫權", "target": "黃忠", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "張飛", "target": "黃忠", "value": 12, "lineStyle": {"width": 2.0, "opacity": 0.36571428571428577}}, {"source": "諸葛亮", "target": "黃忠", "value": 15, "lineStyle": {"width": 2.3, "opacity": 0.3871428571428572}}, {"source": "趙雲", "target": "黃忠", "value": 13, "lineStyle": {"width": 2.1, "opacity": 0.3728571428571429}}, {"source": "關羽", "target": "黃忠", "value": 10, "lineStyle": {"width": 1.8, "opacity": 0.3514285714285714}}, {"source": "曹操", "target": "黃忠", "value": 14, "lineStyle": {"width": 2.2, "opacity": 0.38}}, {"source": "劉備", "target": "馬超", "value": 15, "lineStyle": {"width": 2.3, "opacity": 0.3871428571428572}}, {"source": "孫權", "target": "馬超", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "張飛", "target": "馬超", "value": 11, "lineStyle": {"width": 1.9000000000000001, "opacity": 0.3585714285714286}}, {"source": "諸葛亮", "target": "馬超", "value": 17, "lineStyle": {"width": 2.5, "opacity": 0.40142857142857147}}, {"source": "趙雲", "target": "馬超", "value": 14, "lineStyle": {"width": 2.2, "opacity": 0.38}}, {"source": "馬超", "target": "龐統", "value": 3, "lineStyle": {"width": 1.1, "opacity": 0.30142857142857143}}, {"source": "關羽", "target": "馬超", "value": 9, "lineStyle": {"width": 1.7000000000000002, "opacity": 0.3442857142857143}}, {"source": "馬超", "target": "黃忠", "value": 9, "lineStyle": {"width": 1.7000000000000002, "opacity": 0.3442857142857143}}, {"source": "黃忠", "target": "龐統", "value": 4, "lineStyle": {"width": 1.2000000000000002, "opacity": 0.3085714285714286}}, {"source": "司馬懿", "target": "馬超", "value": 6, "lineStyle": {"width": 1.4, "opacity": 0.3228571428571429}}]}, "trend": {"segs": ["1—10 回", "11—20 回", "21—30 回", "31—40 回", "41—50 回", "51—60 回", "61—70 回", "71—80 回", "81—90 回", "91—100 回", "101—110 回", "111—120 回"], "series": [{"name": "劉備", "data": [5, 10, 8, 10, 9, 9, 10, 8, 5, 0, 1, 2]}, {"name": "曹操", "data": [7, 10, 10, 10, 10, 9, 10, 10, 3, 3, 1, 3]}, {"name": "孫權", "data": [1, 1, 1, 6, 7, 8, 7, 7, 8, 2, 6, 2]}, {"name": "諸葛亮", "data": [0, 0, 0, 5, 9, 9, 8, 8, 9, 10, 7, 6]}, {"name": "關羽", "data": [4, 8, 7, 8, 6, 6, 4, 8, 5, 2, 1, 1]}, {"name": "司馬懿", "data": [0, 0, 0, 1, 0, 0, 2, 5, 2, 8, 10, 1]}]}, "bar": {"names": ["曹操", "劉備", "諸葛亮", "關羽", "孫權", "張飛", "趙雲", "司馬懿", "呂布", "馬超", "周瑜", "黃忠", "龐統"], "values": [86, 77, 71, 60, 56, 49, 49, 29, 28, 21, 20, 16, 10], "colors": ["#1E4FA8", "#2E8B57", "#2E8B57", "#2E8B57", "#C0392B", "#2E8B57", "#2E8B57", "#1E4FA8", "#8E6C8A", "#2E8B57", "#C0392B", "#2E8B57", "#2E8B57"]}, "span": {"names": ["關羽", "劉備", "張飛", "曹操", "呂布", "趙雲", "孫權", "馬超", "周瑜", "龐統", "諸葛亮", "司馬懿", "黃忠"], "starts": [0, 0, 0, 0, 2, 6, 6, 9, 14, 34, 35, 38, 52], "lens": [118, 120, 99, 120, 95, 104, 114, 83, 63, 31, 85, 81, 39], "colors": ["#2E8B57", "#2E8B57", "#2E8B57", "#1E4FA8", "#8E6C8A", "#2E8B57", "#C0392B", "#2E8B57", "#C0392B", "#2E8B57", "#2E8B57", "#1E4FA8", "#2E8B57"], "pairs": ["第 1 回 → 第 118 回（118 回在场）", "第 1 回 → 第 120 回（120 回在场）", "第 1 回 → 第 99 回（99 回在场）", "第 1 回 → 第 120 回（120 回在场）", "第 3 回 → 第 97 回（95 回在场）", "第 7 回 → 第 110 回（104 回在场）", "第 7 回 → 第 120 回（114 回在场）", "第 10 回 → 第 92 回（83 回在场）", "第 15 回 → 第 77 回（63 回在场）", "第 35 回 → 第 65 回（31 回在场）", "第 36 回 → 第 120 回（85 回在场）", "第 39 回 → 第 119 回（81 回在场）", "第 53 回 → 第 91 回（39 回在场）"]}};
+document.getElementById('m-node').textContent = D.meta.nodes;
+document.getElementById('m-ch').textContent = D.meta.chapters;
+document.getElementById('m-edge').textContent = D.meta.minEdge;
+document.getElementById('m-cao').textContent = D.bar.values[D.bar.names.indexOf('曹操')];
+
+const FONT = { textStyle:{ fontFamily:'Microsoft YaHei, PingFang SC, sans-serif' } };
+function mk(id, opt){ const c = echarts.init(document.getElementById(id));
+  c.setOption(Object.assign({}, FONT, opt)); addEventListener('resize', ()=>c.resize()); }
+
+/* 1 关系图 */
+mk('c1', {
+  tooltip:{ formatter:p => p.dataType==='edge'
+      ? `${p.data.source} — ${p.data.target}：同回 ${p.data.value} 次`
+      : `${p.name}：出场 ${p.value} 回` },
+  legend:[{ data:['蜀','魏','吳','群雄'], top:2, left:'center', icon:'circle',
+            itemWidth:9, itemHeight:9, textStyle:{fontSize:12} }],
+  series:[{
+    type:'graph', layout:'force', roam:true, draggable:true,
+    data:D.graph.nodes, links:D.graph.links, categories:D.graph.categories,
+    force:{ repulsion:1100, edgeLength:[150,260], gravity:0.045, friction:0.2 },
+    label:{ position:'right', fontSize:12.5, color:'#1A2230', fontWeight:'bold',
+            textBorderColor:'#fff', textBorderWidth:3 },
+    labelLayout:{ hideOverlap:true },
+    emphasis:{ focus:'adjacency', lineStyle:{ width:5, opacity:0.95 } },
+    lineStyle:{ curveness:0.1, color:'source' }
+  }]
+});
+
+/* 2 折线 */
+mk('c2', {
+  tooltip:{ trigger:'axis' },
+  legend:{ top:0, icon:'roundRect', itemWidth:14, itemHeight:8, textStyle:{fontSize:11.5} },
+  grid:{ left:42, right:20, top:48, bottom:36 },
+  xAxis:{ type:'category', data:D.trend.segs, axisLine:{lineStyle:{color:'#C9D2DF'}},
+          axisLabel:{color:'#6B7789', fontSize:10.5, rotate:30}, axisTick:{show:false} },
+  yAxis:{ type:'value', name:'出场回数', nameTextStyle:{color:'#6B7789',fontSize:11},
+          splitLine:{lineStyle:{color:'#EDF1F6'}}, axisLabel:{color:'#6B7789'} },
+  series:D.trend.series.map(s=>({ name:s.name, type:'line', data:s.data,
+    smooth:true, symbolSize:5, lineStyle:{width:2.4}, emphasis:{focus:'series'} }))
+});
+
+/* 3 柱状 */
+mk('c3', {
+  tooltip:{ trigger:'axis', axisPointer:{type:'shadow'},
+            formatter:p=>`${p[0].name}：${p[0].value} 回` },
+  grid:{ left:52, right:22, top:24, bottom:64 },
+  xAxis:{ type:'category', data:D.bar.names, axisLine:{lineStyle:{color:'#C9D2DF'}},
+          axisLabel:{color:'#4A5568', fontSize:11, interval:0, rotate:42}, axisTick:{show:false} },
+  yAxis:{ type:'value', splitLine:{lineStyle:{color:'#EDF1F6'}}, axisLabel:{color:'#6B7789'} },
+  series:[{ type:'bar', data:D.bar.values.map((v,i)=>({ value:v, itemStyle:{ color:D.bar.colors[i], borderRadius:[4,4,0,0] } })),
+            barWidth:'54%', label:{ show:true, position:'top', fontSize:11, color:'#4A5568' } }]
+});
+
+/* 4 活跃区间：透明起点 + 实色长度，叠成甘特条 */
+mk('c4', {
+  tooltip:{ trigger:'axis', formatter:p=> D.span.pairs[p[0].dataIndex] },
+  grid:{ left:68, right:92, top:22, bottom:44 },
+  xAxis:{ type:'value', min:0, max:D.meta.chapters, name:'回目', nameTextStyle:{color:'#6B7789',fontSize:11},
+          splitLine:{lineStyle:{color:'#EDF1F6'}}, axisLabel:{color:'#6B7789'} },
+  yAxis:{ type:'category', data:D.span.names, inverse:true,
+          axisLine:{lineStyle:{color:'#C9D2DF'}}, axisTick:{show:false},
+          axisLabel:{color:'#1A2230', fontSize:12} },
+  series:[
+    { type:'bar', stack:'s', silent:true, barWidth:'56%',
+      itemStyle:{ color:'transparent' }, data:D.span.starts },
+    { type:'bar', stack:'s', barWidth:'56%',
+      data:D.span.lens.map((v,i)=>({ value:v, itemStyle:{ color:D.span.colors[i], borderRadius:3 } })),
+      label:{ show:true, position:'right', fontSize:10.5, color:'#6B7789',
+              formatter:p=>D.span.pairs[p.dataIndex].match(/\d+ 回在场/)[0] } }
+  ]
+});
+</script>
+</body>
+</html>

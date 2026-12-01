@@ -50,6 +50,9 @@
 │   ├── wordcloud_cn.ipynb
 │   ├── 黄旭华词云_高清矩形版.png
 │   ├── 黄旭华词云_头像剪影版.png
+│   ├── echarts_三国人物.html   # 作业② ECharts 四图（含关系图）
+│   ├── echarts_四图总览.png
+│   ├── 三国人物网络_共现.net/.gml  # 作业③ 供 VOSviewer/Gephi 打开
 │   └── *.txt / *.jpg           # 文本与遮罩图（运行依赖）
 └── 第4讲-情感分析/             # 已提交
     ├── README.md
