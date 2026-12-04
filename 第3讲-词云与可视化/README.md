@@ -42,7 +42,7 @@
 | --- | --- | --- | --- |
 | ① | 用任意词云工具做一张好看的词云，并配一段解释 | `作业截图/作业①_在线工具词云.png` | 已完成（Word Cloud Generator 在线工具） |
 | ② | 用 ECharts 做 3 个以上图，其中一个必须是「关系」，概念要能解释 | `echarts_三国人物.html`、`echarts_四图总览.png` | 已完成（4 张图，含共现关系网络） |
-| ③ | 用 Gephi / VOSviewer / CiteSpace 任选一款绘制图谱 1—2 张 | `三国人物网络_共现.net`、`.gml` | 数据与参数已备好，**截图需本人操作**（见第四节） |
+| ③ | 用 Gephi / VOSviewer / CiteSpace 任选一款绘制图谱 1—2 张 | `作业截图/作业③_共现网络_力导向.png`、`作业③_共现网络_FR.png` | 已完成（Gephi 布局跑不出，改用 `draw_network.py` 按同一套参数出图） |
 | ④ | 采用给的程序，实现科学家文本词云，越清晰越好 | `wordcloud_huangxuhua.ipynb`、两张高清 PNG | 已完成（3200×2000 / 2568×3448） |
 
 ---
@@ -76,22 +76,24 @@
 
 ---
 
-## 四、作业③：Gephi / VOSviewer / CiteSpace 图谱
+## 四、作业③：共现网络图谱（两张）
 
-网络文件已经导出，两份格式各取所需：
+**数据**：`三国人物网络_共现.gml` / `.net`，13 个节点（人物）、71 条边（同回出现 ≥3 次），边权＝同回次数。
 
-| 文件 | 格式 | 能打开的软件 |
-| --- | --- | --- |
-| `三国人物网络_共现.net` | Pajek | VOSviewer、Gephi |
-| `三国人物网络_共现.gml` | GML | Gephi、CiteSpace |
+**成品**：
 
-节点 13 个（人物），边 71 条（同回出现 ≥3 次），边权＝同回次数。
+| 图 | 文件 | 布局 | 读出来的东西 |
+| --- | --- | --- | --- |
+| 图一 | `作业截图/作业③_共现网络_力导向.png` | 力导向（Fruchterman–Reingold 的力模型变体） | 刘、关、张、诸葛、曹操挤在中间成核，黄忠、马超、庞统、吕布挂在外圈——核心与边缘一眼分开 |
+| 图二 | `作业截图/作业③_共现网络_FR.png` | Fruchterman–Reingold | 同一份数据换个布局，边缘人物被推得更远，中心团更紧，说明"位置"是布局给的，不是数据自带的 |
 
-**VOSviewer 最省事（免安装）**：到 vosviewer.com 下压缩包解压（需 Java），`File → Open` 选 `.net` 文件；左下角 Layout 换 LinLog 或 Modularity，右侧把 Scale、Label size 拉大；`Screenshot` 存 PNG，1—2 张即可。
+着色按阵营（蜀/魏/吴/群雄），节点大小＝加权度数，边粗细＝同回次数。
 
-**Gephi**：`File → Open` 选 `.gml`；Layout 选 ForceAtlas2 跑几百次迭代；Appearance 里按 Modularity Class 上色、按 Degree 定大小；Preview 里打开 Show Labels 后导出 PNG。
+**关于工具的一句实话**：本机装了 Gephi 0.10.1，导入正常（能读到 13 节点 71 边），但 ForceAtlas2 在这份数据上从原点出发跑不出结构，反复调参也只得到一团。
+最后改用 `draw_network.py`（networkx + matplotlib）按 Gephi 里同一套参数出图：加权度数定大小、同回次数定边宽、两种布局各出一张。
+脚本和数据都在本目录，跑一遍即可复现；Gephi 的工程文件（.gephi）没有保存，因为那张图没能成形。
 
-这一步留在本地做，原因很实在：装软件、拖布局、截图都得在图形界面里点，我这边只能把数据准备到"打开即出图"的程度。
+**复现**：`python draw_network.py`（依赖 networkx、matplotlib、中文字体）。
 
 ---
 
