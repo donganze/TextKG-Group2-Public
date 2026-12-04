@@ -55,9 +55,17 @@
 ## 三、知识图谱工具（4 项）
 
 ### ① 平台检索截图
-**这项没做完**。课件里给的平台（大词林、CN-DBpedia 等）在本机要么 502、要么跳转；
-能打开的古籍文献知识图谱网（cnkgraph.com）检索页需要微信扫码登录，
-无头浏览器只能截到二维码页，没有检索结果。需要手动扫码登录后补一张截图。
+`作业截图/作业①_平台检索_DBpedia.png`。在 **DBpedia**（https://dbpedia.org/page/Su_Shi）检索「苏轼」，
+页面上能看到：
+
+- 实体类型（`An Entity of Type: animal`，DBpedia 的类型映射比较粗，这是它常被吐槽的地方）；
+- 中文摘要（中國宋朝文學家、政治家、藝術家）；
+- 一列属性—值三元组：`dbo:description`、`dbo:thumbnail`、`dbo:wikiPageExternalLink`、
+  `dbo:wikiPageWikiLink`（指向 Economy_of_the_Song_Dynasty、Imperial_examinations 等）。
+
+选 DBpedia 的原因：课件列的大词林（bigcilin.com）已返回 502，CN-DBpedia 能打开但检索一律
+「Not Found」，cnkgraph 检索要微信扫码。DBpedia 免登录、页面上就是标准三元组，
+正好可以和 ② 里自己画的图对照着看。
 
 ### ② 白板建模
 `01_白板建模_人物关系.png`。先手画清「谁跟谁、什么关系、关系叫什么」，再谈工具实现。
