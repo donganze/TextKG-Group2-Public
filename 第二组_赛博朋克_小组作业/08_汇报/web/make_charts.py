@@ -94,3 +94,39 @@ ax.grid(axis="y", alpha=0.25, ls="--")
 ax.legend(frameon=False)
 ax.set_title("提到谁，均分就不一样（S1 加分，S2 提 D 反而更低）", fontsize=13)
 save(fig, "chart-cross.png")
+
+
+# 5 弹幕负向
+import csv as _csv
+dan = list(_csv.DictReader((BASE / "06_分析结果" / "弹幕统计.csv").open(encoding="utf-8-sig")))
+fig, ax = plt.subplots(figsize=(8, 4.2))
+labels = [r["季"] for r in dan]
+vals = [float(r["负向每千条"]) for r in dan]
+bars = ax.bar(labels, vals, 0.45, color=[BLUE, RED])
+for b, v in zip(bars, vals):
+    ax.text(b.get_x() + b.get_width() / 2, v + 0.6, f"{v}", ha="center", fontsize=13)
+ax.set_ylim(0, 30)
+ax.set_ylabel("负向词 / 千条")
+ax.grid(axis="y", alpha=0.25, ls="--")
+ax.set_title("弹幕负向词密度：13.2 → 25.1", fontsize=13)
+save(fig, "chart-danmaku.png")
+
+# 6 长评主题词（Top10 两季对比）
+lr = list(_csv.DictReader((BASE / "06_分析结果" / "长评主题词.csv").open(encoding="utf-8-sig")))
+from collections import OrderedDict
+top_words = []
+for r in lr:
+    if r["季"] == "S1" and r["词"] not in top_words:
+        top_words.append(r["词"])
+    if len(top_words) >= 10:
+        break
+m1 = {r["词"]: int(r["次数"]) for r in lr if r["季"] == "S1"}
+m2 = {r["词"]: int(r["次数"]) for r in lr if r["季"] == "S2"}
+fig, ax = plt.subplots(figsize=(8.4, 4.6))
+idx = range(len(top_words))
+ax.bar([i - 0.2 for i in idx], [m1.get(w, 0) for w in top_words], 0.4, color=BLUE, label="S1 长评")
+ax.bar([i + 0.2 for i in idx], [m2.get(w, 0) for w in top_words], 0.4, color=RED, label="S2 长评")
+ax.set_xticks(list(idx)); ax.set_xticklabels(top_words, fontsize=9)
+ax.grid(axis="y", alpha=0.25, ls="--"); ax.legend(frameon=False)
+ax.set_title("长评主题词（S1 前 10 词在两季的次数）", fontsize=12)
+save(fig, "chart-longreviews.png")
