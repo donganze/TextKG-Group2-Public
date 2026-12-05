@@ -1,167 +1,156 @@
 {
   "nodes": [
     {
-      "name": "大卫",
-      "kind": "人物",
-      "desc": "夜之城边缘行者，主角"
+      "name": "刘备",
+      "camp": "蜀",
+      "degree": 8
     },
     {
-      "name": "露西",
-      "kind": "人物",
-      "desc": "网络黑客，大卫的恋人"
+      "name": "关羽",
+      "camp": "蜀",
+      "degree": 2
     },
     {
-      "name": "曼恩",
-      "kind": "人物",
-      "desc": "边缘行者小队队长"
+      "name": "张飞",
+      "camp": "蜀",
+      "degree": 2
     },
     {
-      "name": "多莉欧",
-      "kind": "人物",
-      "desc": "曼恩的搭档与恋人"
+      "name": "诸葛亮",
+      "camp": "蜀",
+      "degree": 4
     },
     {
-      "name": "琦薇",
-      "kind": "人物",
-      "desc": "小队黑客，后出卖团队"
+      "name": "赵云",
+      "camp": "蜀",
+      "degree": 1
     },
     {
-      "name": "皮拉",
-      "kind": "人物",
-      "desc": "小队成员"
+      "name": "马超",
+      "camp": "蜀",
+      "degree": 1
     },
     {
-      "name": "丽贝卡",
-      "kind": "人物",
-      "desc": "小队枪手"
+      "name": "黄忠",
+      "camp": "蜀",
+      "degree": 1
     },
     {
-      "name": "法尔科",
-      "kind": "人物",
-      "desc": "小队司机"
+      "name": "曹操",
+      "camp": "魏",
+      "degree": 4
     },
     {
-      "name": "法拉第",
-      "kind": "人物",
-      "desc": "中间人，替荒坂办事"
+      "name": "司马懿",
+      "camp": "魏",
+      "degree": 2
     },
     {
-      "name": "葛洛丽亚",
-      "kind": "人物",
-      "desc": "大卫的母亲"
+      "name": "孙权",
+      "camp": "吴",
+      "degree": 2
     },
     {
-      "name": "荒坂",
-      "kind": "组织",
-      "desc": "巨型企业"
+      "name": "周瑜",
+      "camp": "吴",
+      "degree": 2
     },
     {
-      "name": "夜之城",
-      "kind": "地点",
-      "desc": "故事发生地"
+      "name": "董卓",
+      "camp": "群雄",
+      "degree": 2
     },
     {
-      "name": "月球",
-      "kind": "地点",
-      "desc": "露西的梦想之地"
+      "name": "吕布",
+      "camp": "群雄",
+      "degree": 3
     }
   ],
   "links": [
     {
-      "source": "大卫",
-      "target": "露西",
-      "rel": "恋人",
-      "weight": 3
+      "source": "刘备",
+      "target": "关羽",
+      "rel": "义兄弟"
     },
     {
-      "source": "大卫",
-      "target": "曼恩",
-      "rel": "师徒",
-      "weight": 3
+      "source": "刘备",
+      "target": "张飞",
+      "rel": "义兄弟"
     },
     {
-      "source": "大卫",
-      "target": "荒坂",
-      "rel": "对抗",
-      "weight": 3
+      "source": "刘备",
+      "target": "诸葛亮",
+      "rel": "三顾"
     },
     {
-      "source": "大卫",
-      "target": "夜之城",
-      "rel": "生活在",
-      "weight": 1
+      "source": "刘备",
+      "target": "赵云",
+      "rel": "部下"
     },
     {
-      "source": "露西",
-      "target": "荒坂",
-      "rel": "出身",
-      "weight": 2
+      "source": "刘备",
+      "target": "马超",
+      "rel": "部下"
     },
     {
-      "source": "露西",
-      "target": "月球",
-      "rel": "向往",
-      "weight": 2
+      "source": "刘备",
+      "target": "黄忠",
+      "rel": "部下"
     },
     {
-      "source": "曼恩",
-      "target": "多莉欧",
-      "rel": "恋人",
-      "weight": 2
+      "source": "关羽",
+      "target": "张飞",
+      "rel": "义兄弟"
     },
     {
-      "source": "曼恩",
-      "target": "琦薇",
-      "rel": "队长",
-      "weight": 2
+      "source": "诸葛亮",
+      "target": "刘备",
+      "rel": "辅佐"
     },
     {
-      "source": "曼恩",
-      "target": "皮拉",
-      "rel": "队长",
-      "weight": 1
+      "source": "诸葛亮",
+      "target": "孙权",
+      "rel": "联吴"
     },
     {
-      "source": "曼恩",
-      "target": "丽贝卡",
-      "rel": "队长",
-      "weight": 2
+      "source": "诸葛亮",
+      "target": "司马懿",
+      "rel": "北伐"
     },
     {
-      "source": "曼恩",
-      "target": "法尔科",
-      "rel": "队长",
-      "weight": 1
+      "source": "曹操",
+      "target": "刘备",
+      "rel": "敌对"
     },
     {
-      "source": "曼恩",
-      "target": "夜之城",
-      "rel": "生活在",
-      "weight": 1
+      "source": "曹操",
+      "target": "吕布",
+      "rel": "杀"
     },
     {
-      "source": "琦薇",
-      "target": "曼恩",
-      "rel": "出卖",
-      "weight": 3
+      "source": "曹操",
+      "target": "司马懿",
+      "rel": "部下"
     },
     {
-      "source": "法拉第",
-      "target": "琦薇",
-      "rel": "雇佣",
-      "weight": 2
+      "source": "孙权",
+      "target": "周瑜",
+      "rel": "部下"
     },
     {
-      "source": "法拉第",
-      "target": "荒坂",
-      "rel": "服务",
-      "weight": 2
+      "source": "周瑜",
+      "target": "曹操",
+      "rel": "火攻"
     },
     {
-      "source": "葛洛丽亚",
-      "target": "大卫",
-      "rel": "母子",
-      "weight": 3
+      "source": "董卓",
+      "target": "吕布",
+      "rel": "义父"
+    },
+    {
+      "source": "吕布",
+      "target": "董卓",
+      "rel": "弑"
     }
   ]
 }

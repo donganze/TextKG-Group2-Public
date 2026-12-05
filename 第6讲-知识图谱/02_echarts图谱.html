@@ -1,110 +1,55 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<title>《边缘行者》知识图谱与数据可视化 · ECharts</title>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>三国人物关系 · ECharts</title>
 <script src="echarts.min.js"></script>
 <style>
-  body { margin:0; background:#f6f8fb; font-family:"Microsoft YaHei",sans-serif; }
-  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:14px; }
-  .card { background:#fff; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,.06); }
-  .chart { width:100%; height:430px; }
-  h2 { font-size:15px; margin:10px 0 0 14px; color:#334; font-weight:600; }
-  p.sub { margin:2px 0 0 14px; font-size:12px; color:#8a94a6; }
-</style>
-</head>
-<body>
+ body{margin:0;background:#f6f8fb;font-family:"Microsoft YaHei",sans-serif}
+ .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px}
+ .card{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+ .chart{width:100%;height:420px}
+ h2{font-size:15px;margin:10px 0 0 14px;color:#334}
+ p.sub{margin:2px 0 0 14px;font-size:12px;color:#8a94a6}
+</style></head><body>
 <div class="grid">
-  <div class="card">
-    <h2>图一 · 《边缘行者》第一季人物关系图谱</h2>
-    <p class="sub">13 个实体、16 条关系，按「人物 / 组织 / 地点」三类着色</p>
-    <div id="g1" class="chart"></div>
-  </div>
-  <div class="card">
-    <h2>图二 · 两季每集台词量对比</h2>
-    <p class="sub">第二季集间波动更大（变异系数 0.11 → 0.20），多线并行让各集轻重不匀</p>
-    <div id="g2" class="chart"></div>
-  </div>
-  <div class="card">
-    <h2>图三 · 豆瓣短评星级分布</h2>
-    <p class="sub">五星由 48 条降到 6 条，二星由 14 条升到 34 条</p>
-    <div id="g3" class="chart"></div>
-  </div>
-  <div class="card">
-    <h2>图四 · 短评情感词构成</h2>
-    <p class="sub">负向词占比由 17.7% 升到 36.0%</p>
-    <div id="g4" class="chart"></div>
-  </div>
+ <div class="card"><h2>图一 · 三国人物关系（人工读出来的关系）</h2>
+  <p class="sub">13 人、17 条关系；颜色分阵营，大小按连接数</p><div id="g1" class="chart"></div></div>
+ <div class="card"><h2>图二 · 谁的关系最多</h2>
+  <p class="sub">按连接数排序，刘备 10 条居首</p><div id="g2" class="chart"></div></div>
+ <div class="card"><h2>图三 · 各阵营人数</h2>
+  <p class="sub">蜀 7、魏 2、吴 2、群雄 2</p><div id="g3" class="chart"></div></div>
+ <div class="card"><h2>图四 · 关系类型</h2>
+  <p class="sub">部下最多，其次义兄弟</p><div id="g4" class="chart"></div></div>
 </div>
 <script>
-const kgNodes = [{"name": "大卫", "category": 0, "value": "人物", "symbolSize": 46, "x": -37.05, "y": -21.450000000000003, "label": {"color": "#fff"}}, {"name": "露西", "category": 0, "value": "人物", "symbolSize": 46, "x": 13.649999999999999, "y": -31.200000000000003, "label": {"color": "#fff"}}, {"name": "曼恩", "category": 0, "value": "人物", "symbolSize": 46, "x": -23.4, "y": 29.25, "label": {"color": "#fff"}}, {"name": "多莉欧", "category": 0, "value": "人物", "symbolSize": 46, "x": -62.400000000000006, "y": 58.5, "label": {"color": "#fff"}}, {"name": "琦薇", "category": 0, "value": "人物", "symbolSize": 46, "x": 31.200000000000003, "y": 60.45, "label": {"color": "#fff"}}, {"name": "皮拉", "category": 0, "value": "人物", "symbolSize": 46, "x": 56.55, "y": 37.05, "label": {"color": "#fff"}}, {"name": "丽贝卡", "category": 0, "value": "人物", "symbolSize": 46, "x": 68.25, "y": -3.9000000000000004, "label": {"color": "#fff"}}, {"name": "法尔科", "category": 0, "value": "人物", "symbolSize": 46, "x": -85.80000000000001, "y": 11.7, "label": {"color": "#fff"}}, {"name": "法拉第", "category": 0, "value": "人物", "symbolSize": 46, "x": 44.849999999999994, "y": -44.849999999999994, "label": {"color": "#fff"}}, {"name": "葛洛丽亚", "category": 0, "value": "人物", "symbolSize": 46, "x": -76.05, "y": -39.0, "label": {"color": "#fff"}}, {"name": "荒坂", "category": 1, "value": "组织", "symbolSize": 54, "x": 0.0, "y": -76.05, "label": {"color": "#fff"}}, {"name": "夜之城", "category": 2, "value": "地点", "symbolSize": 54, "x": -5.85, "y": 83.85, "label": {"color": "#fff"}}, {"name": "月球", "category": 2, "value": "地点", "symbolSize": 54, "x": 83.85, "y": -33.15, "label": {"color": "#fff"}}];
-const kgLinks = [{"source": "大卫", "target": "露西", "value": "恋人", "label": {"show": true, "formatter": "恋人"}}, {"source": "大卫", "target": "曼恩", "value": "师徒", "label": {"show": true, "formatter": "师徒"}}, {"source": "大卫", "target": "荒坂", "value": "对抗", "label": {"show": true, "formatter": "对抗"}}, {"source": "大卫", "target": "夜之城", "value": "生活在", "label": {"show": true, "formatter": "生活在"}}, {"source": "露西", "target": "荒坂", "value": "出身", "label": {"show": true, "formatter": "出身"}}, {"source": "露西", "target": "月球", "value": "向往", "label": {"show": true, "formatter": "向往"}}, {"source": "曼恩", "target": "多莉欧", "value": "恋人", "label": {"show": true, "formatter": "恋人"}}, {"source": "曼恩", "target": "琦薇", "value": "队长", "label": {"show": true, "formatter": "队长"}}, {"source": "曼恩", "target": "皮拉", "value": "队长", "label": {"show": true, "formatter": "队长"}}, {"source": "曼恩", "target": "丽贝卡", "value": "队长", "label": {"show": true, "formatter": "队长"}}, {"source": "曼恩", "target": "法尔科", "value": "队长", "label": {"show": true, "formatter": "队长"}}, {"source": "曼恩", "target": "夜之城", "value": "生活在", "label": {"show": true, "formatter": "生活在"}}, {"source": "琦薇", "target": "曼恩", "value": "出卖", "label": {"show": true, "formatter": "出卖"}}, {"source": "法拉第", "target": "琦薇", "value": "雇佣", "label": {"show": true, "formatter": "雇佣"}}, {"source": "法拉第", "target": "荒坂", "value": "服务", "label": {"show": true, "formatter": "服务"}}, {"source": "葛洛丽亚", "target": "大卫", "value": "母子", "label": {"show": true, "formatter": "母子"}}];
-
+const N = [{"name": "刘备", "category": 0, "value": "蜀", "symbolSize": 98}, {"name": "关羽", "category": 0, "value": "蜀", "symbolSize": 50}, {"name": "张飞", "category": 0, "value": "蜀", "symbolSize": 50}, {"name": "诸葛亮", "category": 0, "value": "蜀", "symbolSize": 66}, {"name": "赵云", "category": 0, "value": "蜀", "symbolSize": 42}, {"name": "马超", "category": 0, "value": "蜀", "symbolSize": 42}, {"name": "黄忠", "category": 0, "value": "蜀", "symbolSize": 42}, {"name": "曹操", "category": 1, "value": "魏", "symbolSize": 66}, {"name": "司马懿", "category": 1, "value": "魏", "symbolSize": 50}, {"name": "孙权", "category": 2, "value": "吴", "symbolSize": 50}, {"name": "周瑜", "category": 2, "value": "吴", "symbolSize": 50}, {"name": "董卓", "category": 3, "value": "群雄", "symbolSize": 50}, {"name": "吕布", "category": 3, "value": "群雄", "symbolSize": 58}], L = [{"source": "刘备", "target": "关羽", "value": "义兄弟"}, {"source": "刘备", "target": "张飞", "value": "义兄弟"}, {"source": "刘备", "target": "诸葛亮", "value": "三顾"}, {"source": "刘备", "target": "赵云", "value": "部下"}, {"source": "刘备", "target": "马超", "value": "部下"}, {"source": "刘备", "target": "黄忠", "value": "部下"}, {"source": "关羽", "target": "张飞", "value": "义兄弟"}, {"source": "诸葛亮", "target": "刘备", "value": "辅佐"}, {"source": "诸葛亮", "target": "孙权", "value": "联吴"}, {"source": "诸葛亮", "target": "司马懿", "value": "北伐"}, {"source": "曹操", "target": "刘备", "value": "敌对"}, {"source": "曹操", "target": "吕布", "value": "杀"}, {"source": "曹操", "target": "司马懿", "value": "部下"}, {"source": "孙权", "target": "周瑜", "value": "部下"}, {"source": "周瑜", "target": "曹操", "value": "火攻"}, {"source": "董卓", "target": "吕布", "value": "义父"}, {"source": "吕布", "target": "董卓", "value": "弑"}];
 const g1 = echarts.init(document.getElementById('g1'));
 g1.setOption({
-  tooltip: {},
-  legend: [{ data: ["人物", "组织", "地点"], bottom: 6, itemWidth: 10 }],
-  series: [{
-    type: 'graph', layout: 'none', roam: true, draggable: true,
-    categories: [{"name": "人物"}, {"name": "组织"}, {"name": "地点"}],
-    symbolSize: 50,
-    label: { show: true, fontSize: 12, color: '#fff', fontWeight: 'bold' },
-    lineStyle: { color: '#aab4c4', width: 1.6, curveness: 0.12,
-                  label: { show: true, fontSize: 10, color: '#6b7687' } },
-    edgeLabel: { show: true, fontSize: 10, color: '#6b7687', formatter: p => p.data.value },
-    emphasis: { focus: 'adjacency', lineStyle: { width: 3 } },
-    data: kgNodes, links: kgLinks
-  }],
-  color: ['#5B8FF9', '#F6903D', '#5AD8A6']
-});
-
+ tooltip:{},
+ legend:[{data:["蜀", "魏", "吴", "群雄"],bottom:6,itemWidth:10}],
+ series:[{type:'graph',layout:'force',roam:true,label:{show:true,fontSize:12,color:'#fff',fontWeight:'bold'},
+  force:{repulsion:420,edgeLength:[80,150],gravity:0.1},
+  edgeLabel:{show:true,fontSize:10,color:'#6b7687',formatter:p=>p.data.value},
+  lineStyle:{color:'#aab4c4',width:1.5,curveness:0.1},
+  categories:[{name:'蜀'},{name:'魏'},{name:'吴'},{name:'群雄'}],
+  data:N, links:L}],
+ color:['#E8684A','#5B8FF9','#5AD8A6','#9270CA']});
 const g2 = echarts.init(document.getElementById('g2'));
 g2.setOption({
-  tooltip: { trigger: 'axis' },
-  legend: { data: ['第一季', '第二季'], bottom: 6 },
-  grid: { left: 55, right: 24, top: 40, bottom: 60 },
-  xAxis: { type: 'category', data: ["第1集", "第2集", "第3集", "第4集", "第5集", "第6集", "第7集", "第8集", "第9集", "第10集"], axisLabel: { fontSize: 10 } },
-  yAxis: { type: 'value', name: '台词字数', splitLine: { lineStyle: { color: '#eef1f6' } } },
-  series: [
-    { name: '第一季', type: 'line', smooth: true, symbolSize: 6, data: [2631, 2260, 2500, 2095, 2450, 2302, 3039, 2474, 2917, 2506],
-       lineStyle: { width: 2.5 }, itemStyle: { color: '#5B8FF9' } },
-    { name: '第二季', type: 'line', smooth: true, symbolSize: 6, data: [3023, 3051, 2524, 3881, 1980, 3050, 3810, 2507, 2614, 2422],
-       lineStyle: { width: 2.5 }, itemStyle: { color: '#F6903D' } }
-  ]
-});
-
+ grid:{left:60,right:30,top:20,bottom:30},
+ xAxis:{type:'value',name:'连接数',splitLine:{lineStyle:{color:'#eef1f6'}}},
+ yAxis:{type:'category',data:["赵云", "马超", "黄忠", "关羽", "张飞", "司马懿", "孙权", "周瑜", "董卓", "吕布", "诸葛亮", "曹操", "刘备"],axisLabel:{fontSize:11}},
+ series:[{type:'bar',data:[1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 4, 4, 8],itemStyle:{color:'#5B8FF9',borderRadius:[0,4,4,0]},barWidth:14}]});
 const g3 = echarts.init(document.getElementById('g3'));
 g3.setOption({
-  tooltip: { trigger: 'axis' },
-  legend: { data: ['第一季', '第二季'], bottom: 6 },
-  grid: { left: 55, right: 24, top: 40, bottom: 60 },
-  xAxis: { type: 'category', data: ['五星', '四星', '三星', '二星', '一星'] },
-  yAxis: { type: 'value', name: '条数', splitLine: { lineStyle: { color: '#eef1f6' } } },
-  series: [
-    { name: '第一季', type: 'bar', barWidth: 18, data: [48, 24, 27, 14, 6],
-       itemStyle: { color: '#5B8FF9', borderRadius: [4, 4, 0, 0] } },
-    { name: '第二季', type: 'bar', barWidth: 18, data: [6, 21, 47, 34, 11],
-       itemStyle: { color: '#F6903D', borderRadius: [4, 4, 0, 0] } }
-  ]
-});
-
+ grid:{left:50,right:30,top:30,bottom:30},
+ xAxis:{type:'category',data:["蜀", "魏", "吴", "群雄"]},
+ yAxis:{type:'value',name:'人数',splitLine:{lineStyle:{color:'#eef1f6'}}},
+ series:[{type:'bar',data:[7, 2, 2, 2],barWidth:40,
+   itemStyle:{color:p=>['#E8684A','#5B8FF9','#5AD8A6','#9270CA'][p.dataIndex],borderRadius:[4,4,0,0]},label:{show:true,position:'top'}}]});
 const g4 = echarts.init(document.getElementById('g4'));
 g4.setOption({
-  tooltip: { trigger: 'item', formatter: '{b}：{c} 个（{d}%）' },
-  legend: { bottom: 6 },
-  series: [{
-    type: 'pie', radius: ['38%', '62%'], center: ['50%', '46%'],
-    label: { formatter: '{b}\n{d}%', fontSize: 11 },
-    data: [
-      { name: 'S1 正向', value: 172, itemStyle: { color: '#5B8FF9' } },
-      { name: 'S1 负向', value: 37, itemStyle: { color: '#BFD4FF' } },
-      { name: 'S2 正向', value: 110, itemStyle: { color: '#F6903D' } },
-      { name: 'S2 负向', value: 62, itemStyle: { color: '#FFD3A8' } }
-    ]
-  }]
-});
-
-window.addEventListener('resize', () => [g1, g2, g3, g4].forEach(c => c.resize()));
-</script>
-</body>
-</html>
+ tooltip:{trigger:'item',formatter:'{b}：{c} 条（{d}%）'},
+ legend:{bottom:6},
+ series:[{type:'pie',radius:['35%','62%'],center:['50%','46%'],label:{fontSize:11},
+  data:[{"name": "义兄弟", "value": 3}, {"name": "三顾", "value": 1}, {"name": "部下", "value": 5}, {"name": "辅佐", "value": 1}, {"name": "联吴", "value": 1}, {"name": "北伐", "value": 1}, {"name": "敌对", "value": 1}, {"name": "杀", "value": 1}, {"name": "火攻", "value": 1}, {"name": "义父", "value": 1}, {"name": "弑", "value": 1}]}]});
+</script></body></html>
