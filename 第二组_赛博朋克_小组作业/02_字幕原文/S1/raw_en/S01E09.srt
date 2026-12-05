@@ -1,0 +1,1951 @@
+60000
+00:00:06,464 --> 00:00:08,675
+‎Netflix 动漫剧集
+双语字幕合并：cipher0
+精校：Nicholas
+
+1
+00:01:50,860 --> 00:01:53,530
+<i>‎货车会从东边进城</i>
+<i>The cargo's rolling into town from the East.</i>
+
+2
+00:01:53,613 --> 00:01:56,282
+<i>‎我们要在市郊夺取整辆卡车</i>
+<i>Got a whole truck to clap before it hits city limits.</i>
+
+3
+00:01:56,366 --> 00:01:58,785
+<i>‎报酬是250万，预先支付</i>
+<i>Haul's two and a half mill. Paid upfront.</i>
+
+4
+00:01:59,744 --> 00:02:01,621
+<i>‎大家照常分账</i>
+<i>To be divied as per usual.</i>
+
+5
+00:02:03,373 --> 00:02:05,083
+<i>我的天哪</i>
+<i>Holy moly.</i>
+
+6
+00:02:05,166 --> 00:02:07,585
+<i>这活一定会让我们名声大噪的，我敢肯定</i>
+<i>This job's a bona fide repmaker, that's for sure.</i>
+
+7
+00:02:07,669 --> 00:02:09,963
+<i>好把，目标是公司狗，对吧？</i>
+<i>Well,target's a corp, ain't it?</i>
+
+8
+00:02:10,046 --> 00:02:12,924
+<i>‎我大概能猜到 ‎我们要在哪位太岁头上动土了</i>
+<i>Convoy like that, think I know which one.</i>
+
+9
+00:02:13,800 --> 00:02:15,135
+<i>荒坂</i>
+<i>Arasaka.</i>
+
+10
+00:02:16,761 --> 00:02:18,930
+<i>‎我现在不是泼冷水</i>
+<i>Now, I ain't tryingto water down the pot.</i>
+
+11
+00:02:19,013 --> 00:02:21,349
+<i>一个人50多万确实不错</i>
+<i>Half a mill a head is nice and all,</i>
+
+12
+00:02:21,432 --> 00:02:23,143
+<i>但是你真的觉得我们人手够用吗？</i>
+<i>but really think five of us is enough?</i>
+
+13
+00:02:23,226 --> 00:02:26,187
+‎护卫队的安保规模特别小
+Security footprint on the convoy's peculiarly small.
+
+14
+00:02:26,771 --> 00:02:28,606
+‎荒坂可能刻意压低了人数
+'Saka probably posting a limited crew
+
+15
+00:02:28,690 --> 00:02:31,526
+‎避免引人注目
+to cast a short shadow.Keep a low profile.
+
+16
+00:02:31,609 --> 00:02:34,070
+‎那里就是我们此次进攻的地方
+Let's strategize our revamp after today.
+
+17
+00:02:34,154 --> 00:02:36,072
+<i>‎确定吗？</i>
+<i>I don't know about that, chooms.</i>
+
+18
+00:02:36,156 --> 00:02:37,740
+<i>‎不用想太多</i>
+<i>No need to overthink this.</i>
+
+19
+00:02:37,824 --> 00:02:40,285
+<i>‎取走目标货物，交给客户</i>
+<i>Smash, grab, deliver. It's what we do.</i>
+
+20
+00:02:40,368 --> 00:02:41,786
+<i>小菜一碟的事</i>
+<i>Easy peasy.</i>
+
+21
+00:02:41,870 --> 00:02:43,079
+<i>‎和平常一样</i>
+<i>Biz as usual.</i>
+
+22
+00:02:43,663 --> 00:02:45,790
+<i>‎和平常一样个屁啊</i>
+<i>"Biz as usual", my ass.</i>
+
+23
+00:02:46,583 --> 00:02:49,586
+<i>义体金刚，‎你真的认为他扛得住吗？</i>
+<i>The cyberskeleton. Do you truly believe he can manage it?</i>
+
+24
+00:02:51,504 --> 00:02:53,339
+至少荒坂相信他可以
+Well, Arasaka does, at least.
+
+25
+00:02:53,423 --> 00:02:56,801
+‎从大卫适应斯安威斯坦的那一刻起‎就吸引了荒坂的注意
+After seeing his chemistry mesh so well with the Sandevistan.
+
+26
+00:02:56,885 --> 00:03:00,430
+这就是为什么‎田中急着把他召回学院
+It's why Tanaka wanted David back at the Academy so badly.
+
+27
+00:03:00,513 --> 00:03:02,515
+好拿他当小白鼠测试义体金刚
+To use him as a lab rat for test runs.
+
+28
+00:03:03,600 --> 00:03:05,727
+<i>‎而这女孩粉碎了关于大卫的文件</i>
+<i>And the girl shredded David's file.</i>
+
+29
+00:03:05,810 --> 00:03:10,064
+<i>‎希望让荒坂对大卫实验的计划直接打水漂</i>
+<i>She hoped Arasaka's plans for him would simply disappear.</i>
+
+30
+00:03:10,148 --> 00:03:13,234
+至少我是这么看的，她以为杀了田中就能解决问题了
+That's how I see it.Praying Tanaka tied up a loose end.
+
+
+32
+00:03:14,402 --> 00:03:16,070
+<i>‎所以曼恩和多莉欧</i>
+<i>So, Maine and Dorio</i>
+
+33
+00:03:16,154 --> 00:03:18,281
+<i>只不过是被她计划连累的受害者</i>
+<i>were mere collateral damage in her scheme.</i>
+
+34
+00:03:19,574 --> 00:03:21,409
+嗯，事后看来是这样
+Sure. In hindsight.
+
+35
+00:03:21,492 --> 00:03:24,204
+<i>人是娇小可爱，但手上可是沾满了鲜血 </i>
+<i>So much carnage for one so petite.</i>
+
+36
+00:03:24,287 --> 00:03:25,663
+<i>我好奇</i>
+<i>I wonder.</i>
+
+37
+00:03:25,747 --> 00:03:29,042
+<i>‎为救心上人，她到底杀了多少人？</i>
+<i>How many has she killed to save this one punk?</i>
+
+38
+00:03:35,506 --> 00:03:36,841
+‎<i>我在更深层的潜入中发现</i>
+<i>I dove a little deeper.</i>
+
+39
+00:03:36,925 --> 00:03:39,677
+<i>‎她曾经是荒坂的特工</i>
+<i>Learned she was once an Arasaka operative.</i>
+
+40
+00:03:40,595 --> 00:03:41,888
+<i>‎自小就由公司培养起来</i>
+<i>Corp groomed her as a kid</i>
+
+41
+00:03:41,971 --> 00:03:44,265
+<i>被派到旧网里打捞数据</i>
+<i>to mine data in the Old Net.</i>
+
+42
+00:03:44,349 --> 00:03:47,727
+<i>‎这也解释了为什么她能轻松通过荒坂的ICE</i>
+<i>Explains her cutting through Arasaka ICE as if it were soap.</i>
+
+43
+00:03:49,270 --> 00:03:51,022
+‎太好了
+Simply too perfect.
+
+44
+00:03:51,105 --> 00:03:53,942
+‎‎真是天降惊喜
+She will be the cherry we drop on top.
+
+45
+00:03:54,025 --> 00:03:57,070
+‎我保证荒坂会张开双臂迎接我们
+Our guarantee Arasaka welcomes us with open arms.
+
+46
+00:03:57,153 --> 00:04:00,281
+这个女孩可是飞升公司顶端的快车票
+This girl's a fast-lane ticket up the corporate rungs!
+
+47
+00:04:00,365 --> 00:04:03,368
+<i>没想到你还是个权欲熏心的人啊</i>
+<i>Didn't see you as such a simp corpo climber.</i>
+
+48
+00:04:03,451 --> 00:04:04,702
+我是个中间人
+What are fixers
+
+49
+00:04:04,786 --> 00:04:06,663
+‎中间人不就是喂饱赛博朋克的…
+if not glorified pet owners
+
+50
+00:04:06,746 --> 00:04:10,124
+‎带着圣光的饲养员吗？
+who keep their mercenary hounds well fed?
+
+51
+00:04:10,208 --> 00:04:13,419
+‎想在夜之城出人头地的方法只有一个
+There is but one true measure of success in Night City.
+
+52
+00:04:13,503 --> 00:04:15,880
+‎爬上公司的顶端
+One standing in the corporate world.
+
+53
+00:04:15,964 --> 00:04:19,550
+为了能爬上那个顶端，我还会需要你的协助
+And to keep climbing, I shall need your continued support.
+
+54
+00:04:19,634 --> 00:04:22,178
+<i>你不觉得你已经把我害得够危险了吗？</i>
+<i>Don't think you dangled me out there enough already?</i>
+
+55
+00:04:22,262 --> 00:04:25,348
+说的好像是我强迫你似的
+You make it sound as if I'm forcing you.
+
+56
+00:04:25,431 --> 00:04:30,186
+目前‎关于田中的案子，可只有我拿到了公司豁免权
+At the moment, only I have corp immunity for the Tanaka incident.
+
+57
+00:04:30,270 --> 00:04:32,605
+<i>‎你还是笑里藏刀啊</i>
+<i>Slimy as ever.</i>
+
+58
+00:04:32,689 --> 00:04:36,359
+‎来吧，看在往日情谊的份上，我们好好合作吧
+Come on.Let's play nice for old-time's sake.
+
+59
+00:04:36,442 --> 00:04:39,696
+而且，拿着荒坂的钱
+Besides, aren't you thrilled to take Arasaka money
+
+60
+00:04:39,779 --> 00:04:42,448
+去搞军用科技，你不觉得很兴奋吗？
+while fucking Militech with the same hand?
+
+61
+00:04:42,532 --> 00:04:45,326
+‎我确定荒坂不会拒绝的
+I'm certain Arasaka won't object.
+
+62
+00:04:45,994 --> 00:04:49,580
+‎我会单独帮你谈妥公司豁免权和佣金
+I'll personally negotiate your commission and immunity.
+
+63
+00:04:51,082 --> 00:04:54,585
+<i>‎在夜之城不要相信任何人</i>
+<i>Never trust a soul in Night City.</i>
+
+64
+00:04:54,669 --> 00:04:58,256
+<i>‎被利用了 也是自己的错</i>
+<i>The fools who make that mistake get burned.</i>
+
+65
+00:05:00,550 --> 00:05:03,303
+<i>‎还有大卫，也是谈判的筹码吗？</i>
+<i>And David, a bargaining chip too?</i>
+
+66
+00:05:03,386 --> 00:05:07,849
+<i>‎当然了，其实我已经有了一个完美的计划</i>
+<i>Naturally. In fact, I've the perfect plan in mind.</i>
+
+67
+00:05:07,932 --> 00:05:11,269
+<i>‎而且我相信荒坂也会接受的</i>
+<i>And I'm confident Arasaka will be onboard too.</i>
+
+55
+00:05:11,477 --> 00:05:12,478
+‎（来电：法拉第）
+
+68
+00:05:14,147 --> 00:05:18,067
+<i>‎是我，有个大活想委托你</i>
+<i>It's me. And have I got a juicy job for you.</i>
+
+69
+00:05:22,697 --> 00:05:26,200
+<i>‎紧急会议？什么活啊？</i>
+<i>Emergency meeting?What gives, choomba?</i>
+
+70
+00:05:27,285 --> 00:05:29,454
+<i>‎法拉第的委托</i>
+<i>Faraday came through for us.</i>
+
+71
+00:05:29,537 --> 00:05:31,622
+<i>是目前为止最大的单子</i>
+<i>Scored us our biggest gig yet.</i>
+
+72
+00:05:32,415 --> 00:05:35,043
+‎高风险，高回报
+Huge risk, huge reward.
+
+73
+00:05:35,126 --> 00:05:37,128
+‎没准备好的话，现在反悔还来得及
+Tack out now if you do not want to face that kind of heat.
+
+
+75
+00:05:42,633 --> 00:05:44,136
+‎我也需要你的帮助，琪薇
+I'm counting on you too, Kiwi.
+
+75
+00:05:44,136 --> 00:05:45,136
+‎好
+Sure.
+
+76
+00:05:45,219 --> 00:05:49,140
+哎哟，老头老太太这次就休息吧
+Come on. Granny and Grampsy are the bench this round.
+
+77
+00:05:49,223 --> 00:05:51,726
+<i>‎你觉得你那双小短腿能够到油门吗？</i>
+<i>Think your little chicken legs will reach the pedals?</i>
+
+78
+00:05:51,809 --> 00:05:53,895
+<i>‎嘿！...好吧</i>
+<i>Yo! Fair</i>
+
+79
+00:05:54,479 --> 00:05:55,521
+<i>计划是？</i>
+<i>What's the plan?</i>
+
+80
+00:05:55,605 --> 00:05:58,608
+<i>‎安保队伍很小，但都是精锐</i>
+<i>Security detail. Small but elite.</i>
+
+81
+00:05:58,691 --> 00:06:02,862
+法拉第会派来一个诱饵小队来分散荒坂的注意力和主要火力
+Faraday's brought in a decoy crew to split 'Saka's attention and manpower.
+
+
+83
+00:06:05,448 --> 00:06:06,574
+<i>‎诱饵？</i>
+<i>Decoys?</i>
+
+84
+00:06:06,657 --> 00:06:08,534
+<i>‎给我们开路的</i>
+<i>Diversion aimed to give us an opening.</i>
+
+85
+00:06:08,618 --> 00:06:11,412
+<i>‎当然，我肯定法拉第不会告诉他们的</i>
+<i>Though, I'm sure Faraday didn't tell them that.</i>
+
+86
+00:06:11,496 --> 00:06:12,538
+<i>‎噢</i>
+<i>Oh.</i>
+
+87
+00:06:12,622 --> 00:06:14,874
+<i>‎法拉第的典型做派</i>
+<i>Classic Faraday shenanigans.</i>
+
+88
+00:06:14,957 --> 00:06:18,044
+<i>‎当然 我们是否是诱饵也无从得知</i>
+<i>Of course mother Anna's around the bond too. Decoys for decoys.</i>
+
+89
+00:06:19,879 --> 00:06:21,422
+草你妈的！
+You fucker!
+
+
+91
+00:06:56,791 --> 00:06:59,585
+<i>‎很好，让车队分流了 </i>
+<i>Alright. Got 'em good and split up.</i>
+
+92
+00:06:59,669 --> 00:07:00,628
+<i>现在呢？</i>
+<i>What do we do?</i>
+
+93
+00:07:00,711 --> 00:07:04,090
+<i>‎主要目标偏离道路，我们机会来了</i>
+<i>Target's gone off road.We have a high ground.</i>
+
+94
+00:07:04,173 --> 00:07:05,883
+我们走，法尔科！
+Yo. Let's roll, Falco.
+
+
+95
+00:07:07,000 --> 00:07:08,719
+上吧，搭档！
+Giddyup, partner!
+
+96
+00:07:11,264 --> 00:07:14,517
+‎大卫！车准备好了，零食也打包好了
+David! Engine's warm,snacks are packed.
+
+97
+00:07:15,601 --> 00:07:16,644
+‎大卫！
+David!
+
+98
+00:07:17,603 --> 00:07:20,273
+等等，这些...‎这些全是免疫抑制剂吗？
+Wait. Are these… Are these all immunoblockers?
+
+99
+00:07:22,650 --> 00:07:25,403
+‎帮帮我，好吗，带上我妈的外套
+Help me out, will ya?Grab my mom's jacket.
+
+100
+00:07:25,486 --> 00:07:27,488
+‎这活我们不干了！
+I'm calling the gig off.
+
+101
+00:07:27,572 --> 00:07:28,032
+我们去找大夫
+We're going to Doc--
+
+101
+00:07:28,032 --> 00:07:30,032
+‎丽贝卡
+Becca.
+
+102
+00:07:30,116 --> 00:07:31,367
+我有个请求
+I got a favor to ask.
+
+103
+00:07:31,451 --> 00:07:32,919
+‎你最好别扯淡了
+You better knock it off.
+
+103
+00:07:32,919 --> 00:07:33,619
+‎丽贝卡
+Becca.
+
+104
+00:07:34,912 --> 00:07:37,415
+除了你以外‎我没有人可托付了
+I can't ask any-anyone but you.
+
+105
+00:07:48,217 --> 00:07:49,802
+‎丽贝卡？
+Rebecca?
+
+106
+00:07:49,886 --> 00:07:52,930
+‎大眼汪汪的，你知道我就吃这套，对吧？
+Puppy dog eyes? You know I'm a sucker for 'em, didn't ya?
+
+107
+00:07:53,014 --> 00:07:55,641
+不管了,但是‎你他妈不准再用斯安威斯坦
+Whatever. Just don't use your fucking Sandevistan.
+
+108
+00:07:55,725 --> 00:07:56,685
+听见没？
+You hear me?
+
+108
+00:07:56,685--> 00:07:57,685
+‎好好
+Okay, okay.
+
+109
+00:08:13,242 --> 00:08:14,660
+‎干掉一个！
+That's one down and gone!
+
+110
+00:08:15,244 --> 00:08:17,163
+‎很好，我们已经紧紧咬住那个婊子养的了！
+Alright,we're tailgating the son of a bitch!
+
+111
+00:08:17,246 --> 00:08:18,789
+‎我来黑入刹车系统
+I'll hack into its braking system.
+
+112
+00:08:18,873 --> 00:08:20,416
+‎等等，后方还有敌人
+Hold on. We got more on our ass.
+
+113
+00:08:24,170 --> 00:08:26,839
+太多人了，就甩不开他们吗
+Too much. Can't get a shot off on these guys.
+
+114
+00:08:26,923 --> 00:08:28,049
+‎交给我吧！
+Just leave it to me!
+
+
+115
+00:08:28,132 --> 00:08:30,301
+‎不准用斯安威斯坦…
+Don't even think about using your Sandevistan.
+
+116
+00:08:38,434 --> 00:08:40,353
+‎护航车搞定了！
+Escort van out of commish!
+
+117
+00:08:40,436 --> 00:08:42,396
+草他现在都聋了
+Guess he's fucking deaf now.
+
+118
+00:08:43,231 --> 00:08:45,775
+<i>‎我们直接撞上目标</i>
+<i>Come on. Punch the tube.</i>
+
+119
+00:08:45,858 --> 00:08:48,319
+<i>‎丽贝卡，货车已暴露，把地雷装上去</i>
+<i>Becca, cargo truck's exposed.Plant the charge.</i>
+
+120
+00:08:48,402 --> 00:08:52,657
+这他妈是人话吗？
+This is what listening looks like.
+
+121
+00:08:53,741 --> 00:08:57,328
+你个混蛋！
+You fucking asshole!
+
+122
+00:09:02,875 --> 00:09:04,877
+‎大家还好吗？
+All appendixes in tact?
+
+123
+00:09:04,961 --> 00:09:07,338
+‎把头转过去，大胡子，眼睛他妈的看路
+Turn around, 'stache.Eyes on the damn road.
+
+124
+00:09:07,421 --> 00:09:08,548
+‎嘿伙计们
+Hey, guys.
+
+
+125
+00:09:09,632 --> 00:09:11,133
+连个划痕都没有
+Not a scratch on that thing.
+
+126
+00:09:11,217 --> 00:09:13,386
+‎ICE也很厚，黑不进去
+ICE is just as thick.Can't crack it.
+
+127
+00:09:13,970 --> 00:09:15,638
+‎那我从前面打爆它
+Then I'll fuckin'hit 'em head-on if I got to.
+
+128
+00:09:15,721 --> 00:09:16,806
+‎你真是够了…
+Seriously. Quite showin'--
+
+129
+00:09:18,057 --> 00:09:21,185
+‎混蛋，我他妈的真是受够了，听我说啊！
+You dick. Gettin' fucking tired of being ignored.
+
+130
+00:09:22,812 --> 00:09:24,314
+<i>没有司机！</i>
+<i>Hey, no driver!</i>
+
+130
+00:09:24,314 --> 00:09:25,314
+什么？
+What's that?
+
+131
+00:09:25,398 --> 00:09:27,650
+<i>‎这东西是自动驾驶的！</i>
+<i>This thing's on autopilot!</i>
+
+132
+00:09:31,112 --> 00:09:33,739
+<i>‎偷袭正如计划完美进行着，</i>
+<i>Perfect ambush. Perfect.It's going perfectly.</i>
+
+133
+00:09:33,823 --> 00:09:37,493
+<i>他们的行动和我们的计划完全一致</i>
+<i>Exactly. Exactly as anticipated.How I saw it.</i>
+
+134
+00:09:37,577 --> 00:09:39,745
+<i>很好,干得不错，法拉第</i>
+<i>Very, very good work, Faraday.</i>
+
+135
+00:09:39,829 --> 00:09:42,582
+<i>‎一切都很顺利</i>
+<i>All projections green. On track.</i>
+
+136
+00:09:42,665 --> 00:09:45,209
+<i>‎消息也透露给军用科技了</i>
+<i>Tap's open.Leaks out. Militech knows.</i>
+
+137
+00:09:45,293 --> 00:09:48,754
+<i>‎你们很快就能拿到义体金刚的实战数据了</i>
+<i>Knows about the convoy.You're getting your field test.</i>
+
+138
+00:09:48,838 --> 00:09:51,299
+<i>当然前提是他</i>
+<i>Of course, assuming he</i>
+
+139
+00:09:51,382 --> 00:09:54,510
+<i>那个男孩真的能驾驭义体金刚</i>
+<i>the boy, can wield the cyberskeleton.</i>
+
+140
+00:09:54,594 --> 00:09:56,929
+<i>他最好可以，如果他受不了</i>
+<i>He'd better.If he can't stomach it,</i>
+
+141
+00:09:57,013 --> 00:09:58,347
+<i>或者临阵退缩了</i>
+<i>gets cold feet,</i>
+
+142
+00:09:58,431 --> 00:10:01,892
+<i>‎我们的回收小队就得跟军用科技军队正面对上</i>
+<i>our recovery crew will face a Militech battalion.</i>
+
+143
+00:10:01,976 --> 00:10:04,312
+<i>‎把他逼入绝境再和军用科技动手，这才是我们的目标</i>
+<i>A stalemate.Bloody, bloody. That's our aim.</i>
+
+144
+00:10:04,395 --> 00:10:05,896
+<i>‎放心吧</i>
+<i>No need to worry.</i>
+
+145
+00:10:05,980 --> 00:10:09,900
+<i>‎我的棋子已就位，是的，开场准备一切就绪</i>
+<i>My pawns are in place, yes,my opening all set.</i>
+
+146
+00:10:10,735 --> 00:10:14,905
+<i>‎所以请坐好，放松，尽情观赏吧</i>
+<i>So, please, please, sit back,relax, enjoy the show.</i>
+
+147
+00:10:16,907 --> 00:10:20,328
+<i>‎不妙啊，得赶紧拦住它！前面是个峡谷</i>
+<i>Not good. Better stop it quick.Got a canyon up ahead.</i>
+
+148
+00:10:20,411 --> 00:10:21,330
+什么？
+What?
+
+148
+ 00:10:21,330 --> 00:10:22,330
+<i>‎大卫！</i>
+<i>David!</i>
+
+149
+00:10:22,413 --> 00:10:24,290
+<i>‎我听到了</i>
+<i>Yeah, I hear you.</i>
+
+150
+00:10:24,373 --> 00:10:26,792
+<i>放弃吧，这活干不了了</i>
+<i>Drop back.Gig's fucking chalked.</i>
+
+151
+00:10:30,171 --> 00:10:33,716
+‎那么…你将如何决定呢 马丁内斯？
+So. What now, Martinez?
+
+152
+00:10:35,468 --> 00:10:37,553
+马上就‎到悬崖边缘了
+You're right on the edge.
+
+153
+00:10:37,637 --> 00:10:39,382
+‎法尔科 开近一点！
+Falco! Pull up closer now!
+
+153
+00:10:39,382 --> 00:10:41,182
+说得容易
+Easier said than done.
+
+154
+00:10:41,265 --> 00:10:43,476
+<i>‎朝我的方向发射鱼叉！</i>
+<i>Hey! Launch the harpoon my way!</i>
+
+155
+00:10:43,559 --> 00:10:44,393
+‎什么鬼？
+The hell?
+
+156
+00:10:44,477 --> 00:10:46,270
+<i>‎等我口号 踩刹车</i>
+<i>And slam on the brakes on my sig!</i>
+
+157
+00:10:46,354 --> 00:10:47,005
+<i>你在计划什么？</i>
+<i>What are you schemin' now?</i>
+
+157
+00:10:47,005 --> 00:10:48,105
+<i>快点！快点！</i>
+<i>Come on! Come on!</i>
+
+158
+00:10:48,189 --> 00:10:50,650
+‎什么鬼啊？他疯了吗？
+What the fuck? He ain't right.
+
+159
+00:10:50,733 --> 00:10:52,193
+‎射就射，你不行我来
+I'll shoot it if you won't.
+
+160
+00:11:00,242 --> 00:11:04,163
+‎是啊 振作一点，你不能后退了
+Choom, you got this. It's time  to cut lose. No holding back.
+
+161
+00:11:04,246 --> 00:11:07,166
+现在只有你和前进的道路了，不会再有人妨碍你了
+It's just you and the road.No doubters to slow you down now.
+
+162
+00:11:07,750 --> 00:11:10,044
+让他们见识一下真正的我吧
+So, show 'em who you are.
+
+163
+00:11:10,127 --> 00:11:13,673
+‎你是与众不同的，知道吗？
+What you're made of.You're special, remember?
+
+164
+00:11:24,558 --> 00:11:25,394
+‎刹车！
+Brake!
+
+164
+00:11:25,394 --> 00:11:26,394
+踩下去！
+Hit it!
+
+165
+00:12:03,013 --> 00:12:05,057
+‎我们办到了
+So nova!
+
+166
+00:12:05,141 --> 00:12:06,767
+‎好吧，确实很刺激
+Well, that was fun.
+
+167
+00:12:06,851 --> 00:12:08,394
+‎舌头都要咬掉了
+Bit my tongue off.
+
+168
+00:12:17,486 --> 00:12:19,405
+VIP待遇啊
+VIP treatment.
+
+169
+00:12:20,030 --> 00:12:22,199
+竟然派一辆高级浮空车
+They send an executive-class AV
+
+170
+00:12:22,283 --> 00:12:24,785
+来接一位普通的街头女孩
+to collect one lone street girl.
+
+171
+00:12:24,869 --> 00:12:28,038
+你一定是他们弄丢的珍贵玩具
+You really must be their precious lost toy.
+
+154
+00:12:28,080 --> 00:12:32,001
+‎（呼叫：露西）
+
+172
+00:12:32,126 --> 00:12:35,337
+没信吗？露西还不接电话吗？
+No word? Lucy still quiet as a cricket?
+
+173
+00:12:35,421 --> 00:12:39,175
+所以乍的？‎现在多一个黑客又能帮什么忙？
+So what? How's another runner supposed to help us out of this mess anyway.
+
+174
+00:12:39,258 --> 00:12:42,052
+她应该从你那份里分钱
+Gonna pay her from your cut, I hope!
+
+175
+00:12:42,136 --> 00:12:43,429
+琦薇，那边进展如何？
+Kiwi, progress?
+
+176
+00:12:43,512 --> 00:12:46,348
+‎可能要花点时间才撬得开
+Gonna need another couple of minutes to breach the lock.
+
+177
+00:12:46,432 --> 00:12:47,975
+话说回来
+Didn't know about this.
+
+178
+00:12:48,058 --> 00:12:50,811
+‎只有我觉得货车无人驾驶怪怪的吗？
+Don't sit right with me the way the truck was unmanned
+
+179
+00:12:50,895 --> 00:12:52,938
+确定这真的是荒坂运输车吗？
+We damn sure it's Arasaka?
+
+180
+00:12:53,022 --> 00:12:54,106
+‎那么担心的话
+If you're so worried,
+
+181
+00:12:54,190 --> 00:12:56,942
+拿到货物就走啊‎ 
+just grab the cargo and ghost. Hit it out.
+
+182
+00:12:57,026 --> 00:12:59,612
+那你也得快点打开这玩意才行啊
+That's assuming you can pop it open quick.
+
+183
+00:12:59,695 --> 00:13:01,697
+你可真是啰里啰唆的
+Your yapping is killing me literally.
+
+184
+00:13:01,781 --> 00:13:03,949
+能不能快点回去开车啊
+Can we please go get our wheels?
+
+185
+00:13:05,242 --> 00:13:09,038
+‎接委托的时候都没仔细琢磨
+You know, didn't really occur to me when we first took the gig,
+
+186
+00:13:09,121 --> 00:13:10,831
+‎这里地势如此开阔
+but wide-open as it is out here,
+
+187
+00:13:10,915 --> 00:13:13,209
+‎如果有人偷袭，我们就死定了
+why, we'd be fishing the barrel if someone got the jump.
+
+188
+00:13:13,292 --> 00:13:14,210
+天啊，老东西
+Jesus, old man,
+
+189
+00:13:14,293 --> 00:13:17,254
+胆子这么小是怎么好意思留牛仔胡的
+nervous fart like you doesn't deserve that cowboy's tache.
+
+190
+00:13:17,338 --> 00:13:19,173
+跟个软蛋似的
+Acting like a little bitch.
+
+191
+00:13:19,256 --> 00:13:21,717
+‎我怕剃了胡子，你会爱上我
+Bet you'd go weak in the knees if I shaved it off.
+
+192
+00:13:21,801 --> 00:13:23,177
+‎闭嘴！笨蛋！
+Ew! Gonna kick it off.
+
+193
+00:13:24,970 --> 00:13:27,473
+‎别躲啊，我踢死你
+Stop wrigging. I'm tryna get ya.
+
+194
+00:13:27,556 --> 00:13:28,474
+操.
+Shit.
+
+195
+00:13:29,141 --> 00:13:31,727
+‎看来诱饵没撑多久，他们又来了！
+Decoys didn't hold out long.We got company, folks.
+
+196
+00:13:42,988 --> 00:13:44,198
+一辆‎魔蜥？
+A Basilisk?
+
+197
+00:13:44,907 --> 00:13:46,450
+‎还有导弹车！
+And a missile carrier!
+
+198
+00:13:46,534 --> 00:13:47,952
+你他妈的逗我呢.
+You're shitting me.
+
+199
+00:13:48,035 --> 00:13:48,953
+‎军用科技！
+Militech!
+
+200
+00:14:05,177 --> 00:14:06,554
+这他妈的‎搞什么？
+What the fuck was that?
+
+201
+00:14:06,637 --> 00:14:09,098
+为什么军用科技会攻击我们？
+Why are we getting steamrolled by Militech?
+
+202
+00:14:10,432 --> 00:14:13,602
+‎法拉第那个婊子养是军用科技的人，对吧？
+Faraday. That son-bitch works for Militech, doesn't he?
+
+203
+00:14:13,686 --> 00:14:16,564
+‎太蹊跷了，这工作越来越奇怪了！
+Now, if this don't smell fishy,I don't know what does.
+
+204
+00:14:19,191 --> 00:14:20,693
+‎打开了
+All set. Open.
+
+205
+00:14:20,776 --> 00:14:22,111
+啥？‎打开了？
+What? Already?
+
+206
+00:14:22,194 --> 00:14:24,363
+想找掩护吗？赶紧进来吧，快点.
+Want cover? Get inside, quick.
+
+207
+00:14:25,447 --> 00:14:27,032
+‎这是什么鬼东西？
+What in seven hells?
+
+208
+00:14:27,116 --> 00:14:30,870
+‎所以这就是法拉第要曼恩找的东西吗？
+So, this is the thing that Faraday had Maine looking all over for?
+
+209
+00:14:30,953 --> 00:14:33,330
+应该是的，但有人知道这是什么鬼玩意吗？
+Guess so, but anyone know what the hell it is?
+
+210
+00:14:33,414 --> 00:14:36,876
+‎义体金刚，军用级别的植入体
+A cyberskeleton. Military grade implant.
+
+211
+00:14:37,459 --> 00:14:41,213
+‎军用…‎等等，像大卫的斯安威斯坦吗？
+Military.Wait. So, like David's Sandevistan?
+
+212
+00:14:41,297 --> 00:14:44,508
+档次高级得多，当然也是
+Several degrees more advanced.But yeah, sure.
+
+213
+00:14:44,592 --> 00:14:45,676
+我的乖乖啊.
+Hey, now.
+
+214
+00:14:45,759 --> 00:14:48,637
+‎这小子的斯安威斯坦已经够吓人
+That Sandevistan of his is nothing to sneeze out either.
+
+215
+00:14:48,721 --> 00:14:51,056
+‎以前可从没听说过这玩意.
+Never ever heard of tech like this.
+
+216
+00:14:51,140 --> 00:14:52,808
+信不信由你.
+Believe me or don't.
+
+217
+00:14:52,892 --> 00:14:54,018
+不过据我所知,
+Far as I know,
+
+218
+00:14:54,101 --> 00:14:58,397
+荒坂认为只要将这个投向军贸市场‎就能压倒军用科技
+Arasaka thinks they can overtake Militech's market share in the arms trade.
+
+219
+00:14:58,480 --> 00:15:00,524
+这都是批量生产的
+But this in mass production.
+
+220
+00:15:00,608 --> 00:15:04,737
+他们对其开发进程保密的很严格，异常严格。
+They kept its development hush-hush.Like, very.
+
+221
+00:15:05,362 --> 00:15:08,824
+‎大部分数据都单独保存在田中一个人手里
+Most of the info they isolated and concentrated under Tanaka.
+
+222
+00:15:08,908 --> 00:15:12,995
+‎要我说，这就是一开始法拉第被军用科技雇用的原因
+I'd say that's how Faraday got his Militech contract to begin with.
+
+223
+00:15:13,078 --> 00:15:16,999
+<i>承诺夺走原型机，让荒坂回到原点</i>
+<i>Promised to snatch the prototype，setting Arasaka back years.</i>
+
+224
+00:15:18,334 --> 00:15:22,171
+在脚下欣赏夜之城的美景可不是每天都有的
+It's not every day you see the splendor of Night City at your feet.
+
+225
+00:15:22,254 --> 00:15:25,257
+比起在暗无天日的房间里泡冰水，
+A welcome change of scenery compared to ice baths
+
+226
+00:15:25,341 --> 00:15:28,427
+这景色可真让人心旷神怡啊，可惜你们享受不到
+and austere rooms. Shame not to share it.
+
+227
+00:15:28,510 --> 00:15:33,015
+你觉得呢？要不要‎助我一臂之力，‎让你的心上人飞起来？
+What do you say? Will you lend a hand?Help me make your boy fly?
+
+201
+00:15:36,477 --> 00:15:37,686
+‎（来电：露西）
+
+228
+00:15:38,020 --> 00:15:38,813
+大卫.
+David.
+
+
+228
+00:15:38,813 --> 00:15:39,813
+‎露西的电话
+Lucy. She's calling.
+
+229
+00:15:39,897 --> 00:15:43,025
+‎什么？现在这个节骨眼
+What! No, seriously,not the time.
+
+230
+00:15:43,108 --> 00:15:44,026
+<i>‎大卫！</i>
+<i>David!</i>
+
+231
+00:15:44,109 --> 00:15:45,945
+‎露西！你到底去哪…
+Lucy! Where the hell have you--
+
+232
+00:15:46,028 --> 00:15:48,000
+<i>‎义体金刚，快装上去</i>
+<i>The cyberskeleton. Step into it.</i>
+
+
+233
+00:15:49,031 --> 00:15:51,659
+<i>‎没时间了，军用科技要来了</i>
+<i>No time. Militech's incoming.</i>
+
+234
+00:15:51,742 --> 00:15:54,411
+<i>‎你是怎么知道的？你人在哪？</i>
+<i>How could you know? Where are you?</i>
+
+235
+00:15:54,495 --> 00:15:55,664
+<i>‎他们也找上我了</i>
+<i>They're after me, too.</i>
+
+235
+00:15:55,664 --> 00:15:56,664
+‎你说什么？
+Say what?
+
+236
+00:15:56,747 --> 00:15:59,083
+<i>赶紧装上否则所有人都会死</i>
+<i>Do it now or everyone dies.</i>
+
+237
+00:16:01,794 --> 00:16:05,464
+<i>‎想活命就装上义体金刚</i>
+<i>Use the cyberskeleton if you want to survive.</i>
+
+238
+00:16:06,090 --> 00:16:09,009
+<i>‎快点吧，大卫，不然就太迟了.</i>
+<i>Please, David. Before it's too late.</i>
+
+239
+00:16:09,093 --> 00:16:12,054
+<i>‎露西 我…</i>
+<i>Lucy… I…</i>
+
+240
+00:16:12,137 --> 00:16:15,432
+<i>‎大卫，我相信你</i>
+<i>David, I believe in you.</i>
+
+241
+00:16:17,267 --> 00:16:18,061
+‎露西！
+Lucy!
+
+241
+00:16:18,061 --> 00:16:19,061
+‎她说什么？
+What'd she say?
+
+242
+00:16:19,144 --> 00:16:23,190
+‎义体金刚，不用的话我们都得死
+The cyberskeleton. Gotta use it or we're all gonna die.
+
+243
+00:16:23,273 --> 00:16:24,274
+‎什么？
+Huh?
+
+244
+00:16:24,358 --> 00:16:26,000
+但感觉露西应该不会这么说才对.
+Lucy wouldn't say that though.
+
+244
+00:16:26,000 --> 00:16:26,777
+你确定？
+You sure about that?
+
+245
+00:16:26,860 --> 00:16:28,779
+‎有人在追杀她
+Someone's after her, too.
+
+246
+00:16:28,862 --> 00:16:31,907
+我别无选择，只能安装了
+Got no choice. I'm gonna have to chip it.
+
+247
+00:16:31,991 --> 00:16:34,785
+‎这整辆卡车就是个移动义体安装单元，拿着
+This whole truck's a mobile installation unit. Here.
+
+248
+00:16:35,744 --> 00:16:38,163
+‎平台已经把安装程序设定好了
+Deck's got the install sequence primed and ready.
+
+249
+00:16:38,247 --> 00:16:40,582
+想都别想你他妈的绝对不能安装那鬼东西
+No fucking way you're chipping that fucking thing.
+
+250
+00:16:40,666 --> 00:16:42,042
+‎我得把大家救出去！
+Gotta get us out of this mess.
+
+251
+00:16:42,126 --> 00:16:43,002
+‎你疯了吗？
+Are you whacked?
+
+252
+00:16:43,085 --> 00:16:45,587
+你甚至都不知道这个义体会对你造成什么影响
+You don't even have the slightest idea how the mystery chrome works
+
+253
+00:16:45,671 --> 00:16:46,714
+也不懂这玩意怎么用
+or what it could do to you.
+
+254
+00:16:47,297 --> 00:16:49,591
+你难道还有其他办法吗？
+Don't see any other options.Do you?
+
+255
+00:16:49,675 --> 00:16:51,969
+有啊，直接他妈的把你揍扁带走啊.
+Besides me knocking you the fuck out?
+
+256
+00:16:52,636 --> 00:16:54,388
+‎我去开车
+I'm gonna go grab our ride.
+
+257
+00:16:54,471 --> 00:16:55,000
+‎我跟你去
+I'll go with you.
+
+257
+00:16:55,000 --> 00:16:56,140
+祝你们好运！
+Good luck!
+
+258
+00:16:56,765 --> 00:16:59,309
+‎上回我安装了别人的义体
+Last time I went and installed something that wasn't mine,
+
+259
+00:16:59,393 --> 00:17:01,103
+‎可是被曼恩胖揍了一顿
+Maine kicked the shit out of me.
+
+236
+00:17:01,145 --> 00:17:02,438
+‎（进行安装义体金刚）
+
+260
+00:17:02,563 --> 00:17:04,231
+我还是不会吸取教训啊
+Didn't learn my lesson.
+
+261
+00:17:04,314 --> 00:17:07,568
+‎不行，住手，住手，住手，住手！
+Don't do it! Stop it, stop it,stop it, stop it!
+
+262
+00:17:10,946 --> 00:17:14,491
+你个蠢货！我他妈的说了不能装了！
+You fucking gook! Told you not to!
+
+240
+00:17:17,036 --> 00:17:18,996
+‎（安装进度 义体融合度）
+
+263
+00:17:21,999 --> 00:17:25,502
+‎军用科技那边也太安静了，他们在想什么呢？
+Militech's too quiet. What are they plotting now?
+
+264
+00:17:25,586 --> 00:17:27,755
+‎琦薇 你…
+Hey, Kiwi. Did you--
+
+265
+00:17:29,339 --> 00:17:30,841
+‎抱歉
+Sorry.
+
+266
+00:17:31,967 --> 00:17:34,762
+<i>‎我完成我的工作了，要撤了</i>
+<i>Made good on my end.I'm outta here.</i>
+
+267
+00:17:34,845 --> 00:17:37,389
+干得好 军用科技那边还在等着你呢.
+Excellent work. Militech's expecting you.
+
+268
+00:17:37,473 --> 00:17:38,932
+他们会让你过去的
+You're free to pass.
+
+269
+00:17:39,016 --> 00:17:40,893
+‎在老地方会合
+Meet me at the rendezvous point.
+
+270
+00:17:44,438 --> 00:17:45,564
+你是怎么--
+How'd you--
+
+271
+00:17:47,232 --> 00:17:48,192
+‎大卫？
+David?
+
+272
+00:17:48,275 --> 00:17:49,902
+露..‎露西？
+L-Lucy?
+
+273
+00:17:50,694 --> 00:17:53,781
+‎大卫，义体金刚就是个陷阱！不要安装
+David, cyberskeleton's a trap!Don't install the soft.
+
+274
+00:17:53,864 --> 00:17:56,700
+‎露西？到底怎么了？你没事吧？
+Lucy? What happened? Are you okay?
+
+275
+00:17:56,784 --> 00:17:59,286
+‎<i>是法拉第，不是我，他陷害了我们</i>
+<i>That was Faraday.Not me. He set us up.</i>
+
+276
+00:17:59,369 --> 00:18:00,788
+<i>‎法拉第？</i>
+<i>Faraday?</i>
+
+277
+00:18:00,871 --> 00:18:03,582
+他叛变到荒坂了
+He turned caller to Arasaka.
+
+278
+00:18:03,665 --> 00:18:05,626
+‎目的就是要你安装义体金刚，故意引你到卡车去的
+They want you in their new toy.Got you in that truck.
+
+279
+00:18:06,460 --> 00:18:08,670
+<i>‎我？但是为什么？</i>
+<i>Me? But why?</i>
+
+280
+00:18:08,754 --> 00:18:11,090
+‎他在利用你对抗军用科技
+He's using you,pitting you against Militech.
+
+281
+00:18:11,173 --> 00:18:13,634
+‎然后荒坂回收小组会过来抓你
+Then, a 'Saka squad's gonna grab you.
+
+282
+00:18:13,717 --> 00:18:17,096
+‎还有义体金刚。赶紧离开那，不要安装义体金刚！
+And the suit. Get out of there.Do not use it.
+
+283
+00:18:17,179 --> 00:18:18,931
+‎你真的以为我们
+Did you truly think
+
+284
+00:18:19,014 --> 00:18:20,974
+不会在你身上装保险吗？
+we had no failsafe in place?
+
+260
+00:18:21,016 --> 00:18:22,935
+‎（通往小中国南部）
+
+285
+00:18:23,060 --> 00:18:26,021
+<i>‎露西 发生什么事？</i>
+<i>Lucy? What happened? Lucy?</i>
+
+286
+00:18:26,105 --> 00:18:29,900
+<i>‎军用科技，原型义体，这才是他们想要的，不是你</i>
+<i>Militech, the prototype,all they want, not-not you.</i>
+
+287
+00:18:29,983 --> 00:18:32,736
+<i>‎丢下它，跑，快跑 </i>
+<i>Leave it. Go. Run.</i>
+
+288
+00:18:36,365 --> 00:18:38,117
+<i>‎露西？露西？</i>
+<i>Lucy? Lucy?</i>
+
+289
+00:18:39,118 --> 00:18:42,621
+‎要我在你后脑上再开个深潜接口吗？
+Shall I open a second neural port in the back of your skull?
+
+290
+00:18:42,704 --> 00:18:44,998
+‎露西？回答我！
+Lucy? Answer me!
+
+291
+00:18:45,082 --> 00:18:47,127
+<i>恐怕她现在有点不舒服</i>
+<i>I'm afraid she's currently indisposed.</i>
+
+291
+00:18:47,127 --> 00:18:48,127
+法拉第！
+Faraday?
+
+292
+00:18:48,210 --> 00:18:50,796
+<i>我相信‎任务进行得还顺利？</i>
+<i>I trust the job has been going well?</i>
+
+293
+00:18:50,879 --> 00:18:53,132
+‎操你妈，让露西回来，她在哪？
+Fuck you. Put Lucy back on. Where is she?
+
+294
+00:18:53,757 --> 00:18:56,552
+‎此刻，你的荒坂小逃兵正被我踩在地上呢
+At the moment, your Arasaka runaway is kissing the ground
+
+295
+00:18:56,635 --> 00:18:58,679
+而且你应该感谢我
+and should feel grateful for it.
+
+296
+00:18:58,762 --> 00:19:01,306
+我还在担心我会不会弄坏她的脑子呢
+I was worried I might've overscrambled her brain
+
+297
+00:19:01,390 --> 00:19:03,225
+在把她送回去之前
+before delivering her back home.
+
+298
+00:19:03,308 --> 00:19:05,477
+马上‎把你的脏脚拿开！
+Take your fucking foot off her right now!
+
+299
+00:19:05,561 --> 00:19:09,439
+<i>你先别急嘛，我就玩玩而已</i>
+<i>Don't be so serious.I'm just having a ball of a time.</i>
+
+300
+00:19:09,523 --> 00:19:11,525
+<i>而且在荒坂来接她之前</i>
+<i>Besides, I won't have to lift a finger</i>
+
+301
+00:19:11,608 --> 00:19:13,152
+<i>我肯定不会伤她一根汗毛的.</i>
+<i>when Arasaka's done with her.</i>
+
+302
+00:19:13,235 --> 00:19:14,987
+‎法拉第！
+Faraday!
+
+277
+00:19:14,945 --> 00:19:15,863
+‎（义体融合度）
+
+303
+00:19:15,988 --> 00:19:18,282
+‎你正在快速失去人格意识！
+You're degenerating rapidly!
+
+304
+00:19:18,365 --> 00:19:21,243
+‎这样下去 还没等安装完毕‎你就会先变成赛博疯子
+At this rate, you're gonna go psycho any second!
+
+305
+00:19:21,326 --> 00:19:25,622
+<i>‎军用科技的精英部队正朝你的位置逼近</i>
+<i>Elite Militech forces are closing in on your position as we speak.</i>
+
+306
+00:19:25,706 --> 00:19:28,959
+<i>赶紧装上义体金刚，大卫</i>
+<i>Install the soft.<Use the cyberskeleton, David.</i>
+
+307
+00:19:29,042 --> 00:19:30,252
+<i>带领你的团队逃出去</i>
+<i>Lead your crew to safety.</i>
+
+308
+00:19:30,335 --> 00:19:33,297
+<i>‎你问我的话，我赌你扛不住</i>
+<i>If you ask me, I think it's beyond you.</i>
+
+309
+00:19:33,380 --> 00:19:36,258
+<i>‎但荒坂非常看好你</i>
+<i>Clearly, Arasaka sees something I don't.</i>
+
+310
+00:19:36,341 --> 00:19:38,093
+<i>‎如果你真有</i>
+<i>If you're truly as special</i>
+
+311
+00:19:38,177 --> 00:19:39,845
+<i>你自己说的那么与众不同，小鬼</i>
+<i>as they say you are, boy,</i>
+
+312
+00:19:39,928 --> 00:19:42,806
+<i>就用行动证明给我看，活下来</i>
+<i>show me what you're capable of. Survive.</i>
+
+284
+00:19:44,308 --> 00:19:45,225
+‎（义体融合度）
+
+313
+00:19:42,890 --> 00:19:45,267
+老子要抽了他的筋！
+I'm gonna rip out his spine!
+
+314
+00:19:45,350 --> 00:19:47,769
+我要宰了他！我要宰了他！
+I'll kill him! I'll kill him.
+
+315
+00:19:47,853 --> 00:19:49,396
+你死定了
+You're dead.
+
+316
+00:19:49,479 --> 00:19:51,648
+死定了
+Dead. Dead.
+
+317
+00:19:52,232 --> 00:19:53,400
+他妈的死定了！
+Fucking dead!
+
+318
+00:19:53,984 --> 00:19:56,028
+我他妈一定会宰了你！
+I'll fucking kill you!
+
+319
+00:19:59,114 --> 00:20:00,490
+恢复正常了？
+Back to normal?
+
+320
+00:20:00,574 --> 00:20:02,284
+露西，我要去救她
+Lucy. Gonna go save her.
+
+321
+00:20:02,367 --> 00:20:05,537
+‎不，不行，你听起来好像脑子都短路了
+No, guess not. Sounds like your brain's fried.
+
+322
+00:20:05,621 --> 00:20:07,831
+‎法拉第背叛了我们 
+Faraday's double-crossed the crew.
+
+323
+00:20:07,915 --> 00:20:09,458
+他绑走了露西
+He's got Lucy with him now.
+
+324
+00:20:09,541 --> 00:20:11,335
+露西？‎什么意思？
+Lucy? What do you mean?
+
+325
+00:20:11,418 --> 00:20:14,254
+‎那个王八蛋，我 永远不会放过他
+That motherfucker.I'm gonna put him in the ground.
+
+326
+00:20:14,338 --> 00:20:16,757
+把他碎尸万段，千刀万剐，让他不得好死！
+Tear his fucking guts out and shove 'em down his throat!
+
+
+328
+00:20:19,176 --> 00:20:21,386
+‎法尔科！发生什么了？
+Falco! What happened?
+
+329
+00:20:21,470 --> 00:20:22,971
+‎琦薇背叛了我们
+Kiwi happened.
+
+330
+00:20:23,055 --> 00:20:26,225
+‎是她把我们引到了这个陷阱
+She led us right into this trap.
+
+331
+00:20:26,308 --> 00:20:28,852
+<i>‎那个臭老太婆也和他们一伙了？</i>
+<i>That old hag's mixed up in this too?</i>
+
+332
+00:20:28,936 --> 00:20:31,605
+<i>下次见到她我一定会宰了她</i>
+<i>She's a fucking flatline when I see her next.</i>
+
+333
+00:20:37,861 --> 00:20:39,446
+‎该死！又来了！
+Dammit! Here we go again!
+
+334
+00:20:41,740 --> 00:20:45,369
+‎草，草，草！军用科技的人都疯了！
+Shit, shit, shit!Militech needs to fucking chil!
+
+335
+00:20:45,994 --> 00:20:49,039
+‎我这辈子从来没见过这么高的硬件规格
+Never seen anything this high-spec in my life.
+
+336
+00:20:49,122 --> 00:20:51,250
+装着这玩意要怎么走路啊？
+How do you even move around in that thing?
+
+337
+00:20:51,333 --> 00:20:53,794
+<i>‎内部装有两个小型推进器</i>
+<i>Comes with two compact AV thrusters built in.</i>
+
+338
+00:20:53,877 --> 00:20:56,171
+<i>就是浮空车上的那种</i>
+<i>Same kind you get on an AV.</i>
+
+339
+00:20:56,255 --> 00:21:00,509
+<i>除此之外‎还有荒坂设计的重力改造原型机</i>
+<i>On top of that, Arasaka engineered in a gravity modification prototype.</i>
+
+340
+00:21:04,221 --> 00:21:08,392
+<i>‎能产生单向的重力场，还有磁力</i>
+<i>It can generate unidirectional grav fields, magnetic forces, too.</i>
+
+341
+00:21:08,475 --> 00:21:11,144
+‎那是磁力生成器？
+That there the mag field generator?
+
+342
+00:21:15,482 --> 00:21:16,900
+老天爷啊！
+Holy hell!
+
+343
+00:21:16,984 --> 00:21:19,111
+‎一瞬间就把整个小队都打爆了
+That's a whole squad he just mowed down.
+
+344
+00:21:19,194 --> 00:21:22,489
+天啊，他同时也在用斯安威斯坦
+Oh, geez. He's using his Sandy, too.
+
+345
+00:21:37,796 --> 00:21:42,134
+啥？
+Huh?
+
+346
+00:21:44,928 --> 00:21:46,096
+‎他飞起来了！
+He's flying!
+
+347
+00:21:46,179 --> 00:21:47,848
+‎那就是重力场？
+Is that thing the grav field?
+
+348
+00:21:54,730 --> 00:21:56,565
+<i>‎实地测试结果各不相同</i>
+<i>Shown to be inconsistent in field tests.</i>
+
+349
+00:21:57,566 --> 00:21:58,692
+<i>‎使用者</i>
+<i>Those who are wielding it,</i>
+
+350
+00:21:58,775 --> 00:22:01,069
+<i>‎通常无法承受给神经系统带来的巨大负荷</i>
+<i>can't withstand the strain on their nervous system.</i>
+
+351
+00:22:02,988 --> 00:22:07,868
+<i>‎需要超乎常人的忍耐力才能使用这样的义体</i>
+<i>It requires someone with an abnormally high tolerance for cyberware integration.</i>
+
+352
+00:22:07,951 --> 00:22:10,662
+<i>就是说这完全是通向赛博精神病的单程票</i>
+<i>Sure fire way to go cyberpsycho, you mean.</i>
+
+353
+00:22:22,382 --> 00:22:23,925
+糟了，他被干掉了吗
+No. They got our boy?
+
+354
+00:22:24,509 --> 00:22:25,927
+<i>‎大卫</i>
+<i>David.</i>
+
+355
+00:22:34,394 --> 00:22:35,687
+‎他没事！
+Kid's still going.
+
+356
+00:22:36,271 --> 00:22:38,065
+是啊，身体是没事，但…
+Yeah, his body is, but…
+
+357
+00:22:38,148 --> 00:22:39,608
+<i>‎用得时间越长</i>
+<i>The longer one uses it,</i>
+
+358
+00:22:39,691 --> 00:22:43,612
+<i>义体上限过载的风险就越高</i>
+<i>the higher the risk of bodily cyberware capacity overload.</i>
+
+359
+00:22:43,695 --> 00:22:45,155
+<i>但也能这么说</i>
+<i>But being said,</i>
+
+360
+00:22:45,822 --> 00:22:48,075
+<i>短暂获得的超强战力…</i>
+<i>the power it generates in the short-term…</i>
+
+327
+00:22:48,909 --> 00:22:49,618
+‎（威胁已完全排除）
+
+361
+00:22:51,912 --> 00:22:55,582
+<i>‎远远超出我们的想像…</i>
+<i>…is unlike anything on this side of sanity.</i>
+
+362
+00:23:05,133 --> 00:23:06,301
+大卫？
+David?
+
+363
+00:23:12,849 --> 00:23:15,519
+<i>法拉第会后悔的</i>
+<i>Faraday's gonna regret playing us like dogs.</i>
+
+364
+00:23:15,602 --> 00:23:17,896
+<i>我们得‎救出露西</i>
+<i>And we're getting Lucy out of there.</i>
+
+365
+00:23:17,979 --> 00:23:19,147
+但大卫...
+But David…
+
+366
+00:23:19,231 --> 00:23:21,149
+曼恩说过要‎同甘共苦
+Maine said everyone gets a fair shake.
+
+367
+00:23:22,359 --> 00:23:24,528
+‎这也是我唯一的原则
+That's the only way I operate too.
+
+368
+00:23:27,197 --> 00:23:28,907
+‎好，算我一个
+Sign me up, choomba.
+
+369
+00:23:29,783 --> 00:23:31,618
+‎直奔地狱吧
+Into the fire.
+
+
+337
+00:25:06,421 --> 00:25:11,426
+‎字幕翻译：徐晨

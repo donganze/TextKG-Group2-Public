@@ -1,0 +1,1543 @@
+60000
+00:00:06,464 --> 00:00:08,675
+‎Netflix 动漫剧集
+双语字幕合并：cipher0
+精校：Nicholas
+
+1
+00:02:15,426 -->  00:02:16,512
+<i>‎有动静吗？</i>
+<i>Any movement?</i>
+
+1
+ 00:02:16,613 --> 00:02:18,012
+<i>‎没，没有人进出</i>
+<i>Dead. Nothing in, nothing out.</i>
+
+2
+00:02:18,013 --> 00:02:19,347
+<i>草他妈的</i>
+<i>Motherfucker.</i>
+
+3
+00:02:19,430 --> 00:02:22,392
+<i>‎被法拉第说中了，他换地方了</i>
+<i>Faraday had it right.He swapped venues.</i>
+
+4
+00:02:22,475 --> 00:02:24,060
+<i>‎确实是我们搞砸了</i>
+<i>Ah! Dropped the ball on this.</i>
+
+5
+00:02:24,144 --> 00:02:26,020
+<i>抱歉，但事情已经发生了</i>
+<i>Sorry. It's a lost cause by now.</i>
+
+6
+00:02:26,104 --> 00:02:29,524
+荒坂在一块被盗的地盘上搞大规模清理，不是吧？
+Arasaka's cleaning a house over a stolen stretch, it can't be, eh?
+
+7
+00:02:29,607 --> 00:02:33,111
+嗯..他们没收了你的车，整件事情变得一团糟
+Hmm. Taking your ride,whole thing makes a highway shit.
+
+8
+00:02:33,194 --> 00:02:35,864
+真希望法拉第能告诉我们到底这他妈到底是怎么回事
+I wish Faraday tells us what the fuck we're after.
+
+9
+00:02:35,947 --> 00:02:38,992
+‎那句话怎么说来着，最大的鱼总是逃掉的那条？
+What's that thing,"Biggest fish is the one that got away"?
+
+10
+00:02:39,075 --> 00:02:41,035
+‎要我继续调查田中吗？
+Should I dig deeper on Tanaka?
+
+11
+00:02:41,703 --> 00:02:44,747
+‎不必了 我不想打听荒坂公司的情报
+No, sniffing around Arasaka's business is a fixer's job.
+
+12
+00:02:44,831 --> 00:02:46,875
+那是中间人的活
+It's on him to give us a lead.
+
+13
+00:02:46,958 --> 00:02:48,877
+‎“我发号施令 你服从办事
+Wouldn't ask too much to say,
+
+14
+00:02:48,960 --> 00:02:52,088
+‎这就是我们的交易规则”
+"I pay you to check the boxes off my list."
+
+15
+00:02:52,172 --> 00:02:55,592
+‎好吧，不过我还是挺好奇的...
+Sure, but…curiosity is killing me.
+
+16
+00:02:55,675 --> 00:02:58,636
+‎就让我看看琦薇能挖到什么吧
+Let me see Kiwi on it.See what she can find.
+
+17
+00:02:58,720 --> 00:03:01,055
+反正也拦不住你是吧，宝贝
+It ain't going to stop you,baby doll.
+
+18
+00:03:01,139 --> 00:03:05,560
+‎不如找点乐子 消磨消磨时间
+Meantime, you and me, let's go to town.
+
+18
+00:03:15,778 --> 00:03:17,363
+‎（来电：大卫）
+
+19
+00:03:17,488 --> 00:03:20,950
+<i>‎小鬼 我现在很忙</i>
+<i>Bad, bad time kid. Now's bad.</i>
+
+20
+00:03:21,034 --> 00:03:24,037
+‎有任务吗？没人联系我啊
+Uh the word. What's the word?I hadn't heard anything.
+
+21
+00:03:24,120 --> 00:03:27,582
+<i>‎跟你说了 有工作会联系你的</i>
+<i>Said I'd call if any giggly popped up.</i>
+
+22
+00:03:27,665 --> 00:03:30,001
+‎现在没工作吗？我什么都愿意做
+Nothing? Still nada?Take whatever you got.
+
+23
+00:03:30,084 --> 00:03:32,086
+<i>‎不要急，菜鸟</i>
+<i>Desperate looks ugly, rookie.</i>
+
+24
+00:03:32,170 --> 00:03:35,298
+<i>上次给你的钱已经花光了吗？</i>
+<i>Ed's all gone? Blow your last cut already?</i>
+
+25
+00:03:35,381 --> 00:03:38,051
+‎不是钱的问题
+Not Eddies. It's not what I mean.
+
+
+26
+00:03:38,134 --> 00:03:40,637
+‎我想要多学点工作的事
+Learning, learning the ropes, me.
+
+27
+00:03:40,720 --> 00:03:43,056
+‎不能总依赖别人
+You can't be my crutch.
+
+28
+00:03:43,139 --> 00:03:44,599
+<i>‎是你说的，对吧？</i>
+<i>Said yourself, right?</i>
+
+29
+00:03:45,725 --> 00:03:47,185
+‎好吧，知道了
+Right, fine.
+
+30
+00:03:48,394 --> 00:03:50,063
+‎嘿，我在找阿多
+Hey! I'm looking for Aldo.
+
+31
+00:03:50,146 --> 00:03:52,690
+‎什么？谁找我？
+Yeah? Who's looking now?
+
+32
+00:03:52,774 --> 00:03:54,734
+‎曼恩，他叫我来的
+Maine. He sent me.
+
+33
+00:03:54,817 --> 00:03:57,362
+哈？你就是戴维斯吗？
+Ha? You Davis then?
+
+34
+00:03:57,445 --> 00:03:58,988
+额...
+Uh…
+
+35
+00:03:59,072 --> 00:04:01,241
+‎我叫大卫
+I'm David.
+
+36
+00:04:01,250 --> 00:04:01,570
+‎戴维斯？
+Davis?
+
+36
+00:04:01,571 --> 00:04:05,370
+‎我叫大卫！不是戴维斯！是大卫！
+It's David! Not Davis! David!
+
+37
+00:04:05,453 --> 00:04:08,748
+‎你他妈的吼啥，个没教养的婊子养的.
+What are you screaming for,rude motherfucker?
+
+38
+00:04:08,831 --> 00:04:11,542
+我听得见！大卫是吧.
+Got it. David. Heard you.
+
+39
+00:04:11,626 --> 00:04:13,670
+你是皮拉的小弟？
+You're Pilar's carrying pigeon, yeah?
+
+40
+00:04:13,753 --> 00:04:14,712
+‎皮拉的小弟？
+Pilar's?
+
+41
+00:04:15,546 --> 00:04:17,048
+就是你吧，不是吗？
+It was you, wasn't it?
+
+42
+00:04:17,131 --> 00:04:21,469
+‎把荒坂的豪车撞烂的小子？
+The punk kid who cleft and junked Arasaka limo? Hell of an entrance.
+
+43
+00:04:21,552 --> 00:04:24,472
+对...那是我第一次出来工作
+Yeah… my first real gig.
+
+44
+00:04:24,555 --> 00:04:27,725
+‎那辆轿车至少值五千欧
+Could have collected five fat spots for it at least.
+
+45
+00:04:27,809 --> 00:04:30,019
+‎如果你当时没撞得稀巴烂的话
+if you hadn't gone and turned it to scrap.
+
+46
+00:04:30,103 --> 00:04:32,563
+嗯，我下次就知道了
+Well, there's always next time.
+
+
+47
+00:04:32,647 --> 00:04:34,274
+‎我下次会做得更好！
+I'll do better next time!
+
+48
+00:04:36,401 --> 00:04:38,027
+‎你说下次？
+Next time, eh?
+
+49
+00:04:38,111 --> 00:04:42,031
+‎好吧，我猜下次就能知道你上次是不是踩了新人狗屎运了
+Well, I guess, we'll see you if last time wasn't just a beginner's luck.
+
+50
+00:04:42,115 --> 00:04:43,034
+‎你什么意思？
+What do you mean by that?
+
+50
+00:04:43,115 --> 00:04:45,034
+‎别往心里去
+Nothing personal.
+
+51
+00:04:45,118 --> 00:04:49,497
+‎我们很快就会知道你是一坨屎还是一颗屎渣了
+We'll find out soon if you're a shit or just another shit's stain.
+
+52
+00:04:50,081 --> 00:04:52,583
+听说沃森区的赛博疯子了吗？
+Hear about that C-Psych alone in Watson?
+
+53
+00:04:52,667 --> 00:04:54,419
+‎最近不停出现
+They just keep popping up.
+
+54
+00:04:54,502 --> 00:04:57,213
+‎是啊，杀了两个巡警
+Yeah, two men patrol flat-lined just like that.
+
+55
+00:04:57,297 --> 00:05:00,383
+‎我看了带子，真是个悲剧
+Yeah. Saw the scroll, poor fuckers.
+
+56
+00:05:00,466 --> 00:05:01,676
+‎单凭一个发射器
+A single launcher hit
+
+57
+00:05:01,759 --> 00:05:04,304
+就把人变成浆糊
+turned them both into canned easy-peasy.
+
+58
+00:05:11,060 --> 00:05:12,145
+嘿,大卫！
+Hey, David, my man!
+
+59
+00:05:12,228 --> 00:05:14,220
+近来可好？
+What's going on? Everything good?
+
+59
+00:05:14,228 --> 00:05:15,481
+‎我...额，好
+I am-- Uh, yeah!
+
+60
+00:05:15,565 --> 00:05:17,734
+‎怎么了？需要帮忙吗？
+What's up, chum? You need something?
+
+61
+00:05:17,817 --> 00:05:19,027
+额，是啊.
+Uh, yeah!
+
+62
+00:05:19,110 --> 00:05:21,946
+‎这是曼恩给皮拉的包裹，皮拉在吗？
+Got this package here from Maine.Is Pilar here?
+
+63
+00:05:22,030 --> 00:05:23,031
+‎额！
+Ugh!
+
+64
+00:05:23,114 --> 00:05:24,365
+‎哥！有你的包裹！
+Yo, bro, it's for you!
+
+65
+00:05:24,449 --> 00:05:25,867
+‎他是你哥？
+He's your brother?
+
+
+66
+00:05:25,950 --> 00:05:27,952
+‎曼恩的包裹！赶紧滚过来拿.
+Maine sent you something. Come get it.
+
+67
+00:05:29,203 --> 00:05:30,538
+‎奶奶的可算是到啦！
+Fucking finally!
+
+68
+00:05:31,247 --> 00:05:35,460
+哇哦！‎你知道有多少人为了这个义手打得头破血流吗？
+Wow! Is that the boy who'd killed for a pair of cyberhands like this?
+
+69
+00:05:35,543 --> 00:05:37,628
+‎太炫啦！
+Supreme!
+
+70
+00:05:37,712 --> 00:05:41,549
+你想让我请你走吗，还是？
+You want me to excuse you or..?
+
+71
+00:05:41,632 --> 00:05:43,843
+‎他还有别的指示留给我吗？
+Got anything else for me to do or is that it?
+
+72
+00:05:43,926 --> 00:05:46,471
+哥，还有别的事吗？
+Bro, that's it for today?
+
+73
+00:05:46,554 --> 00:05:48,181
+没，快让他滚吧！
+Yeah, fuck off!
+
+74
+00:05:48,264 --> 00:05:50,808
+还有丽贝卡 别忘了给他点小费
+And, Becca, tip him on his way out.
+
+75
+00:05:50,892 --> 00:05:53,811
+‎去你妈的自己给 小气鬼！
+Fuck it up for yourself, cheap-ass!
+
+76
+00:05:53,895 --> 00:05:55,355
+‎这还防弹！
+It's bulletproof!
+
+77
+00:05:55,438 --> 00:05:57,732
+‎今天这样就算下班了吗？
+So is that everything? Do I clock out now?
+
+78
+00:05:57,815 --> 00:05:59,942
+‎额...看来是的
+Uh… Yeah, whatever.It looks that way to me.
+
+79
+00:06:00,026 --> 00:06:01,235
+‎那就搞定了
+Uh, nova, I guess.
+
+80
+00:06:02,904 --> 00:06:05,239
+‎天啊！小费给这么多吗？
+Whoa! That's a tip?
+
+81
+00:06:05,323 --> 00:06:07,742
+‎大卫, 你可真可爱
+David, You're fucking adorable.
+
+82
+00:06:07,825 --> 00:06:10,578
+‎回头见，小哥哥
+See you soon, dimples.
+
+78
+00:06:12,705 --> 00:06:13,539
+‎（来电：露西）
+
+
+83
+00:06:13,664 --> 00:06:15,416
+<i>嘿，‎你今晚有空吗？</i>
+<i>Hey, are you free tonight?</i>
+
+
+85
+00:06:24,217 --> 00:06:25,968
+‎你来了？
+You showed up?
+
+86
+00:06:26,052 --> 00:06:28,513
+‎是你叫我来的啊
+You told me to come, so I did.
+
+87
+00:06:28,596 --> 00:06:30,723
+‎是曼恩唠唠叨叨让我叫的
+Maine bullied me, so I had to.
+
+88
+00:06:30,807 --> 00:06:32,517
+‎什么？曼恩？
+What? Maine did?
+
+89
+00:06:33,142 --> 00:06:34,936
+<i>‎为什么是我？</i>
+<i>Why me?</i>
+
+90
+00:06:35,019 --> 00:06:38,106
+<i>‎收养流浪猫的人就该负责到底‎对吧？</i>
+<i>He a stray. You ain't never taken one in, a stray?</i>
+
+91
+00:06:38,189 --> 00:06:39,774
+<i>有点责任心嘛</i>
+<i>Show some responsibility.</i>
+
+92
+00:06:39,857 --> 00:06:42,485
+<i>‎但是决定留下他的人可是你 曼恩</i>
+<i>He's yours. You said to keep him.</i>
+
+93
+00:06:42,568 --> 00:06:45,196
+<i>‎哎呀，这小鬼一直磨我给他工作</i>
+<i>Come on.Kid's been hounding me for work.</i>
+
+94
+00:06:45,279 --> 00:06:48,866
+<i>‎‎看是要训练还干什么 让他闭嘴就是</i>
+<i>Whine-yap-yap. Walk that doug.Tucker him out.</i>
+
+95
+00:06:50,410 --> 00:06:51,744
+‎混蛋
+Assmunch.
+
+96
+00:06:51,828 --> 00:06:53,287
+‎真过分
+Fuck that guy!
+
+97
+00:06:53,371 --> 00:06:55,706
+‎其实，今天我也休息
+I'll say, it's my day-off too.
+
+98
+00:06:56,290 --> 00:06:57,959
+抱歉，把你拖进来了
+Sorry, you're stuck with me.
+
+99
+00:06:58,042 --> 00:07:02,755
+‎别介意啊但是，筷子腿，小身板，你看起来并不像当朋克的料
+No offense but, chopsticks, narrow torso, not exactly built like a punk.
+
+100
+00:07:02,839 --> 00:07:07,427
+‎我觉得再装一两个植入体会好很多
+With that frame, look prime to tweak out after one, maybe two more implants I'd say.
+
+101
+00:07:07,510 --> 00:07:09,846
+‎我没那么弱不禁风，如果你是这个意思的话
+I ain't weak,if that's what you're getting at.
+
+102
+00:07:09,929 --> 00:07:11,180
+那‎试试看吧
+Keep up then.
+
+103
+00:07:15,685 --> 00:07:17,395
+‎用过吗？
+Ever use one?
+
+104
+00:07:18,312 --> 00:07:19,355
+‎没有
+Nope.
+
+105
+00:07:19,439 --> 00:07:21,941
+‎葛洛莉亚从来没让你带一把？
+Gloria never let you carry?
+
+106
+00:07:22,024 --> 00:07:23,484
+‎是时候了
+It's time, we change that.
+
+107
+00:07:23,568 --> 00:07:26,529
+怎么样？只要你想学我就可以教你几招
+What do you say? I could teach you some tricks if you want.
+
+108
+00:07:26,612 --> 00:07:30,491
+‎我觉得，有斯安威斯坦 所以没关系
+Think. Sandevistan. I'll stick with that.
+
+109
+00:07:54,222 --> 00:07:54,891
+<i>‎什么事？</i>
+<i>Yeah?</i>
+
+110
+00:07:55,641 --> 00:07:58,311
+‎我一直在想，你真的是个黑客吗？
+I'm wondering. Are you a real netrunner?
+
+111
+00:07:58,394 --> 00:07:59,604
+‎是啊，怎么？
+Clearly. And?
+
+112
+00:07:59,687 --> 00:08:03,024
+‎没什么，但是黑客也需要跑步吗？
+Nothing. Just why would netrunners have to, you know, run.
+
+113
+00:08:03,107 --> 00:08:07,236
+‎黑客也是赛博朋克‎没什么不同 都要训练
+Netter's edge. Runner's a runner.Good stamina can take you far.
+
+114
+00:08:36,516 --> 00:08:40,102
+<i>‎你从现在开始不要再东躲西藏的行动了，听到了吗？</i>
+<i>You don't fly your crip out cover from now on. You fill me, doug?</i>
+
+115
+00:08:41,187 --> 00:08:44,941
+‎想当赛博朋克‎，枪可要像安全套一样随时携带
+Every single day you check, wallet,cock sock in your damn iron.
+
+116
+00:08:45,525 --> 00:08:49,278
+‎当然,也有些黑客‎完全依赖义体
+Sure, some punks strictly hack,will go straight chrome.
+
+117
+00:08:49,362 --> 00:08:52,031
+‎但在你能够完全依赖义体前，
+But it will be a while before you can keep your ass alive
+
+118
+00:08:52,114 --> 00:08:53,783
+可能还需要一段时间
+using just cyberware.
+
+119
+00:08:54,534 --> 00:08:59,080
+‎在那之前想保住小命，枪就是最好的备选方案
+Until that time comes,this piece will be your backup plan.
+
+120
+00:09:05,836 --> 00:09:07,000
+‎那个…
+So, hey.
+
+120
+00:09:07,001 --> 00:09:07,838
+咋了？ 
+What now?
+
+121
+00:09:07,922 --> 00:09:09,549
+‎你今年多大啊？
+How old are you anyway?
+
+122
+00:09:35,533 --> 00:09:37,034
+‎你跟露西最近怎么样？
+How're things going on with Lucy?
+
+123
+00:09:37,118 --> 00:09:38,119
+额？
+Huh?
+
+124
+00:09:38,202 --> 00:09:39,287
+对你还好吗？
+Treating you right?
+
+125
+00:09:40,204 --> 00:09:43,207
+‎抱歉 我的意思是
+Sorry. I didn't mean…That cam out wrong.
+
+126
+00:09:43,291 --> 00:09:46,127
+‎你的技术和年龄不太成正比
+It's just, your age, your skills,they don't add up.
+
+127
+00:09:46,210 --> 00:09:48,462
+‎技术和年龄完全无关
+Blame Math were it ain't applicable.
+
+128
+00:09:48,546 --> 00:09:50,464
+‎全靠才能和努力
+It's aptitude and hard work.
+
+129
+00:09:50,548 --> 00:09:54,218
+‎会因为年龄而轻视能力的人‎恐怕是个蠢货吧
+So get that straight. Only gonks talk on others based on age.
+
+130
+00:09:54,802 --> 00:09:55,678
+‎比如谁？
+Gonks like?
+
+131
+00:09:55,761 --> 00:09:57,638
+‎某些长臂科技狂
+Long-limb techies.
+
+
+133
+00:10:21,954 --> 00:10:24,290
+<i>‎“对我还好”是什么意思？</i>
+<i>What do you mean by "treating her right"?</i>
+
+134
+00:10:24,373 --> 00:10:27,209
+‎哈！你们还没到那一步吗？
+Huh! It means you haven't done nothing?
+
+135
+00:10:27,293 --> 00:10:29,086
+你到底想说什么啊？
+What are we talking about, exactly?
+
+136
+00:10:29,170 --> 00:10:32,840
+‎大卫‎啊，我一窍不通的小菜鸟，你需要一位专业搭档
+David, my clueless junior.You need a pro pair.
+
+137
+00:10:32,923 --> 00:10:36,886
+我觉得你应该明白，我指的可不仅仅是工作上的
+And I think you know, I ain't just talking about any edge right sense.
+
+138
+00:10:39,722 --> 00:10:42,350
+<i>‎是吗？那天我看到你们俩聊天以为关系不错呢</i>
+<i>Really? Thought I saw you two hitting it off the other day.</i>
+
+139
+00:10:43,309 --> 00:10:45,936
+就‎豪车抢劫庆功派对那会儿
+Back at the black party,post limo heist.
+
+140
+00:10:46,020 --> 00:10:49,857
+‎他有时喜欢装成前辈的样子
+He acts like a mentor sometimes then turns around, gets grabby.
+
+141
+00:10:49,940 --> 00:10:53,861
+‎还总是毛手毛脚的，‎所以我电了他一下 叫他滚
+And that night, so I fried him slightly fucked-off real quickly after that.
+
+142
+00:10:56,447 --> 00:10:56,865
+‎那么你呢？？
+And you?
+
+142
+00:10:56,865 --> 00:10:57,865
+我？
+Me?
+
+143
+00:10:58,449 --> 00:11:00,701
+‎你是真的想成为赛博朋克吗？
+You serious about edgerunning?
+
+144
+00:11:08,959 --> 00:11:11,003
+<i>‎我对她没有那个意思</i>
+<i>I'm not into her like that.</i>
+
+145
+00:11:11,087 --> 00:11:13,506
+‎哎哟，小子你的心思不能更明显了
+Come on kid, we've all got eyes.
+
+146
+00:11:13,589 --> 00:11:17,635
+‎至少她对我没那个意思
+Or, at least she's isn't into me like that.
+
+147
+00:11:17,718 --> 00:11:19,387
+‎可能是吧
+Yeah, probably.
+
+148
+00:11:29,605 --> 00:11:30,731
+‎为什么问这个？
+Why do you ask?
+
+149
+00:11:30,815 --> 00:11:33,442
+‎老实说 你不像那个类型的人
+To be honest, just don't strike me that type.
+
+150
+00:11:33,526 --> 00:11:35,027
+你这什么意思？
+What is that mean?
+
+151
+00:11:35,111 --> 00:11:36,362
+‎说啊！
+Tell me!
+
+152
+00:11:48,499 --> 00:11:51,043
+<i>我已经懒得去纠结那里有多少是真实的</i>
+<i>I'm sick of trying to figure it out, you know.</i>
+
+153
+00:11:52,169 --> 00:11:53,671
+啥意思？
+Meaning, what man?
+
+154
+00:11:53,754 --> 00:11:55,631
+‎她说想去月球
+Said she wants to go to the moon.
+
+155
+00:11:55,715 --> 00:11:57,007
+‎月球？
+The damn moon?
+
+156
+00:11:57,091 --> 00:11:59,343
+是啊，我觉得那是她的梦想
+Yeah. I guess it's her dream or whatever.
+
+157
+00:12:27,037 --> 00:12:28,914
+‎看不出 你跑得还挺快
+Turned out, you're a lot faster than you look.
+
+158
+00:12:28,998 --> 00:12:30,666
+是啊.
+Yeah, yeah.
+
+159
+00:12:30,750 --> 00:12:33,753
+‎真的 比我预期的快
+No, seriously.Glad you could keep up with me.
+
+160
+00:12:33,836 --> 00:12:37,506
+‎我不想从一直领先的人口中听到这句
+If that's suppose to be a pep talk,no need. I don't go down, easy.
+
+161
+00:13:15,920 --> 00:13:18,506
+<i>从没听过她这么说过（去月球）</i>
+<i>Never mentioned nothing about that to me.</i>
+
+162
+00:13:19,340 --> 00:13:20,591
+‎果然都是骗人的吗？
+You're thinking she lied?
+
+163
+00:13:20,674 --> 00:13:23,010
+‎谁知道呢？直接自己问她不就得了嘛.
+Who knows? Just ask her.
+
+164
+00:13:23,093 --> 00:13:27,681
+我感觉她当时只是在拖延时间，但...
+I mean, she was probably just stalling me, but…
+
+165
+00:13:27,765 --> 00:13:32,228
+她用了特殊的超梦带我去了月球.
+Well, she took me to the moon,with special BD she had.
+
+166
+00:13:32,311 --> 00:13:34,104
+‎你俩还上过月球约会？
+You two went on a date to the moon?
+
+167
+00:13:34,188 --> 00:13:38,609
+‎妈呀,在夜之城 没有比这更浪漫的了
+Shit, doug! You don't get much more romantic than that in Night City.
+
+168
+00:13:47,743 --> 00:13:49,495
+<i>‎来 这是训练法的芯片</i>
+<i>Here, a training regimen.</i>
+
+169
+00:13:50,329 --> 00:13:54,375
+‎这只是最低标准的训练.‎今天是我带你练的最后一天
+The bare minimum you should know.No more hand holding after today.
+
+170
+00:13:55,084 --> 00:13:58,879
+如果你是认真的那就先能跟上我再说，然后再...
+If you're serious about this, you're going to push hard to keep up. And then…
+
+171
+00:13:59,713 --> 00:14:00,965
+‎再怎么样？
+And then, what?
+
+165
+00:14:06,136 --> 00:14:07,471
+‎（义体肺片04 超值价军用盈余装备半价 免运费）
+
+172
+00:14:21,569 --> 00:14:23,904
+<i>‎她跟你们多久了？</i>
+<i>How long has she been running for your crew?</i>
+
+173
+00:14:25,072 --> 00:14:28,784
+额,大约一年？琦薇带她来的
+Uh, maybe a year.Kiwi brought her in.
+
+174
+00:14:28,868 --> 00:14:32,037
+‎说她是天才，但不太合群
+Said she'd found a natural,real cold feet.
+
+175
+00:14:32,121 --> 00:14:33,080
+‎在那之前呢？
+And before that?
+
+176
+00:14:33,163 --> 00:14:36,876
+我说过了小鬼，如果你真的对她感兴趣直接自己去问她不就得了
+Like I said, ask her yourself if you're interested, kid.
+
+177
+00:14:36,959 --> 00:14:39,420
+‎我对别人的过去没什么兴趣
+I don't give two shits about people's past.
+
+178
+00:14:39,503 --> 00:14:42,548
+只要能跟我认真合作就行
+As long as they pull their weight on the job, we're good.
+
+179
+00:14:42,631 --> 00:14:44,550
+‎我想也是
+That suits me just fine.
+
+174
+00:14:50,514 --> 00:14:52,057
+‎（葛洛莉亚马丁内斯）
+
+180
+00:15:08,198 --> 00:15:09,491
+‎嘿，吵死了！
+Hey! Quiet down!
+
+181
+00:15:11,118 --> 00:15:13,245
+‎可恶！
+Damn it!
+
+182
+00:15:15,247 --> 00:15:16,874
+他干嘛要在那尿？
+Why he's pissing up there?
+
+183
+00:15:16,957 --> 00:15:18,000
+安静！
+Oh, mute!
+
+183
+00:15:18,001 --> 00:15:18,876
+太恶心了！
+Gross!
+
+184
+00:15:18,959 --> 00:15:23,130
+‎你是有什么毛病？当街撒尿的白痴！
+Uh! What's your problem, Chume?Why are you pissing in the street, huh?
+
+185
+00:15:23,714 --> 00:15:25,883
+嘿哥们，装傻吗？
+Hey, man! Playing dumb?
+
+186
+00:15:25,966 --> 00:15:27,468
+‎不要理他，皮拉
+Leave him alone, Pilar.
+
+187
+00:15:27,551 --> 00:15:29,887
+‎走了老哥
+Bye. Bye, bro.
+
+187
+00:15:27,551 --> 00:15:29,887
+‎你还想对着我们打手冲吗？
+You got to show us your stroke?
+
+188
+00:15:30,971 --> 00:15:33,766
+我在跟你说话！你聋了吗？
+You hard in hearing, chuva?I'm talking to you.
+
+189
+00:15:33,849 --> 00:15:37,353
+‎听好了混蛋，这里不能随地大小便
+Listen up. This isn't your water in turf, asshole.
+
+190
+00:15:37,436 --> 00:15:39,772
+‎知道吗？这条人行道属于我们
+And guess what,we don't like pestering pissed.
+
+191
+00:15:39,855 --> 00:15:41,815
+听清楚了吗？
+Are we clear on that?
+
+192
+00:15:41,899 --> 00:15:44,777
+现在马上乖乖的然后...
+Now be a good asshole and pinch it off and keep that pecker so we could…
+
+193
+00:15:44,860 --> 00:15:47,279
+‎卧槽, 那他妈是塑料的吗？
+Oh, shit man! That's fucking plastic.
+
+194
+00:15:47,363 --> 00:15:49,657
+你把鸡巴都换成义体了？不疼吗？
+You chromed your dick? That hurts.
+
+195
+00:15:49,740 --> 00:15:52,952
+我看你肯定天天都用…
+Kicks me to the face. Hard as…
+
+196
+00:16:11,971 --> 00:16:13,389
+‎嘿...
+Hey…
+
+197
+00:16:17,726 --> 00:16:22,398
+‎大…卫...
+Da… vid…
+
+198
+00:16:24,483 --> 00:16:26,276
+‎快闪开...
+move…
+
+199
+00:16:49,591 --> 00:16:51,427
+别呆在那不动啊！
+Don't you freeze on me now!
+
+200
+00:16:51,510 --> 00:16:52,511
+‎皮拉被干掉了！
+Fucking captive!
+
+
+
+201
+00:16:52,594 --> 00:16:54,388
+给我！
+Give me that!
+
+202
+00:16:54,972 --> 00:16:57,057
+‎混蛋！
+Fucker!
+
+203
+00:16:57,141 --> 00:17:01,770
+你他妈个赛博精神病没资格杀他！
+You had no fucking right!You fucking cyber psycho.
+
+204
+00:17:04,440 --> 00:17:07,735
+‎蠢蛋 你也会性命不保的
+Crazy, little shit. Your flat now if you won't subtle.
+
+205
+00:17:07,818 --> 00:17:09,528
+‎放开我
+Let me go!
+
+206
+00:17:10,738 --> 00:17:13,115
+‎去死吧！
+Hi-yah! Die!
+
+207
+00:17:17,828 --> 00:17:19,997
+‎可恶 偏在这个节骨眼…
+Shit, of all times…
+
+208
+00:17:20,080 --> 00:17:22,041
+‎琦薇！重置丽贝卡的系统！
+Kiwi! Press Becca's lullaby!
+
+209
+00:17:22,124 --> 00:17:23,959
+‎好的
+On it.
+
+210
+00:17:27,212 --> 00:17:28,297
+露西呢？
+Where's Lucy?!
+
+211
+00:17:39,683 --> 00:17:41,518
+‎嘿,混蛋！
+Hey, asshole!
+
+212
+00:17:43,604 --> 00:17:44,897
+‎大卫，别.
+David, no!
+
+213
+00:18:02,122 --> 00:18:03,040
+你还好吗？
+You, okay?
+
+214
+00:18:03,123 --> 00:18:05,709
+‎我没事
+I'm fine.
+
+215
+00:18:06,668 --> 00:18:08,045
+‎太好了.终于结束了.
+Alright. It's now over.
+
+216
+00:18:10,214 --> 00:18:11,048
+‎你在流血...
+You're bleeding…
+
+217
+00:18:18,138 --> 00:18:19,556
+‎我才是唯一
+I'm the only bitch
+
+218
+00:18:19,640 --> 00:18:22,601
+有资格杀他的人…
+what's mine to kill.You took that from me.
+
+219
+00:18:27,564 --> 00:18:28,982
+别碰我.
+Don't touch me.
+
+220
+00:18:29,066 --> 00:18:30,943
+你受伤了，需要治疗吗？
+You're hurt? Need a booster?
+
+221
+00:18:31,026 --> 00:18:32,111
+不用了，我还好
+No. I'm good.
+
+222
+00:18:32,194 --> 00:18:35,614
+‎多莉欧，带露西去找义体医生
+Dorio, go and see a Ripper Doc. You should take her to our buddy.
+
+223
+00:18:35,697 --> 00:18:39,910
+‎我和琦薇等夜之城警局来人
+Kiwi and I now hang back here, take care of things 'till the pigs show to clean up.
+
+224
+00:18:39,993 --> 00:18:43,372
+‎这乱糟糟的 得有人留下来解释
+He's a pain in the ass, but someone has to explain this cluster fuck.
+
+225
+00:18:43,455 --> 00:18:46,375
+老大发话了.
+Boss man has spoken.
+
+
+226
+00:18:46,458 --> 00:18:49,920
+‎大卫 你跟他们一起去
+You too, kid. Stick with Lucy and Dorio.
+
+
+227
+00:18:50,003 --> 00:18:52,464
+我们会告诉我警察到底发生了什么
+We'll tell the badges exactly what went down.
+
+228
+00:18:52,548 --> 00:18:55,092
+‎他们会将此事列为赛博疯子肇事事件
+Fuck is chromed up to wazoo.It will be easy.
+
+229
+00:18:55,175 --> 00:18:58,512
+‎案件简单，问题也少。
+Minimal questions though filed on this cyber psycho incident and done.
+
+230
+00:18:58,595 --> 00:19:01,390
+-但是...‎       -我刚才看你能开枪了
+-Yeah but...  -I saw what you did back there, doug.
+
+231
+00:19:01,473 --> 00:19:04,017
+‎也该是时候成熟一点了
+It's hight time,you stop thinking like a rookie.
+
+232
+00:19:06,353 --> 00:19:07,813
+又是你们？
+Not you again!
+
+233
+00:19:07,896 --> 00:19:10,399
+我其实并没有医疗执照
+You know, I'm not a licensed physician.
+
+234
+00:19:10,482 --> 00:19:13,569
+无所谓 我也不是自愿过来的
+It doesn't matter. It's like I volunteered to come here.
+
+235
+00:19:13,652 --> 00:19:15,195
+‎这可真是 行吧
+Sure. Whatever.
+
+236
+00:19:15,279 --> 00:19:17,322
+‎我自己可以
+I'm going alone.
+
+237
+00:19:17,406 --> 00:19:20,160
+大卫 ‎等大夫处理好了你就送她回去,没问题吧
+Make sure, you get her home when she's clean, alright.
+
+238
+00:19:20,243 --> 00:19:21,243 
+喂！你这就走了？
+What! You're leaving.
+
+238
+00:19:21,244 --> 00:19:23,495
+曼恩说你可以开他的车
+Maine said you could take his wheels.
+
+239
+00:19:30,002 --> 00:19:32,045
+‎露西！
+Uh! Hey! Lucy.
+
+240
+00:19:42,347 --> 00:19:43,266
+到这里就好
+Here's fine.
+
+240
+00:19:43,500 --> 00:19:44,266
+好吧.
+Okay.
+
+241
+00:19:44,349 --> 00:19:46,768
+‎晚安
+Good night.
+
+
+242
+00:19:47,644 --> 00:19:50,439
+‎我，我们可以聊聊吗？
+Can，can we talk?
+
+243
+00:19:55,360 --> 00:19:56,195
+跟我来
+This way.
+
+244
+00:20:00,365 --> 00:20:03,118
+‎云太厚了
+Aw. Cloudy tonight.
+
+245
+00:20:03,202 --> 00:20:05,329
+还记得你上次给带我看的那个月球超梦吗？
+Remember that moon BD we did?
+
+246
+00:20:05,412 --> 00:20:07,581
+咱们玩得....很开心
+That was fun.
+
+247
+00:20:12,669 --> 00:20:15,380
+‎我也有话想找你聊
+I had something I wanted to talk about, too.
+
+248
+00:20:15,464 --> 00:20:16,298
+哈？
+Huh?
+
+249
+00:20:16,381 --> 00:20:19,718
+‎那天跟你说的话
+I know how it must look,but, it's true
+
+250
+00:20:19,801 --> 00:20:21,637
+不是瞎编的
+what I said then.
+
+251
+00:20:21,720 --> 00:20:24,264
+‎那真的是我第一次告诉别人
+It was actually the first time I told anyone.
+
+252
+00:20:24,348 --> 00:20:27,601
+太好了，我很开心
+Well, that's good. I like that.
+
+253
+00:20:27,684 --> 00:20:29,811
+你不是在骗我
+You know, the idea that you weren't lying.
+
+254
+00:20:30,395 --> 00:20:32,064
+‎那如果我现在在骗你呢？
+What if I'm lying now?
+
+255
+00:20:32,147 --> 00:20:33,116
+我不信
+I seriously doubt it.
+
+255
+00:20:33,147 --> 00:20:34,316
+‎为什么？
+Why not?
+
+256
+00:20:34,399 --> 00:20:35,069
+我就是不信
+I just don't see it.
+256
+00:20:35,070 --> 00:20:37,069
+疯子
+Crazy.
+
+257
+00:20:37,152 --> 00:20:39,696
+‎你应该早点说的
+You should've said something earlier and spilled it right away.
+
+258
+00:20:39,780 --> 00:20:41,448
+我做不到
+I couldn't.
+
+259
+00:20:41,531 --> 00:20:42,449
+‎为什么？
+What stopped you?
+
+260
+00:20:42,532 --> 00:20:44,701
+你对我那么生气
+You were so mad at me.
+
+261
+00:20:44,785 --> 00:20:46,078
+‎我没有生气
+I was not!
+
+262
+00:20:46,161 --> 00:20:48,080
+你有
+Or too.
+
+263
+00:20:48,163 --> 00:20:51,001
+‎我没生气 只是… 
+I wasn't pissed off or anything.It's just…
+
+264
+00:20:51,002 --> 00:20:52,585
+好吧 也许有点吧.
+Well, yeah. I guess I kind of was
+
+264
+00:20:52,586 --> 00:20:53,585
+‎看 你还是承认了
+See what I mean?
+
+265
+00:20:53,669 --> 00:20:57,589
+‎好吧 也许我是有点生气 但…‎我也不会因此讨厌你
+So, okay. Maybe, I was angry,but… it ain't like I'm holding a grudge.
+
+266
+00:20:59,675 --> 00:21:01,843
+‎我如果讨厌你 就不会救你了
+I wouldn't have jumped that raging psycho if I wasn't.
+
+267
+00:21:01,927 --> 00:21:02,595
+骗子
+Liar.
+267
+00:21:02,596 --> 00:21:03,595
+真的
+I'm serious.
+
+268
+00:21:03,679 --> 00:21:04,721
+‎不 那不是真的
+No, you would have.
+
+269
+00:21:04,805 --> 00:21:08,350
+‎你是那种 不论任何人遇险
+You're the guy who jumps in fire to rescue someone,
+
+270
+00:21:08,433 --> 00:21:12,145
+‎都会不假思索、奋不顾身
+anyone, even you know,you're going to get burned.
+
+271
+00:21:12,229 --> 00:21:13,689
+你就是那种人
+Just that type.
+
+272
+00:21:14,564 --> 00:21:17,359
+‎所以你觉得我做不到吗？
+Are we back to the you know mark thing?
+
+273
+00:21:17,442 --> 00:21:19,403
+‎曼恩觉得我行 
+Maine thinks I got what it takes.
+
+274
+00:21:19,486 --> 00:21:20,572
+为什么你…
+Why is it that you don't…
+
+274
+00:21:20,573 --> 00:21:22,072
+‎不是那个
+No, it's not that.
+
+275
+00:21:22,155 --> 00:21:25,534
+我知道你能成为一个厉害的赛博朋克
+I know you'd make a good edgerunner.
+
+276
+00:21:25,617 --> 00:21:27,661
+我觉得你已经是了
+You already are, I think.
+
+277
+00:21:27,744 --> 00:21:29,204
+‎那问题是什么？
+So what's the problem?
+
+278
+00:21:29,288 --> 00:21:33,000
+‎让你闻名世界的不会是‎当下风光的赛博朋克人生
+Don't make a name for yourself as a cyberpunk by how you live…
+
+279
+00:21:33,583 --> 00:21:35,711
+‎而是你战死的惨烈瞬间
+Make a name by how you die.
+
+280
+00:21:37,754 --> 00:21:40,132
+这样的人生 不适合你
+It's not the life or the end you deserve.
+
+281
+00:21:40,215 --> 00:21:43,427
+什么叫不适合我？我和你有什么不同？
+Was that even me?How am I different from you?
+
+282
+00:21:43,510 --> 00:21:46,179
+‎我已经无路可走了，这就是不同
+I've got nowhere else to go. This is it.
+
+283
+00:21:46,263 --> 00:21:47,431
+我们明明都一样，我也没有.
+And we're exactly the same.
+
+284
+00:21:47,514 --> 00:21:49,000
+‎我们是两个世界的人
+You and I are worlds apart.
+ 
+284
+00:21:49,000 --> 00:21:50,017
+哪两个世界？
+In what way?
+
+285
+00:21:54,104 --> 00:21:56,273
+‎我会亲自带你去，飞到月球上去
+I'm going to take you there myself,fly you to the moon.
+
+286
+00:21:58,108 --> 00:21:59,568
+我发誓！
+That's a promise!
+
+287
+00:22:09,619 --> 00:22:11,538
+‎我不想让你为我而死
+I don't want you to die on me.
+
+288
+00:22:29,973 --> 00:22:30,849
+‎我不会死的
+I won't.
+281
+00:24:06,611 --> 00:24:08,864
+‎字幕翻译：徐晨

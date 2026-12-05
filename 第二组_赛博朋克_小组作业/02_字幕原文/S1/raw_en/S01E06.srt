@@ -1,0 +1,1733 @@
+60000
+00:00:06,464 --> 00:00:08,675
+‎Netflix 动漫剧集
+双语字幕合并：cipher0
+精校：Nicholas
+
+
+1
+00:01:45,105 --> 00:01:47,774
+<i>‎早安 夜之城！</i>
+<i>Good morning, Night City!</i>
+
+2
+00:01:47,857 --> 00:01:52,028
+<i>‎一同迎接梦想之城崭新的一天</i>
+<i>Rise and shine for a new day in the City of Dreams…</i>
+
+3
+00:01:52,612 --> 00:01:54,739
+<i>‎今天上班又要迟到了</i>
+<i>Gonna be late to work again today.</i>
+
+4
+00:01:54,823 --> 00:01:57,867
+<i>‎有人还在做白日梦 想当下一个“老蛇”韦兰</i>
+<i>We've got gonks dreaming of becoming the next Weyland Boa Boa</i>
+
+5
+00:01:57,951 --> 00:02:01,412
+<i>‎害所有人堵车堵得动弹不得</i>
+<i>jamming up traffic for the rest of us!</i>
+
+6
+00:02:04,332 --> 00:02:07,919
+<i>‎老天 这个城市怎么搞的？‎一直吸引的是…</i>
+<i>What is it about this City that keeps attracting…</i>
+
+7
+00:02:08,503 --> 00:02:10,255
+<i>‎永远不要害怕冒险！</i>
+<i>Never fear the risk!</i>
+
+8
+00:02:16,511 --> 00:02:18,721
+<i>‎没错…</i>
+<i>That's right…</i>
+
+9
+00:02:23,518 --> 00:02:25,186
+<i>就在...</i>
+<i>It's…</i>
+
+10
+00:02:25,270 --> 00:02:26,187
+<i>‎曼恩</i>
+<i>Maine.</i>
+
+11
+00:02:26,271 --> 00:02:29,691
+‎你还没吃饭吧？拿着
+When did you last snarf anything? Here.
+
+12
+00:02:36,156 --> 00:02:40,368
+‎该死，你在发抖。义体在侵蚀你的神经 对吗？
+Damn it, you're shaking. All that chrome's messing with your nerves.
+
+13
+00:02:40,451 --> 00:02:44,330
+‎等这单做完，你得换个轻一点的义体了
+When this is all over, gotta refit,go lights back, reduce your load.
+
+14
+00:02:44,414 --> 00:02:47,584
+‎打个哆嗦而已，没什么好担心
+It's just some jitters.There's nothing to worry about.
+
+15
+00:02:48,793 --> 00:02:50,295
+你不能再这样下去了，宝贝
+You can't keep this up, babe.
+
+16
+00:02:50,378 --> 00:02:51,379
+去他妈的.
+Fuck that.
+
+17
+00:02:51,462 --> 00:02:54,340
+‎就这么点植入体不会…
+A little metal ain't gonna be enough to--
+
+18
+00:02:55,466 --> 00:02:56,593
+<i>‎曼恩？</i>
+<i>Maine?</i>
+
+19
+00:02:56,676 --> 00:02:58,344
+‎嘿！曼恩！
+Hey! Maine!
+
+20
+00:02:58,428 --> 00:03:02,599
+滚！没人比我更了解自己的身体！
+Fuck off! Ain't nobody gonna set my limits but me.
+
+21
+00:03:02,682 --> 00:03:05,101
+<i>‎我干这行 这么久都坚持下来了</i>
+<i>Made it this goddamn far without trouble.</i>
+
+22
+00:03:05,185 --> 00:03:07,478
+<i>‎绝不可能中途放弃</i>
+<i>I ain't about to backtrack now!</i>
+
+23
+00:03:07,562 --> 00:03:09,105
+<i>‎他妈的数据怎么还没好！</i>
+<i>Where's our fucking data?</i>
+
+24
+00:03:09,189 --> 00:03:11,232
+<i>‎琦薇已经在拼命潜入搜索了，没法再催她了.</i>
+<i>Kiwi's mid-dive, can't rush her.You know that!</i>
+
+25
+00:03:17,071 --> 00:03:20,200
+‎这里的ICE比我预想的还坚固
+ICE is harder to break through than I thought it'll be.
+
+26
+00:03:33,379 --> 00:03:35,924
+‎曼恩！住手！草，你在搞什…
+Maine! Stop! Shit! What're you…
+
+27
+00:03:36,007 --> 00:03:37,008
+‎喂！
+Hey!
+
+28
+00:03:42,180 --> 00:03:44,766
+琦薇？法尔科？
+Kiwi? Falco?
+
+29
+00:03:46,392 --> 00:03:48,978
+‎冷静下来了吗？
+You back with us?
+
+30
+00:03:49,062 --> 00:03:49,571
+‎多莉欧？
+Dorio?
+
+30
+00:03:49,571 --> 00:03:50,271
+该死的...
+Shit…
+
+31
+00:03:50,355 --> 00:03:53,775
+‎刚才怎么了？我们被攻击吗？
+What gives? What the hell happened?We got jumped?
+
+32
+00:03:54,859 --> 00:03:56,778
+‎琦薇怎么变这样了？
+And what happened to Kiwi--
+
+33
+00:03:58,863 --> 00:04:02,200
+<i>‎预计海岸区域会有强降雨</i>
+<i>The forecast shows heavy rainfall along the coast.</i>
+
+34
+00:04:02,283 --> 00:04:04,285
+<i>‎圣多明戈以及威斯特布鲁克</i>
+<i>Districts like Santo Domingo and Westbrook</i>
+
+35
+00:04:04,369 --> 00:04:06,913
+<i>‎从午夜到清晨时分有小雨</i>
+<i>are most heavily affected and are likely to see showers</i>
+
+36
+00:04:06,996 --> 00:04:08,623
+<i>有小雨...</i>
+<i>from midnight to sunrise…</i>
+
+36
+00:04:10,750 --> 00:04:12,627
+‎（来电：法尔科）
+
+37
+00:04:08,706 --> 00:04:10,416
+<i>请注意避雨</i>
+<i>So take the proper precautions.</i>
+
+38
+00:04:12,752 --> 00:04:15,713
+‎搞什么 法尔科？你不能把我们扔在这...
+What the fuck, Falco?You can't just drop by and not…
+
+39
+00:04:16,547 --> 00:04:19,259
+‎问曼恩？你就跟我说…
+Ask Maine? Why? You're here.
+
+40
+00:04:19,342 --> 00:04:22,220
+‎什么啊？
+So just tell me… Hey! Huh?
+
+41
+00:04:27,642 --> 00:04:30,019
+我简直没法相信.
+I can't believe this shit.
+
+
+42
+00:04:30,103 --> 00:04:32,730
+‎你说琦薇被送去急救了？为什么？
+You're saying Kiwi's out of commission?How?
+
+43
+00:04:32,814 --> 00:04:34,857
+‎她本来在潜入调查田中的案子吧？
+She was working Tanaka, right?
+
+44
+00:04:34,941 --> 00:04:36,442
+‎出了什么大问题吗？
+Something go way south?
+
+45
+00:04:36,526 --> 00:04:38,236
+‎这得问我旁边的这个混蛋
+You should ask the gonk next to me.
+
+46
+00:04:38,319 --> 00:04:39,195
+‎滚
+Fuck off.
+
+47
+00:04:40,363 --> 00:04:44,742
+‎当时她正被对方的ICE困住‎，曼恩却控制不住自己把她打了
+Maine punched her out when she ran into some ICE that snagged her. Lost it.
+
+48
+00:04:44,826 --> 00:04:47,578
+‎我觉得曼恩要去检查一下脑子
+To me, Maine needs his head checked.
+
+49
+00:04:47,662 --> 00:04:50,957
+‎冷静，曼恩，下次你发现失控症状的时候…
+Easy, Maine, if you start losing it--
+
+50
+00:04:56,254 --> 00:04:57,088
+‎什么意思？
+Hey…
+
+51
+00:04:57,672 --> 00:04:58,798
+‎什么的症状？
+"Losing it"?
+
+52
+00:04:58,881 --> 00:05:01,092
+赛博精神错乱
+That's right. Cyberpsychosis.
+
+53
+00:05:10,685 --> 00:05:12,353
+‎曼恩！等一下！
+Maine, hold up!
+
+54
+00:05:12,437 --> 00:05:13,563
+‎那个…
+Uh… Hey.
+
+55
+00:05:14,439 --> 00:05:17,483
+‎我听多莉欧说了，但…
+Dorio just told me. You know… But…
+
+56
+00:05:18,067 --> 00:05:20,528
+‎你会没事的对吧？不会像…
+You're gonna be all right, right?You're not gonna end up like--
+
+57
+00:05:20,611 --> 00:05:21,779
+‎没事？
+All right?
+
+58
+00:05:22,447 --> 00:05:25,491
+‎“没事”是什么意思？啊？小鬼？
+What's that mean, "all right"? Huh, kid?
+
+59
+00:05:25,575 --> 00:05:27,618
+‎你在问我会不会变成赛博疯子？
+Not a cyber psycho?
+
+60
+00:05:28,953 --> 00:05:31,247
+‎什么？你觉得我也会变成失控的疯子吗？
+What? You think I might be losing my grip?
+
+61
+00:05:31,331 --> 00:05:32,623
+‎曼恩，我不是那个意思
+Maine, I didn't mean to--
+
+62
+00:05:32,707 --> 00:05:35,335
+‎离我远点，滚开
+Give me a solid, lay off.
+
+63
+00:05:35,418 --> 00:05:37,670
+先顾好你自己吧，少他妈多管闲事
+Mind your own biz for a fucking change.
+
+64
+00:05:41,632 --> 00:05:43,926
+‎斯安威斯坦让你穿梭自如
+Think you're hot shit because you're faster than me?
+
+65
+00:05:44,010 --> 00:05:46,012
+‎就他妈以为自己了不起了？
+Because you're sporting a Sandevistan?
+
+66
+00:05:46,095 --> 00:05:48,639
+‎那原本就是我的
+Well, that was supposed to be mine.
+
+67
+00:05:54,520 --> 00:05:56,522
+‎我一路艰辛走了这么远
+I already made it this far.
+
+68
+00:05:56,606 --> 00:06:01,027
+‎不可能给义体降级，绝对不能是现在.
+I won't do it. Ain't no way I'm gonna start downgrading. Not now.
+
+69
+00:06:01,652 --> 00:06:04,655
+不能停下来，没有回头路
+Can't stop hunting. No turning back.
+
+70
+00:06:05,490 --> 00:06:08,659
+‎NCPD可能已经快要追上了
+NCPD probably snooped out our trail already.
+
+71
+00:06:08,743 --> 00:06:10,912
+这样的话我们最多只能拖到明早
+We only got until morning, if that.
+
+72
+00:06:10,995 --> 00:06:11,996
+你听懂了吗？
+You hearing me?
+
+73
+00:06:12,080 --> 00:06:13,664
+‎我说了不！
+I told you no!
+
+74
+00:06:13,748 --> 00:06:16,209
+‎你才是，到底懂不懂
+You're the one that needs to listen!
+
+75
+00:06:16,292 --> 00:06:19,045
+‎他是荒坂的…
+He's Arasaka…
+
+76
+00:06:20,546 --> 00:06:22,298
+‎我们放弃吧
+Let's call it off.
+
+77
+00:06:22,382 --> 00:06:24,425
+‎来吧，露西，我们走
+Come on Lucy, let's get outta here
+
+78
+00:06:24,509 --> 00:06:26,177
+‎不要勉强自己
+Don't gotta do nothing if you don't wanna.
+
+79
+00:06:26,260 --> 00:06:27,512
+不关你的事 大卫！
+Stay out of this, David!
+
+80
+00:06:27,595 --> 00:06:29,680
+‎可以把田中丢回原本的地方
+We can drop Tanaka where we nabbed him.
+
+81
+00:06:29,764 --> 00:06:31,432
+‎假装这一切都没发生过
+Pretend none of this happened from the start.
+
+82
+00:06:31,516 --> 00:06:33,351
+‎你说够了没有！
+You better knock it off!
+
+83
+00:06:33,434 --> 00:06:35,228
+嘿！我还没说完呢！
+Hey! I'm not done with you!
+
+84
+00:06:36,562 --> 00:06:38,940
+大卫 告诉我 我办得到
+David… Tell me I can do it.
+
+85
+00:06:39,023 --> 00:06:40,068
+‎什么？我以为你根本不想掺和...
+What… But I thought you didn't wanna--
+
+85
+00:06:40,068 --> 00:06:42,068
+‎告诉我！
+Say it!
+
+86
+00:06:42,151 --> 00:06:43,611
+你...
+You…
+
+87
+00:06:43,694 --> 00:06:46,239
+‎荒坂是什么样子 你根本毫无概念
+You don't get it. You don't understand.
+
+88
+00:06:46,322 --> 00:06:47,615
+我们没法这样扔下不管
+We can't just leave.
+
+89
+00:06:48,449 --> 00:06:50,660
+荒坂无时不刻都在监视着你我
+Arasaka is always watching.
+
+90
+00:06:50,743 --> 00:06:52,870
+无时不刻啊，我们不能就这样放弃
+Always. We can't just call it off.
+
+91
+00:06:53,454 --> 00:06:57,333
+‎我们别无选择了‎，我很清楚
+We don't have a choice. I know that.I just…
+
+92
+00:06:58,042 --> 00:07:00,503
+‎但是…我需要你来告诉我
+I need to hear you say it.
+
+93
+00:07:01,003 --> 00:07:02,463
+拜托了...
+Please…
+
+94
+00:07:05,758 --> 00:07:09,387
+‎听着，对不起露西。但我…
+Look. I'm sorry. But I…
+
+95
+00:07:10,096 --> 00:07:11,848
+‎我知道 你可以的
+I need you to do this.
+
+96
+00:07:13,349 --> 00:07:15,268
+‎我相信你，露西
+I believe in you, Lucy.
+
+97
+00:07:17,311 --> 00:07:18,605
+‎好，我干
+Fine. I'll do it.
+
+97
+00:07:18,605 --> 00:07:19,605
+‎什么？
+What?
+
+98
+00:07:19,689 --> 00:07:21,607
+‎条件是大卫跟我一起 
+But David has to come with me.
+
+99
+00:07:21,691 --> 00:07:23,693
+曼恩不能再进这个房间
+And Maine? He can't be in the room.
+
+100
+00:07:23,776 --> 00:07:26,112
+‎这是我的条件，接不接受由你
+My conditions. Take it or leave it.
+
+101
+00:07:29,198 --> 00:07:30,241
+好，‎随便了
+Fine. Whatever.
+
+102
+00:07:30,324 --> 00:07:34,120
+‎但是要保持联系，没15分钟更新一次
+But you'll have to keep us in the loop.Ping us every quarter hour.
+
+103
+00:07:34,203 --> 00:07:35,455
+‎时限是黎明前 知道了吗？
+You've got until dawn.
+
+104
+00:07:35,538 --> 00:07:37,248
+别搞砸了！
+Don't fuck this up!
+
+105
+00:07:38,291 --> 00:07:40,751
+大卫！曼恩人呢？
+David! Where's the lead head?
+
+106
+00:07:43,713 --> 00:07:44,881
+<i>我怎么会知道</i>
+<i>Hell, if I know.</i>
+
+105
+00:07:44,422 --> 00:07:48,092
+‎（来电：多莉欧）
+
+
+107
+00:07:52,847 --> 00:07:54,098
+‎曼恩！
+Maine!
+
+109
+00:07:58,436 --> 00:07:59,395
+‎多莉欧...
+Dorio…
+
+110
+00:08:00,646 --> 00:08:03,649
+‎嗨，你确定我们不需要多莉欧帮忙看一下门吗？
+Hey, wouldn't it be safer to have Dorio as backup?
+
+111
+00:08:03,733 --> 00:08:05,234
+‎有点骨气
+Grow a spine.
+
+112
+00:08:05,318 --> 00:08:06,360
+‎你刚才为什么…
+Like why didn't you…
+
+113
+00:08:07,820 --> 00:08:09,906
+‎你应该先跟我说好啊
+You could've told me earlier.
+
+114
+00:08:09,989 --> 00:08:12,283
+‎为什么只靠我们两个人做？
+And I don't get it,why we gotta do this alone?
+
+115
+00:08:12,366 --> 00:08:13,743
+‎大卫
+David.
+
+116
+00:08:22,168 --> 00:08:23,711
+‎我能问一下吗？
+Can I ask you something?
+
+117
+00:08:25,004 --> 00:08:27,340
+额，深潜接口...
+Uh, deep-dive port…
+
+118
+00:08:27,423 --> 00:08:30,176
+‎你为什么要隐藏起来？
+Why did you hide it? Keep it a secret?
+
+119
+00:08:35,223 --> 00:08:36,098
+‎准备接入...
+Jacking in now…
+
+120
+00:08:40,311 --> 00:08:41,521
+‎大卫...
+David…
+
+121
+00:08:41,604 --> 00:08:42,647
+啥？
+Yeah?
+
+122
+00:08:45,066 --> 00:08:46,275
+‎我要潜入了
+I'm going in.
+
+123
+00:08:49,946 --> 00:08:51,781
+<i>‎有陷阱的地方</i>
+<i>The fact that there's a trap here</i>
+
+124
+00:08:51,864 --> 00:08:54,659
+<i>就有通道</i>
+<i>means there's gotta be a way to get inside.</i>
+
+125
+00:09:05,461 --> 00:09:08,297
+<i>好了好了，‎曼恩，他在哪？</i>
+<i>Right right okay. Oh Maine, Where's he?</i>
+
+126
+00:09:08,381 --> 00:09:09,882
+<i>曼恩？‎冷静下来了</i>
+<i>Maine? Cooling off.</i>
+
+127
+00:09:10,716 --> 00:09:13,636
+<i>‎嘿，多莉欧 ...你确定我们能...</i>
+<i>Hey, Dorio… You sure we，we gotta…</i>
+
+128
+00:09:13,719 --> 00:09:16,639
+<i>没事 当我没说</i>
+<i>No, forget it. Never mind.</i>
+
+129
+00:09:19,976 --> 00:09:21,269
+‎我们要杀他吗？
+Are we gonna kill him?
+
+130
+00:09:22,144 --> 00:09:25,106
+‎我需要准备一个计划B，以防万一
+We need a Plan B just in case she doesn't make it.
+
+131
+00:09:26,148 --> 00:09:27,858
+无论计划B，还是Z
+Plan A, B, or Z.
+
+132
+00:09:27,942 --> 00:09:30,111
+‎要是你状态好一点，我们就都不需要了
+It should've never have to come to this.
+
+129
+00:09:31,404 --> 00:09:33,322
+‎（来电：法拉第）
+
+134
+00:09:33,447 --> 00:09:35,157
+<i>‎什么？又有什么事？</i>
+<i>Yeah, what? What do you want?</i>
+
+135
+00:09:35,241 --> 00:09:36,867
+<i>‎我的数据，你拿到了吗？</i>
+<i>My data. Do you have it?</i>
+
+136
+00:09:36,951 --> 00:09:38,119
+<i>‎正在找，正在找啊</i>
+<i>We're working on it.</i>
+
+137
+00:09:38,202 --> 00:09:41,747
+<i>‎有点久啊？谁在里面？</i>
+<i>A delay? Who's this on?</i>
+
+138
+00:09:41,831 --> 00:09:43,708
+<i>‎天啊，这么啰嗦？要问100个问题吗？</i>
+<i>Christ, what? Twenty questions?</i>
+
+139
+00:09:43,791 --> 00:09:46,502
+<i>‎坦白点，曼恩，我们说好了的</i>
+<i>Transparency, Maine. What you, we agreed.</i>
+
+140
+00:09:46,586 --> 00:09:47,753
+<i>‎什么？</i>
+<i>Huh?</i>
+
+141
+00:09:47,837 --> 00:09:50,006
+<i>‎没有琦薇，你办得到吗？</i>
+<i>And Kiwi? Can you do it without her?</i>
+
+142
+00:09:50,089 --> 00:09:52,758
+<i>‎你怎么…可恶，法尔科说了</i>
+<i>How… Shit. Falco talked.</i>
+
+143
+00:09:53,509 --> 00:09:56,429
+<i>‎你要拿那名候补黑客赌上一切吗？</i>
+<i>You're willing to bet everything on a backup runner?</i>
+
+144
+00:09:56,512 --> 00:09:57,763
+<i>‎没问题的</i>
+<i>Absolutely.</i>
+
+145
+00:09:57,847 --> 00:09:59,348
+<i>‎快没时间了，曼恩</i>
+<i>Tick tock, Maine.</i>
+
+146
+00:09:59,432 --> 00:10:01,892
+<i>‎我们现在挟持了荒坂高层</i>
+<i>Arasake is still short one executive.</i>
+
+147
+00:10:01,976 --> 00:10:04,812
+<i>‎只能成功 不能失败</i>
+<i>I trust you understand. There is no room for error.</i>
+
+148
+00:10:04,895 --> 00:10:06,188
+<i>‎我知道</i>
+<i>Made that clear.</i>
+
+149
+00:10:07,815 --> 00:10:09,025
+‎什么？
+What?
+
+150
+00:10:09,900 --> 00:10:11,777
+‎法拉第 你他妈的看什么！
+The fuck you staring at, Faraday?
+
+151
+00:10:20,620 --> 00:10:22,204
+<i>‎这么不稳定…</i>
+<i>It's glitching out…</i>
+
+152
+00:10:22,288 --> 00:10:25,207
+‎可恶 偏选在这个时候！
+Shit, really? Now of all times!
+
+153
+00:10:29,003 --> 00:10:32,089
+‎等一下..等等，求你了！
+Wait… Wait, please!
+
+154
+00:10:32,173 --> 00:10:33,341
+‎大卫！
+David!
+
+155
+00:10:36,302 --> 00:10:38,846
+‎曼恩 振作一点
+Maine! Snap out of it!
+
+156
+00:10:38,929 --> 00:10:40,097
+‎嘿！
+Hey!
+
+157
+00:10:40,848 --> 00:10:43,225
+<i>他快醒了！</i>
+<i>He's waking up!</i>
+
+158
+00:10:44,226 --> 00:10:45,561
+<i>‎你在干什么？大卫</i>
+<i>What are you doing, David?</i>
+
+159
+00:10:51,525 --> 00:10:54,987
+‎我就知道…就是你，大卫
+I was right, it was you… You're David…
+
+160
+00:10:55,571 --> 00:10:56,739
+‎你知道我的名字？
+You know my name?
+
+161
+00:10:57,907 --> 00:11:00,743
+‎我听说了好多关于你的事
+There is much I know about you.
+
+162
+00:11:00,826 --> 00:11:04,622
+‎包括和我儿子在学院的事故....
+The incident of my son at the Academy…
+
+163
+00:11:06,957 --> 00:11:07,833
+‎即使如此,
+Despite that,
+
+164
+00:11:07,917 --> 00:11:11,170
+是我下令马上让你回到学院的
+I was the one who insisted that you be readmitted at once.
+
+165
+00:11:11,253 --> 00:11:12,421
+‎是你？
+You did?
+
+166
+00:11:12,505 --> 00:11:16,926
+‎大卫，求你了。帮我阻止这一切
+Please, David.You can help to stop all of this.
+
+167
+00:11:17,009 --> 00:11:19,762
+‎我求求你，我不想死
+I'm begging you. I do not wish to die.
+
+168
+00:11:19,845 --> 00:11:22,641
+‎我们只要数据 你不会…
+We just need the data. We're not--
+
+168
+00:11:22,641 --> 00:11:23,641
+孩子，‎你太天真了！
+You're so naive, boy!
+
+169
+00:11:25,184 --> 00:11:26,894
+‎我看过他们的脸！
+I've seen their faces!
+
+170
+00:11:26,977 --> 00:11:29,647
+‎你认为荒坂不会赶尽杀绝吗？
+You think Arasaka won't hunt them down?
+
+171
+00:11:30,731 --> 00:11:35,111
+‎你想想，我为何要撤销你的退学令？
+Just think. Why would I revoke your expulsion after what happened?
+
+172
+00:11:35,194 --> 00:11:38,406
+‎你具有卓越且独特的潜力
+You have demonstrated unique potential.
+
+173
+00:11:38,489 --> 00:11:41,659
+荒坂把你看作优秀的人才
+Arasaka sees in you a valuable asset.
+
+174
+00:11:42,326 --> 00:11:45,913
+富贵光明的前途在等待着你，大卫！
+A rich, bright future awaits you, David!
+
+175
+00:11:45,996 --> 00:11:48,040
+‎不要浪费你的人生！
+Do not throw your life away!
+
+176
+00:11:58,384 --> 00:11:59,802
+<i>‎就是这个</i>
+<i>Bingo.</i>
+
+174
+00:12:04,598 --> 00:12:06,392
+‎（下载）
+
+177
+00:12:11,272 --> 00:12:13,441
+‎我不能放你走，我真的不能.
+I can't let you go. I just can't.
+
+178
+00:12:13,524 --> 00:12:15,985
+‎那就快联系荒坂公司
+Then get in contact with Arasaka.
+
+179
+00:12:16,068 --> 00:12:19,029
+‎其他什么也不用做‎，一切会在五分钟内结束
+This madness can all be over in less than five minutes.
+
+180
+00:12:19,113 --> 00:12:20,865
+‎我不是那个意思！
+That's not what I mean!
+
+181
+00:12:20,948 --> 00:12:22,324
+‎我不能背叛我的团队
+I can't do that to my crew.
+
+182
+00:12:22,408 --> 00:12:26,328
+愚蠢的孩子！你难道不明白他们在利用你吗？
+Foolish boy!Can you not see that they're using you as a tool?
+
+183
+00:12:26,412 --> 00:12:28,831
+那荒坂就不会利用我了吗？
+And Arasaka won't?
+
+184
+00:12:28,914 --> 00:12:29,915
+</i>‎你被骗了<i>
+<i>You are blind.</i>
+
+185
+00:12:29,999 --> 00:12:34,712
+</i>你还不明白是吗？你觉得是谁在幕后资助你们的行动？<i>
+<i>You still don't get it. Who do you think paid to make your stunt possible?</i>
+
+186
+00:12:34,795 --> 00:12:38,591
+</i>是军用科技！你不过是换家公司打工罢了<i>
+<i>It is the Militech. All roads lead to the megacorps.</i>
+
+187
+00:12:38,674 --> 00:12:41,886
+这个世界 无论你多努力 爬到多高
+No matter how high you rise,or you believe you can,
+
+188
+00:12:41,969 --> 00:12:44,930
+你永远只能活在公司的阴影下.
+you will never escape our shadow.
+
+189
+00:12:45,014 --> 00:12:46,098
+‎怎么会…
+But that's…
+
+190
+00:13:05,075 --> 00:13:06,494
+‎大卫？你在吗？
+David, you there?
+
+189
+00:13:06,535 --> 00:13:07,495
+‎（来电：多莉欧）
+
+191
+00:13:07,578 --> 00:13:10,790
+马丁内斯，告诉我...
+Martinez. Tell me…
+
+192
+00:13:10,873 --> 00:13:14,251
+‎就告诉我你心底真正想要的是什么？
+Just tell me what is it you want?
+
+193
+00:13:14,835 --> 00:13:16,295
+‎我想要什么…
+What I want?
+
+194
+00:13:19,799 --> 00:13:21,134
+‎大卫 你他妈的在搞什么？
+David! What the fuck is this?
+
+194
+00:13:21,134 --> 00:13:22,134
+为什么他快要醒了？
+Why is he awake?
+
+195
+00:13:22,718 --> 00:13:25,012
+‎该死的镇定剂呢？打进去！
+Where's the damn tranq… Get him!
+
+196
+00:13:26,847 --> 00:13:28,766
+‎可恶 刚才怎么了？
+What? The fuck was that?
+
+197
+00:13:28,849 --> 00:13:30,226
+‎糟了
+No!
+
+198
+00:13:30,309 --> 00:13:32,102
+他要是死掉就完了！
+He kicks it! This is over!
+
+199
+00:13:32,186 --> 00:13:33,062
+‎大卫！
+Hey, David!
+
+200
+00:13:33,145 --> 00:13:36,690
+‎振作一点 大卫！是你帮她接入的 对吧？
+Snap out of it, damn it!You were the one who got her in, right?
+
+201
+00:13:36,774 --> 00:13:38,400
+所以把她弄出来！
+So yank her out!
+
+202
+00:13:38,984 --> 00:13:41,278
+‎多莉欧 露西还困在深潜中！
+Dorio!Lucy's still stuck in deep-dive!
+
+203
+00:13:41,362 --> 00:13:42,031
+你逗我呢？
+Are you kidding me?
+
+203
+00:13:42,031 --> 00:13:44,031
+快！快断开她的连接！
+Come on, hurry! Just cut the link!
+
+
+203
+00:13:44,907 --> 00:13:45,991
+‎（警告）
+
+204
+00:13:46,075 --> 00:13:47,785
+‎好了，拔掉！
+Okay! Pull her now!
+
+205
+00:14:01,465 --> 00:14:02,633
+‎数据没问题吧？
+How's the data?
+
+206
+00:14:02,716 --> 00:14:04,885
+‎在他心跳结束的前一刻打入了镇定剂，应该没事
+You jabbed him right after he flatlined so it's probably fine.
+
+207
+00:14:06,887 --> 00:14:08,055
+大卫！
+David!
+
+208
+00:14:08,138 --> 00:14:09,640
+‎露西应该也没事…
+Yeah, Lucy's all right…
+
+209
+00:14:12,351 --> 00:14:15,521
+说！你他妈的在想什么呢？
+Start talking!What the fuck were you thinking?
+
+210
+00:14:16,313 --> 00:14:20,401
+我？那你他妈的在想什么？做什么？
+Me? What the fuck were you thinking?Were you doing?
+
+211
+00:14:20,484 --> 00:14:22,069
+‎你他妈的说什么？
+What the hell did you say?
+
+212
+00:14:22,152 --> 00:14:25,573
+‎打昏琦薇 把露西拖下水.
+Punching out Kiwi.Dropping all this shit on Lucy.
+
+213
+00:14:25,656 --> 00:14:28,117
+是你他妈的搞砸了！草！
+You were the one fucking around. The fuck!
+
+214
+00:14:28,200 --> 00:14:29,910
+小鬼 你…
+Don't you start, kid.
+
+215
+00:14:29,994 --> 00:14:31,412
+曼恩！大卫！
+Maine! David!
+
+216
+00:14:31,495 --> 00:14:34,290
+‎田中出事的时候干扰器爆掉了
+Jammer got fried when Tanaka flatlined!
+
+217
+00:14:34,373 --> 00:14:36,625
+‎信号已经发送给创伤小组了
+The Trauma Team caught the fucking sig!
+
+218
+00:14:36,709 --> 00:14:37,918
+狗娘养的！
+Motherfuck!
+
+219
+00:14:40,379 --> 00:14:42,506
+‎大卫 有话回头再说！
+David, we got-- You hear me?
+
+220
+00:14:42,590 --> 00:14:45,175
+‎去把车准备好！快！
+Now prepare the wheels! Quick!
+
+
+221
+00:14:45,259 --> 00:14:47,761
+‎振作一点 大卫！
+Get it together, David!
+
+222
+00:14:47,845 --> 00:14:49,805
+‎你答应要干这票的，给我好好干！
+You signed up for this shit, do it!
+
+223
+00:14:51,599 --> 00:14:53,893
+‎我们马上赶上，在车上等着
+Wait in the ride. We'll catch up.
+
+224
+00:14:53,976 --> 00:14:54,894
+‎我知道了！
+Got it!
+
+225
+00:14:57,354 --> 00:14:59,398
+‎原来这就是他妈的白金会员服务
+Fucking Platinum premium plan service…
+
+226
+00:14:59,481 --> 00:15:00,941
+‎多莉欧！
+Dorio!
+
+227
+00:15:05,487 --> 00:15:07,907
+<i>‎服务区内有枪声记录</i>
+<i>Registering gunfire in the service area.</i>
+
+228
+00:15:07,990 --> 00:15:09,950
+<i>‎或有武装人员出没</i>
+<i>Possible hostiles present.</i>
+
+229
+00:15:10,034 --> 00:15:12,620
+<i>‎寻求NCPD武力支援</i>
+<i>Requesting NCPD backup in force.</i>
+
+230
+00:15:23,923 --> 00:15:24,718
+‎大卫？
+David?
+
+230
+00:15:24,718 --> 00:15:27,718
+‎露西! 你还好吗？
+Lucy! You okay?
+
+231
+00:15:28,344 --> 00:15:30,554
+‎怎么回事？出什么事了？
+What's going on? What happened?
+
+232
+00:15:30,638 --> 00:15:32,848
+‎田中也醒了，但他的脑子不知道为什么
+Tanaka came too, then he short-circuited
+
+233
+00:15:32,932 --> 00:15:35,225
+突然短路了
+for some reason.
+
+234
+00:15:35,309 --> 00:15:37,728
+‎你在里面出了什么事吗？
+Something strange happen while you were under?
+
+235
+00:15:37,811 --> 00:15:39,730
+‎曼恩和多莉欧呢？
+Maine and Dorio, where are they?
+
+236
+00:15:39,813 --> 00:15:41,398
+‎他们要把田中带出来
+They're already moving Tanaka.
+
+237
+00:15:42,524 --> 00:15:43,359
+‎可是他不是死了吗
+But he's dead.
+
+238
+00:15:43,442 --> 00:15:44,895
+‎我们救了他
+We saved him.
+
+238
+00:15:44,895 --> 00:15:46,695
+‎什么？为什么？
+What? Why?
+
+239
+00:15:46,779 --> 00:15:49,031
+‎什么意思？我们还需要数据
+What do you mean?We still need the data.
+
+240
+00:15:49,114 --> 00:15:51,241
+带着他没有任何意义，田中已经完了
+But there's no point. Tanaka was a bust!
+
+241
+00:15:52,201 --> 00:15:54,286
+‎数据根本不存在
+There was no data.
+
+242
+00:15:55,871 --> 00:15:57,247
+<i>怎么可能...</i>
+<i>It can't be…</i>
+
+243
+00:15:57,998 --> 00:16:00,626
+‎可恶 荒坂现在一定已得到消息
+Fuck. We're definitely on Arasaka's radar now.
+
+244
+00:16:00,709 --> 00:16:03,879
+‎曼恩！不要忘记带药！
+Maine! Your meds!Don't forget them.
+
+245
+00:16:03,963 --> 00:16:05,798
+‎我才刚打了一剂！
+Just took a shot!
+
+246
+00:16:05,881 --> 00:16:06,840
+‎站住！
+Don't move!
+
+247
+00:16:14,848 --> 00:16:19,144
+‎草！为什么这种时候‎警察动作那么快？
+Fuck! Why's NCPD always fast when it comes to us?
+
+248
+00:16:20,020 --> 00:16:21,647
+‎后退！马上后退！
+Back up! Go to the back!
+
+249
+00:16:23,232 --> 00:16:25,317
+‎可恶！他们不接电话！
+Shit! He won't pick up!
+
+250
+00:16:26,235 --> 00:16:27,152
+‎大卫！
+David!
+
+251
+00:16:27,236 --> 00:16:28,405
+‎你要去哪里？
+Where are you going?
+
+251
+00:16:28,405 --> 00:16:29,405
+我得‎去帮忙
+I'm going to help them.
+
+252
+00:16:29,488 --> 00:16:32,032
+笨蛋！万一他们从别的出口逃走呢？
+Dumbass!What if they slip out another way?
+
+253
+00:16:32,116 --> 00:16:33,283
+‎我们就在这里等！
+We wait here.
+
+254
+00:16:41,375 --> 00:16:42,585
+不！‎我一定要去！
+No! I can't wait!
+
+254
+00:16:42,585 --> 00:16:43,585
+‎大卫！
+David!
+
+255
+00:16:43,669 --> 00:16:47,256
+‎你在怕什么？‎他们这么久还不出来，肯定出了什么事
+What's got you so spooked?They should be back now. Something's off.
+
+256
+00:16:47,339 --> 00:16:49,967
+‎等一下！‎我收到信号
+Wait! I got another sig.
+
+257
+00:16:50,050 --> 00:16:53,053
+不止是NCPD.创伤小组也到了.
+Not just NCPD. Trauma's here too.
+
+258
+00:16:53,721 --> 00:16:55,055
+‎他们被包围了
+It means they're surrounded.
+
+259
+00:16:55,139 --> 00:16:56,140
+‎那我们更要帮忙
+Then we gotta help.
+
+260
+00:16:56,223 --> 00:16:58,308
+‎不，不行！你想找死吗？
+No, you can't!You got a death wish?
+
+261
+00:17:06,400 --> 00:17:09,486
+‎我不会死的，我会回来的.
+It'll be okay. I'll come back.
+
+262
+00:17:09,570 --> 00:17:10,487
+听着...
+Listen…
+
+263
+00:17:10,571 --> 00:17:13,615
+‎这种情况下他们可能出不来了 
+The situation looks bad,no matter how you slice it.
+
+264
+00:17:13,699 --> 00:17:15,242
+我们应该伺机逃命
+We need to cut our losses and run.
+
+265
+00:17:15,325 --> 00:17:18,328
+里面还有打斗声不是吗？他们肯定还活着！
+You hear them fighting, don't you? They're still alive in there!
+
+266
+00:17:20,039 --> 00:17:22,541
+‎你今天有点反常，露西
+You're sure not acting yourself today,Lucy.
+
+267
+00:17:22,624 --> 00:17:24,710
+‎你在田中的脑袋看到了什么，对吧？
+You saw something in there, didn't you?
+
+268
+00:17:24,793 --> 00:17:25,961
+在田中的脑袋里....
+In Tanaka's neural net…
+
+269
+00:17:26,045 --> 00:17:29,131
+‎我只是....只是不想你…
+I just… I only wanted …
+
+270
+00:17:30,591 --> 00:17:32,342
+‎露西？
+Lucy?
+
+271
+00:17:33,135 --> 00:17:34,344
+‎你是不是也应该对我说，
+Aren't you gonna say
+
+272
+00:17:34,428 --> 00:17:36,263
+我相信你？
+that you believe in me, too?
+
+273
+00:17:56,158 --> 00:17:57,242
+‎你他妈的搞什么 曼恩？
+The fuck you doing, Maine?
+
+274
+00:17:57,826 --> 00:17:58,911
+‎振作起来...
+Get it together…
+
+275
+00:18:04,458 --> 00:18:06,752
+‎可恶！那个蠢蛋！
+Shit! That fucking gonk…
+
+276
+00:18:12,424 --> 00:18:13,384
+<i>‎不要开枪！</i>
+<i>Hold your fire!</i>
+
+
+277
+00:18:13,384 --> 00:18:16,345
+<i>‎那个人质是白金客户！</i>
+<i>He's got a platinum client hostage!</i>
+
+278
+00:18:16,428 --> 00:18:17,262
+<i>‎不关我们的事！</i>
+<i>Not our problem!</i>
+
+279
+00:18:45,666 --> 00:18:46,875
+‎多莉欧...
+Dorio…
+
+280
+00:18:46,959 --> 00:18:50,129
+<i>‎曼恩...我来了</i>
+<i>Maine…I'm on my way.</i>
+
+281
+00:18:51,421 --> 00:18:53,382
+<i>‎我只是…</i>
+<i>Just…</i>
+
+282
+00:18:53,465 --> 00:18:55,634
+<i>我需要听到你说 我办得到</i>
+<i>Just tell me I can do this.</i>
+
+283
+00:19:07,437 --> 00:19:10,858
+‎这一切…都是我的错吗？
+Is this… Is this my fault?
+
+284
+00:19:19,032 --> 00:19:22,661
+‎别动 放下武器 双手高举！
+Freeze! Weapons down,hands behind your head!
+
+285
+00:19:23,328 --> 00:19:24,246
+最后一次警告！
+Last warning!
+
+286
+00:19:33,839 --> 00:19:35,966
+‎白金会员客户 确认死亡
+Platinum client confirmed dead.
+
+287
+00:19:36,049 --> 00:19:37,676
+‎喂.
+Hey.
+
+288
+00:19:38,427 --> 00:19:39,428
+‎这是我的错吗？
+This mess my fault?
+
+289
+00:19:41,180 --> 00:19:42,973
+‎是赛博疯子！
+It's cyberpsychosis!
+
+290
+00:19:43,056 --> 00:19:44,185
+马上呼叫暴恐机动队...
+Flag MaxTac now…
+
+291
+00:19:48,770 --> 00:19:51,481
+‎客户已死亡 全体撤退！
+Client has flatlined. Full team EVAC!
+
+292
+00:19:51,565 --> 00:19:53,066
+什么？你们他妈就这样撤了？
+What？You're fucking leaving?
+
+293
+00:19:53,150 --> 00:19:54,443
+‎客户条款已失效
+Client policy's void!
+
+294
+00:19:54,526 --> 00:19:55,446
+‎接下来是你们的事了
+This is your problem now!
+
+294
+00:19:55,446 --> 00:19:57,446
+‎开什么玩笑！
+Fuck that!
+
+295
+00:19:57,529 --> 00:19:58,989
+‎他来了！我们走！
+He's here! Let's go!
+
+299
+00:20:13,378 --> 00:20:15,297
+‎（大堂）
+
+296
+00:20:18,592 --> 00:20:20,802
+‎可恶！
+Shit!
+
+297
+00:20:29,311 --> 00:20:31,146
+<i>‎大卫...你听得见吗？</i>
+<i>David… You're hearing me?</i>
+
+298
+00:20:31,230 --> 00:20:33,148
+<i>‎曼恩已经完全变成赛博疯子了</i>
+<i>Maine's gone full psycho.</i>
+
+299
+00:20:33,732 --> 00:20:37,277
+<i>‎暴恐机动队要到了.你快回来...</i>
+<i>They've called in MaxTac. Turn around. Come back…</i>
+
+300
+00:20:38,695 --> 00:20:39,613
+‎曼恩…
+Maine…
+
+301
+00:20:40,656 --> 00:20:43,283
+‎是你啊 小鬼
+Oh. Hey, kid.
+
+302
+00:20:43,367 --> 00:20:45,160
+‎你没受伤吧？
+You holding up alright?
+
+303
+00:20:45,244 --> 00:20:49,039
+‎曼恩 我回来帮你了...
+Maine, I came to back you up…
+
+304
+00:20:49,122 --> 00:20:50,582
+‎多莉欧死了
+Dorio's dead.
+
+305
+00:20:50,666 --> 00:20:53,293
+她没撑下来
+She didn't make it.
+
+
+306
+00:20:54,503 --> 00:20:56,546
+‎你在做什么？
+What are you doing?
+
+307
+00:20:56,630 --> 00:20:59,049
+‎我能为她做的最后一件事
+The last thing I can do for her.
+
+308
+00:21:00,259 --> 00:21:02,636
+‎我们得撤了
+We gotta Delta.
+
+309
+00:21:02,719 --> 00:21:04,179
+‎不然我们都会死的
+Or we'll end up like her!
+
+310
+00:21:05,097 --> 00:21:07,432
+‎我不想再逃跑了
+No more running for me, doug.
+
+311
+00:21:07,516 --> 00:21:10,185
+死神已经降临
+The reaper's finally calling my name.
+
+312
+00:21:11,270 --> 00:21:12,688
+‎你在说什么？
+What are you saying?
+
+317
+00:21:14,231 --> 00:21:16,149
+‎（暴恐机动队）
+
+313
+00:21:16,275 --> 00:21:20,070
+没事，我会和你一起战斗的
+It's okay. I'll fight with you.
+
+314
+00:21:20,153 --> 00:21:21,571
+‎大卫…
+David…
+
+315
+00:21:21,655 --> 00:21:25,575
+‎我已经决定了，我会帮你的‎，我会救你出去的，曼恩！
+I've made up my mind. I got your back!I'm getting you out of this, Maine!
+
+316
+00:21:27,869 --> 00:21:29,830
+‎可恶，不要再抖了！
+Damn it! Stop shaking!
+
+317
+00:21:29,913 --> 00:21:33,500
+‎去你妈的暴恐机动队，放马过来啊！
+MaxTac, you freak! Come and get us!Just fucking try!
+
+318
+00:21:33,583 --> 00:21:37,546
+‎我会救你的，我们一起逃出去，曼恩
+I want to save you.We're getting out of here, Maine.
+
+319
+00:21:37,629 --> 00:21:40,590
+‎我们二人并肩，然后
+You and me. And then…
+
+325
+00:21:40,632 --> 00:21:42,551
+‎（注意 请勿靠近）
+
+320
+00:22:01,445 --> 00:22:02,988
+‎大卫
+David.
+
+321
+00:22:05,907 --> 00:22:07,868
+你现在还办不到
+You can't do it.
+
+322
+00:22:11,038 --> 00:22:13,123
+我不...‎为什么你…
+I don't… Why would you…
+
+323
+00:22:14,166 --> 00:22:15,125
+为什么...
+Why…
+
+324
+00:22:25,510 --> 00:22:26,678
+就到这了.
+This is it.
+
+325
+00:22:29,973 --> 00:22:31,933
+‎这就是我的终点了
+It's the end of the line for me.
+
+326
+00:22:32,976 --> 00:22:34,895
+但不是你的.
+But not for you.
+
+327
+00:22:34,978 --> 00:22:37,647
+‎你不是比谁都跑得快吗？
+Fast is what you do best, ain't it?
+
+328
+00:22:38,815 --> 00:22:40,150
+‎现在，跑起来吧
+Just keep running.

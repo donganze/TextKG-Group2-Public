@@ -1,0 +1,1742 @@
+60000
+00:00:06,464 --> 00:00:08,675
+‎Netflix 动漫剧集
+双语字幕合并：cipher0
+精校：Nicholas
+
+1
+00:01:41,309 --> 00:01:43,520
+‎魔蜥被干掉了!
+The Basilisk is down!
+
+2
+00:01:44,187 --> 00:01:45,688
+他就一个人，怎么可能？
+That was one guy. How?
+
+3
+00:01:45,772 --> 00:01:47,273
+那个混蛋卖给我们的情报有问题！
+The dick just sold us bad intel!
+
+4
+00:01:47,357 --> 00:01:49,000
+死了好多人
+So many dead.
+
+4
+00:01:49,000 --> 00:01:49,776
+呼叫支援！
+Call for back-up!
+
+5
+00:01:49,859 --> 00:01:51,194
+目标开始行动了！
+He's on the move!
+
+6
+00:01:51,277 --> 00:01:52,862
+‎他直接冲向夜之城了
+He's heading straight for Night City.
+
+7
+00:01:52,946 --> 00:01:56,533
+‎义体金刚！不能让荒坂拿回去！
+Cyberskeleton!Can't allow Saka to recover it!
+
+8
+00:01:57,867 --> 00:01:59,536
+好吧，现在去哪里？
+Well? Where now?
+
+9
+00:01:59,619 --> 00:02:00,537
+荒坂！
+Arasaka!
+
+10
+00:02:00,620 --> 00:02:02,500
+荒坂总部？市政中心？
+HQ? City Center?
+
+10
+00:02:02,500 --> 00:02:03,540
+‎没错！
+That's right!
+
+11
+00:02:03,623 --> 00:02:05,583
+为什么他妈的要去那？
+What the hell for?
+
+12
+00:02:05,667 --> 00:02:07,335
+‎我们要去救露西！
+We're saving Lucy!
+
+13
+00:02:07,418 --> 00:02:09,754
+‎她为什么在荒坂总部？
+Why is she at Saka HQ?
+
+14
+00:02:09,838 --> 00:02:12,674
+法拉第，那个狗杂种拿她和荒坂做了交易.
+Faraday.Rat bastard cut a deal with her.
+
+15
+00:02:15,260 --> 00:02:17,303
+‎我得要休息一下
+Just gotta rest my eyes a sec.
+
+16
+00:02:17,387 --> 00:02:19,347
+逗我呢？老天啊！
+For real? Jesus!
+
+17
+00:02:19,430 --> 00:02:21,766
+药效越来越弱了...
+The meds are starting to wear off faster and faster…
+
+18
+00:02:23,101 --> 00:02:25,270
+‎嘿伙计们，军用科技来增援了
+Hey, folks.Militech's multiplying.
+
+19
+00:02:25,353 --> 00:02:28,273
+草 ！快甩掉他们，大卫得小憩五分钟.
+Shit! Shake 'em off.David's gotta take five.
+
+20
+00:02:28,356 --> 00:02:30,000
+‎什么？现在吗？
+What?! Right now?
+
+20
+00:02:30,000 --> 00:02:30,275
+对
+Yup.
+
+21
+00:02:30,358 --> 00:02:32,152
+好吧，行啊！
+Okay. All right!
+
+22
+00:02:32,235 --> 00:02:34,529
+‎5分钟就5分钟，我来争取
+If he needs five, I'll buy him five!
+
+23
+00:02:38,491 --> 00:02:39,826
+‎正面攻击！好嘛？
+Hold them on front, 'kay?
+
+24
+00:02:39,909 --> 00:02:42,537
+好的,女士！交给我吧！
+Yes, ma'am! You leave 'em to me!
+
+25
+00:03:00,930 --> 00:03:03,766
+‎还不错嘛，老东西！
+Way to go, old man!
+
+
+27
+00:03:07,312 --> 00:03:08,313
+‎漂亮！
+Yeah!
+
+28
+00:03:09,939 --> 00:03:12,233
+‎可恶 前面又来了一波！
+Shit, another swarm ahead!
+
+29
+00:03:12,317 --> 00:03:13,610
+‎这回是荒坂的了！
+Arasaka this time!
+
+30
+00:03:13,693 --> 00:03:16,404
+‎好的 全速冲过去！
+Okie-dokie! Barrel on through!
+
+31
+00:03:16,487 --> 00:03:19,407
+不太行啊，对面人太多了，还是躲一下吧.
+You know, this swarm looks pretty mad.Better pull off.
+
+32
+00:03:19,490 --> 00:03:21,242
+啥？有没有搞错！
+Huh? Yo, come on!
+
+33
+00:03:21,326 --> 00:03:23,745
+‎军用科技的部队几乎全军覆灭
+Militech's forces are nearly wiped out.
+
+34
+00:03:23,828 --> 00:03:28,458
+实验‎目标已进入夜之城，我们的回收小组正在追击
+The test subject is already in the city and our recovery team is in position.
+
+35
+00:03:28,541 --> 00:03:31,169
+‎这烂摊子可不好收拾
+But this will be hell for us to cover up.
+
+36
+00:03:31,252 --> 00:03:35,757
+‎我们还是大意了，信任中间人根本就是个错误.
+This is exactly what we deserved for trusting a fixer with our investment.
+
+37
+00:03:35,840 --> 00:03:37,592
+‎根据路线分析，
+Based on his current trajectory,
+
+38
+00:03:37,675 --> 00:03:41,679
+‎预计他有74%的几率会往这里来
+we estimate a 74 percent chance that this is his destination.
+
+39
+00:03:41,763 --> 00:03:43,765
+‎这里？但是为什么？
+Here? But why?
+
+40
+00:03:43,848 --> 00:03:45,266
+不确定
+We're not sure.
+
+41
+00:03:45,350 --> 00:03:48,686
+他应该不知道我们的关联才对
+He should have no knowledge of our direct involvement.
+
+42
+00:03:48,770 --> 00:03:51,606
+‎草，联系安保部门
+Well, fuck. Contact security.
+
+43
+00:03:51,689 --> 00:03:54,484
+女士？这样会惊动高层的
+Ma'am? That would alert the higher-ups.
+
+44
+00:03:54,567 --> 00:03:57,904
+‎先制造风暴再隐身沙尘
+We stir up a storm and hide in the dust.
+
+45
+00:03:57,987 --> 00:04:01,157
+该死，法拉第...这完美的代价也太大了
+Christ, Faraday… so much for perfection.
+
+46
+00:04:01,741 --> 00:04:03,076
+想像一下,
+Imagine that,
+
+47
+00:04:03,159 --> 00:04:05,703
+‎荒坂的反情报部门会向
+Arasaka counter intel extending an invitation
+
+48
+00:04:05,787 --> 00:04:08,164
+我这个卑微的街头中间人发出邀约
+to a lowly fixer like me.
+
+49
+00:04:08,748 --> 00:04:11,918
+‎很惊人的突破，对吧？简直闻所未闻
+Quite the promotion, wouldn't you say?Unheard off, really.
+
+50
+00:04:13,419 --> 00:04:17,590
+但即便如此，我依然把这次飞跃视为我晋升的一小步
+Yet, even this leap, I consider only a single step in my ascend.
+
+51
+00:04:17,674 --> 00:04:20,385
+夜之城对懈怠之人可是毫不留情的
+Night City does not reward complacency.
+
+
+48
+00:04:20,551 --> 00:04:21,970
+‎（来电：琦薇）
+
+52
+00:04:22,136 --> 00:04:23,179
+<i>‎法拉第</i>
+<i>Faraday.</i>
+
+53
+00:04:23,263 --> 00:04:25,265
+<i>‎琦薇，怎么这么慢？</i>
+<i>Kiwi. What's the hold up?</i>
+
+54
+00:04:26,057 --> 00:04:29,269
+‎义体金刚已按计划安装到大卫身上
+David donned the cyberskeleton as planned,
+
+55
+00:04:29,352 --> 00:04:31,938
+但他并没有把军用科技的人消灭干净
+but didn't wipe out Militech.Not completely.
+
+56
+00:04:32,522 --> 00:04:33,356
+<i>继续说.</i>
+<i>Go on.</i>
+
+57
+00:04:33,439 --> 00:04:34,607
+我感觉
+Didn't think it possible,
+
+58
+00:04:34,691 --> 00:04:37,360
+‎他还没完全失控，人格意识仿佛在
+but he's dippin' in and out of cyberpsychosis…
+
+59
+00:04:37,443 --> 00:04:38,695
+‎赛博精神病边缘反复游走
+gliding along the edge.
+
+60
+00:04:38,778 --> 00:04:42,740
+<i>‎如果他逃走了，下一步必冲着我们来</i>
+<i>If David comes through without goin' full,he's gunnin' for us next.</i>
+
+61
+00:04:42,824 --> 00:04:43,908
+<i>肯定的</i>
+<i>I know it.</i>
+
+62
+00:04:43,992 --> 00:04:47,203
+<i>‎我的确低估了他对义体的承受能力</i>
+<i>He's clearly resilient,for a chrome junkie.</i>
+
+63
+00:04:47,287 --> 00:04:51,124
+<i>‎但没有荒坂回收小队搞不定的事，我敢肯定</i>
+<i>But it's nothing Arasaka's recovery team can't clean up, I'm sure.</i>
+
+64
+00:04:51,207 --> 00:04:53,251
+可能吧，但我不打算冒险了
+Maybe. But I'm not about to chance it.
+
+65
+00:04:53,334 --> 00:04:55,336
+我该做的都做了，我要离开夜之城了
+Did my part, so I'm skippin' town.
+
+66
+00:04:55,420 --> 00:04:58,965
+‎马上把报酬付我，咱们就两清了
+Zip me my eds, and we're done.
+
+67
+00:04:59,048 --> 00:05:02,385
+<i> 还没完呢，‎我正前往荒坂转交这个女孩</i>
+<i>Not quite. I'm en route to deliver the runner girl to Arasaka.</i>
+
+68
+00:05:02,468 --> 00:05:05,013
+<i>还需要你做后援，在会合点等我</i>
+<i>I'll need you as backup.Meet me at the drop point.</i>
+
+69
+00:05:05,096 --> 00:05:06,347
+<i>到时再一起结算</i>
+<i>You'll get your cut then.</i>
+
+70
+00:05:06,431 --> 00:05:09,058
+<i>‎而且，我还想见你最后一面呢</i>
+<i>Besides, I'd hoped to see you one last time.</i>
+
+71
+00:05:09,142 --> 00:05:11,227
+<i>然后就互不相欠了.</i>
+<i>We owe ourselves that much.</i>
+
+72
+00:05:11,311 --> 00:05:13,104
+<i>‎说得好听</i>
+<i>How sweet of you.</i>
+
+73
+00:05:14,856 --> 00:05:16,733
+‎我到底在做什么...
+What am I doing…
+
+66
+00:05:17,400 --> 00:05:19,819
+‎（圣多明戈）
+
+
+67
+00:05:35,418 --> 00:05:37,086
+‎（荒坂市中心地铁站）
+
+74
+00:05:30,455 --> 00:05:33,374
+<i>人生苦短啊</i>
+<i>Life's short</i>
+
+75
+00:05:39,964 --> 00:05:41,632
+<i>‎可通行...</i>
+<i>Walk…</i>
+
+76
+00:05:42,842 --> 00:05:46,929
+<i>‎可通行</i>
+<i>Walk.</i>
+
+77
+00:05:47,013 --> 00:05:48,890
+<i>‎请止步</i>
+<i>Don't walk…</i>
+
+78
+00:05:48,973 --> 00:05:53,394
+<i>‎请止步</i>
+<i>Don't walk.</i>
+
+79
+00:06:01,652 --> 00:06:02,904
+‎我们快完蛋了！
+I'm at the end of the line!
+
+80
+00:06:02,987 --> 00:06:04,572
+‎醒醒啊大卫！
+Wakey-wakey, David!
+
+81
+00:06:04,655 --> 00:06:07,867
+这些免疫抑制剂是军用的
+These immuno-blockers are military-issued.
+
+82
+00:06:07,950 --> 00:06:10,578
+效力是你平时用的九倍
+Nine times your customary dosage.
+
+83
+00:06:10,661 --> 00:06:13,915
+它们应该可以让你保持清醒
+They should keep you on the right side of crazy.
+
+84
+00:06:13,998 --> 00:06:17,460
+但是这玩意只能拖延症状，没法消除
+But they only delay the effects,not erase 'em.
+
+85
+00:06:17,543 --> 00:06:20,713
+‎当你用到最后一剂时，你要明白
+By the time you hit the last vial,understand these.
+
+86
+00:06:20,797 --> 00:06:23,216
+无论还剩下多少人性，大卫
+Whatever's still left of you, Davy
+
+87
+00:06:23,883 --> 00:06:25,593
+‎你都会完全崩塌 
+will slingshot the other way…
+
+88
+00:06:25,676 --> 00:06:29,680
+<i>落入边缘之外</i>
+<i>and fly straight over the edge.</i>
+
+89
+00:06:57,708 --> 00:07:00,169
+可恶，怎么源源不断的来！
+Goddamnit. They just keep comin'!
+
+91
+00:07:16,144 --> 00:07:17,478
+‎太疯狂了！
+That's the shit!
+
+93
+00:07:35,538 --> 00:07:37,874
+<i>你必须努力然后跨越阶层成为精英</i>
+<i>You have to work hard and rise through the ranks.</i>
+
+94
+00:07:37,957 --> 00:07:41,669
+<i>立于荒坂塔的顶端!我知道你一定可以做到</i>
+<i>My son at Arasaka Tower top floor!I can just see it.</i>
+
+95
+00:07:42,462 --> 00:07:45,047
+你一定可以的，大卫，你是妈妈见过最聪明的人
+You've got this, D.You're the smartest person I know.
+
+96
+00:07:49,802 --> 00:07:51,304
+是啊，妈妈！
+You're right, Mom.
+
+97
+00:07:51,387 --> 00:07:54,056
+我知道我可以的，我一定会尽力的
+I know I can, I'll do my best.
+
+98
+00:07:54,140 --> 00:07:57,894
+我发誓，我一定会爬到荒坂塔的顶端
+You got my word.Arasaka, all the way to the top.
+
+99
+00:07:59,562 --> 00:08:00,980
+好吧，大卫.
+All right, David.
+
+100
+00:08:01,063 --> 00:08:03,316
+我们走，一路到顶
+Let's go. To the top, then.
+
+101
+00:08:03,399 --> 00:08:06,861
+‎这些是大夫给我开的强效药
+I got these special meds from Doc.
+
+102
+00:08:06,944 --> 00:08:10,656
+‎如果我看起来快失控了‎，我需要你帮我注射
+If I start losing it,I need you to shoot me up
+
+103
+00:08:10,740 --> 00:08:12,200
+‎让我振作起来
+so I can keep it together.
+
+104
+00:08:15,703 --> 00:08:18,956
+大卫的药，我觉得快不起效了
+David's meds. I don't think they're gonna work anymore.
+
+105
+00:08:19,040 --> 00:08:20,791
+‎啊？那我们怎么办？
+Yeah? So what's the plan?
+
+106
+00:08:20,875 --> 00:08:24,587
+不怎么办，按计划去敲开荒坂的大门吧
+Nothing's changed.We knock on Saka's door.
+
+107
+00:08:24,670 --> 00:08:26,464
+‎但是就大卫的那个状态？
+With David in that kind of shape?
+
+108
+00:08:26,547 --> 00:08:28,174
+必须送他去露西那
+Gotta get him to Lucy.
+
+109
+00:08:28,257 --> 00:08:29,800
+露西？
+Lucy?
+
+110
+00:08:29,884 --> 00:08:33,304
+只有她能救回大卫了
+She's the only one who can maybe bring him back.
+
+111
+00:08:33,387 --> 00:08:35,348
+我想不到别的人了
+There's no one else!
+
+112
+00:08:42,939 --> 00:08:45,066
+‎我不会再接你的工作了
+I'm not doing any more work for you.
+
+113
+00:08:45,149 --> 00:08:46,108
+你确定？
+Is that so?
+
+114
+00:08:46,776 --> 00:08:47,693
+太可惜了.
+Such a shame.
+
+115
+00:08:50,696 --> 00:08:53,366
+‎我的协议明确要求
+My contract stipulates that
+
+116
+00:08:53,449 --> 00:08:56,661
+杀了任何知道义体金刚的人
+…I get rid of anyone who knows about the cyberskeleton.
+
+117
+00:08:57,203 --> 00:09:00,873
+‎没有例外，包括你
+No special exceptions. Even you.
+
+118
+00:09:03,042 --> 00:09:04,752
+‎别让她跑了，追！
+Go! After her!
+
+119
+00:09:05,628 --> 00:09:08,631
+已经靠近荒坂塔了，他妈的作战计划呢？
+Comin' up on the Tower!The hell do we do now?
+
+120
+00:09:08,714 --> 00:09:11,008
+别问我啊，我他妈怎么知道！
+Don't ask me, I don't fucking know!
+
+121
+00:09:12,343 --> 00:09:14,136
+大卫！再来一次那个重力操作啥的.
+David! Do the gravity thing!
+
+122
+00:09:16,055 --> 00:09:18,266
+‎哇呼！
+Woo-hoo!
+
+123
+00:09:19,267 --> 00:09:23,145
+‎去死吧 公司狗！
+Da-da-da-die, you corpo sickhead!
+
+124
+00:09:28,526 --> 00:09:30,069
+混蛋！
+Bastards!
+
+125
+00:09:30,152 --> 00:09:31,363
+真是死缠烂打
+Cut us a goddamn break!
+
+126
+00:09:37,159 --> 00:09:38,195
+‎甩掉他们了吗？
+Did we lose 'em?
+
+126
+00:09:38,195 --> 00:09:39,495
+‎大部分吧！
+Most, I think!
+
+127
+00:09:39,579 --> 00:09:41,497
+不！暴恐机动队！
+No! MaxTac!
+
+128
+00:09:44,667 --> 00:09:46,127
+三辆浮空车？
+Three AVs?
+
+129
+00:09:46,210 --> 00:09:48,963
+‎草!他们已经把大卫当成赛博疯子了吗？
+Shit! They already tagged him as a psycho?
+
+130
+00:09:49,046 --> 00:09:53,426
+情况不妙啊，大卫再不振作起来，我们就他妈的死定了.
+We're in a tight spot. We're only fucked if David doesn't get his shit together!
+
+131
+00:09:53,509 --> 00:09:55,428
+这还用你说！
+Ugh, you don't say!
+
+132
+00:09:55,511 --> 00:09:58,139
+‎暴恐机动队已出动
+MaxTac has been dispatched.
+
+133
+00:09:58,222 --> 00:10:01,809
+‎市政当局已把此事认定为赛博精神病案件
+City authorities are treating this as a cyberpsycho incident.
+
+134
+00:10:01,892 --> 00:10:03,436
+‎真是一团糟啊
+What a mess.
+
+135
+00:10:03,519 --> 00:10:06,439
+‎这已经不是收集实战数据‎能说得过去的了
+This has escalated far beyond our field test.
+
+136
+00:10:06,522 --> 00:10:07,898
+那个该死的小鬼
+That damn boy.
+
+137
+00:10:07,982 --> 00:10:11,402
+‎我们必须阻止他防止事态继续恶化
+We need to stop him before he makes matters even worse.
+
+138
+00:10:11,485 --> 00:10:13,821
+都到了这个阶段恐怕不太可能了
+I'm afraid that's impossible at this stage.
+
+139
+00:10:13,904 --> 00:10:16,782
+‎只能等义体把他消耗殆尽，现在根本没人能阻止他
+He has to burn out on his own.No one can stop him now.
+
+140
+00:10:17,366 --> 00:10:19,535
+我觉得有一个人可以
+I can think of one individual who can.
+
+141
+00:10:19,619 --> 00:10:20,953
+‎谁？
+Who might that be?
+
+142
+00:10:21,037 --> 00:10:22,955
+‎亚当重锤
+Adam Smasher.
+
+143
+00:10:23,039 --> 00:10:24,373
+你认真的吗？
+You're serious?
+
+144
+00:10:24,457 --> 00:10:28,336
+‎当然，极端的情况就需要极端的解决方案
+Utterly. Extreme situations require extreme solutions.
+
+145
+00:10:28,419 --> 00:10:30,588
+‎但...就算现在召集他来时间不--
+But still…The time it would take him to--
+
+146
+00:10:30,671 --> 00:10:32,798
+没问题
+Not a problem.
+
+147
+00:10:32,882 --> 00:10:34,550
+‎他已经到了
+He's here already.
+
+148
+00:10:34,634 --> 00:10:39,263
+‎在实战数据出来之前，义体金刚原本就是以他为原型设计的
+Pending our field test, the cyberskeleton was originally designated for him.
+
+149
+00:10:39,347 --> 00:10:43,559
+如果他没法用他的新玩具，让他来做个了断不正好嘛？
+So if he can't use his new toy,how fitting for him to destroy it?
+
+150
+00:10:43,643 --> 00:10:44,685
+是时候滚蛋了
+Time to get gone.
+
+151
+00:10:44,769 --> 00:10:46,062
+赶紧退学吧，有什么不好的呢？
+Just drop put, why don't ya?
+
+152
+00:10:46,937 --> 00:10:48,189
+<i>啥？你难道还怕被抓吗？</i>
+<i>What, are you afraid of getting caught?</i>
+
+153
+00:10:48,773 --> 00:10:50,858
+<i>老子反正不在乎</i>
+<i>Coz I know I sure is shit ain't.</i>
+
+154
+00:10:57,156 --> 00:10:59,867
+‎去你的，暴恐机动队。跟老子放马过来啊！
+MaxTac freaks, come and get us! Just fucking try!
+
+155
+00:11:02,953 --> 00:11:05,331
+搞什么鬼？嘿！该死！
+What the hell? Hey! Shit!
+
+156
+00:11:05,414 --> 00:11:07,333
+‎不是吧，要把我们丢在这里等死吗？
+No way! You're just gonna leave us here?
+
+157
+00:11:07,416 --> 00:11:09,585
+妈！妈！
+Momma! Mom!
+
+158
+00:11:19,220 --> 00:11:20,721
+‎那到底是个人还是怪物？
+That a man or a merc?
+
+159
+00:11:20,805 --> 00:11:22,014
+‎继续开枪！
+Just keep shooting!
+
+160
+00:11:22,098 --> 00:11:24,725
+‎等等！剩下的就交给荒坂了
+Wait! Araska is handling the rest.
+
+161
+00:11:24,809 --> 00:11:26,394
+‎代号AS，我们撤退
+Code AS. Pull it out.
+
+162
+00:11:26,477 --> 00:11:27,895
+‎什么？
+What?
+
+163
+00:11:31,440 --> 00:11:33,901
+‎丽贝卡...还剩几瓶药？
+Becca… How many vials have we got left?
+
+164
+00:11:33,984 --> 00:11:35,403
+‎只剩最后一瓶了
+Down to one last one
+
+165
+00:11:36,570 --> 00:11:38,656
+看来留给我的时光已经不多了...
+Guess my clock's finally running out…
+
+166
+00:11:39,490 --> 00:11:40,600
+<i>‎法尔科</i>
+<i>Falco.</i>
+
+166
+00:11:40,600 --> 00:11:41,909
+‎琦薇？
+Kiwi?
+
+167
+00:11:41,992 --> 00:11:44,912
+‎哼？那个两面三刀的臭婊子！我要宰了她！
+Huh? That two-timing bitch! I'll fucking kill her!
+
+168
+00:11:45,538 --> 00:11:47,832
+哈？这个坐标是什么？
+Huh? What am I looking at here?
+
+169
+00:11:47,915 --> 00:11:49,417
+<i>‎法尔科，听着</i>
+<i>Falco, listen.</i>
+
+170
+00:11:49,500 --> 00:11:53,504
+‎法拉第他... 我只剩最后一口气了
+Faraday, he, well… My time's ticking down.
+
+171
+00:11:53,587 --> 00:11:55,923
+<i>‎你也被背叛了是吧？</i>
+<i>Got you too, did he?</i>
+
+172
+00:11:56,507 --> 00:11:58,384
+<i>是啊.</i>
+<i>Yup.</i>
+
+173
+00:11:58,467 --> 00:12:01,804
+<i>但我标记了他的浮空车，坐标发给你了</i>
+<i>I did tag his AV, though.Sending you coords.
+</i>
+
+174
+00:12:02,346 --> 00:12:05,057
+<i>跟上他，找到那个混蛋.</i>
+<i>Follow 'em, you'll find the bastard.</i>
+
+175
+00:12:05,141 --> 00:12:07,393
+<i>‎现在你还指望我们信你的话？</i>
+<i>Really expect us to trust you?</i>
+
+176
+00:12:07,476 --> 00:12:08,686
+<i>我明白，我明白</i>
+<i>I know, I know.</i>
+
+177
+00:12:09,270 --> 00:12:12,189
+噢，琦薇，看看你吧
+Oh, Kiwi, look at you.
+
+178
+00:12:12,982 --> 00:12:15,192
+这都是你自找活该
+It just hasn't been your day.
+
+179
+
+00:12:15,818 --> 00:12:18,946
+那露西呢？她现在和法拉第在一块吗？
+And Lucy?She with Faraday right now?
+
+180
+00:12:21,365 --> 00:12:23,576
+你想要那个公司狗死，血债血偿
+Mhh, you want that corphugger dead,blood for blood.
+
+181
+00:12:23,659 --> 00:12:26,287
+<i>不，‎不是那样...</i>
+<i>Nah, it's not like that…</i>
+
+182
+00:12:26,370 --> 00:12:30,624
+我教过露西‎，在夜之城别相信任何人
+Taught Lucy never to trust a soul in this city.
+
+183
+00:12:31,208 --> 00:12:34,587
+某人某事某刻都可能背叛你...
+Everyone turns on you,some point or other…
+
+184
+00:12:35,588 --> 00:12:40,342
+‎只是刚刚才明白，也该轮到给法拉第上一课了
+Just figure Faraday's long overdue to an important lesson.
+
+185
+00:12:41,761 --> 00:12:43,846
+去吧，当是为了我
+Go get 'er for me.
+
+186
+00:12:51,937 --> 00:12:53,856
+‎琦薇已死，老板
+Kiwi is a flatline, bossman.
+
+187
+00:12:53,939 --> 00:12:55,608
+真是麻烦...
+Nasty business…
+
+188
+00:13:05,034 --> 00:13:06,076
+‎喂！
+Hey!
+
+189
+00:13:10,080 --> 00:13:11,499
+‎这不可能！大卫？
+That can't be David!
+
+190
+00:13:21,759 --> 00:13:23,677
+‎总之快开入对接码头！
+Don't stop 'til we reach the loading dock!
+
+191
+00:13:24,595 --> 00:13:27,973
+‎法拉第和那位黑客快到了
+Faraday will be arriving shortly to deliver the netrunner.
+
+192
+00:13:28,057 --> 00:13:31,977
+‎如我所料，马丁内斯的目标是法拉第，不是我们
+As I thought.Martinez is after our fixer, not us.
+
+193
+00:13:32,061 --> 00:13:34,104
+我会下令让浮空车掉头.
+I'll order the pilot to turn around.
+
+194
+00:13:34,188 --> 00:13:35,397
+‎不,
+No,
+
+195
+00:13:35,481 --> 00:13:39,443
+让他们继续驶向码头，‎你去和他们会面
+keep them on course for the dock.You'll meet them there.
+
+196
+00:13:39,527 --> 00:13:41,946
+我去会面吗？
+I will meet them there?
+
+197
+00:13:42,029 --> 00:13:43,447
+你现在必须意识到,
+You must have realized by now
+
+198
+00:13:43,531 --> 00:13:47,535
+‎必须有人承担起这一切损失的责任
+that someone would have to take the fall for this colossal clusterfuck,
+
+199
+00:13:47,618 --> 00:13:49,995
+‎那个人肯定不会是我
+and surely you knew it wouldn't be me.
+
+200
+00:13:50,079 --> 00:13:51,789
+还有什么疑问吗？
+Still confused?
+
+201
+00:13:51,872 --> 00:13:55,668
+‎确保那位中间人与公司的接触止步于码头
+Make sure that mangy fixer never makes it past the loading dock.
+
+202
+00:13:55,751 --> 00:13:57,336
+到此为止
+Not a single step.
+
+203
+00:14:00,422 --> 00:14:02,716
+‎你的对手是义体金刚
+You're up against the cyberskeleton.
+
+204
+00:14:02,800 --> 00:14:05,845
+‎希望你玩得开心，亚当重锤？
+Expect you'll have some fun, aye, Smasher?
+
+205
+00:14:06,512 --> 00:14:08,138
+就是个小孩的玩具.
+It's a child's toy
+
+206
+00:14:08,222 --> 00:14:11,517
+还得靠反重力科技.
+reliant on antigrav training wheels.
+
+207
+00:14:11,600 --> 00:14:13,727
+‎都不值得我浪费时间
+Not even worth my time.
+
+208
+00:14:19,066 --> 00:14:20,109
+杀了他，你们这些蠢货！
+Kill him, you fools!
+
+209
+00:14:20,192 --> 00:14:21,610
+开火！
+Fire at will!
+
+210
+00:14:21,694 --> 00:14:23,028
+他‎在哪？
+Where is he?
+
+211
+00:14:23,112 --> 00:14:24,363
+这里没人！
+No one's there!
+
+212
+00:14:28,701 --> 00:14:29,827
+<i>看啊，妈妈...</i>
+<i>Look, Mom…</i>
+
+213
+00:14:30,494 --> 00:14:33,789
+我到了，就在这荒坂塔的顶端.
+I'm here, very top of Arasaka Tower.
+
+214
+00:14:35,708 --> 00:14:39,837
+‎好了，这是最后一瓶了。嘿大夫...
+All right. One last vial left. Hey, Doc…
+
+215
+00:14:39,920 --> 00:14:43,632
+‎一旦落于边缘之外，你就全完了
+Once you go screaming over the edge,it's all over.
+
+216
+00:14:43,716 --> 00:14:46,594
+绝对他妈的没法回头了
+Ain't no fucking coming back from that.
+
+217
+00:14:46,677 --> 00:14:48,846
+不论你有多么与众不同
+Doesn't matter if you're special or not.
+
+218
+00:14:50,347 --> 00:14:51,223
+<i>你是对的</i>
+<i>You were right.</i>
+
+219
+00:14:52,516 --> 00:14:55,811
+但对我来说...已经无路可走了
+But there's no other way… Not for me.
+
+220
+00:15:01,525 --> 00:15:05,529
+法拉第，这与我们计划的可不一样.
+Faraday, it seems someone didn't follow the plan.
+
+221
+00:15:05,613 --> 00:15:08,198
+‎我把这个黑客女孩带来了，不是吗？
+I brought the runner girl, didn't I?
+
+222
+00:15:08,282 --> 00:15:10,534
+活的，我们说好的酬劳是100万
+Alive, and worth the full million as agreed.
+
+223
+00:15:10,618 --> 00:15:13,787
+‎我给你套了项圈，你却不听主人的话
+You were given a leash and chose to stray from it.
+
+224
+00:15:13,871 --> 00:15:17,791
+你知道不听话的狗‎下场会怎么样吗？
+Do you what happens to dogs who have a habit of misbehaving?
+
+225
+00:15:17,875 --> 00:15:19,460
+威胁我？
+Is that a threat?
+
+226
+00:15:19,543 --> 00:15:22,796
+你们要找的数据还在我手上，要浪费这次机会吗？
+The data you seek is still in my hands.You'd waste this chance
+
+227
+00:15:22,880 --> 00:15:26,008
+你不准再踏进这里一步了
+You will not step one foot inside the facility.
+
+228
+00:15:26,091 --> 00:15:27,551
+没有谈判的余地
+This is non-negotiable.
+
+229
+00:15:27,635 --> 00:15:30,304
+那对你来说可相当不明智啊
+That would be very unwise of you.
+
+230
+00:15:30,387 --> 00:15:32,640
+‎就以我现在掌握的情报而言
+With the information I have at my disposal,
+
+231
+00:15:32,723 --> 00:15:36,060
+‎不跟我合作，你损失可太大了
+you must surely see you cannot afford to keep me off your payroll.
+
+232
+00:15:36,143 --> 00:15:38,646
+‎女孩留下，离开这里
+Leave the girl and remove yourself now.
+
+233
+00:15:38,729 --> 00:15:40,439
+‎我们会按照协议付款
+We'll send your payment as agreed.
+
+234
+00:15:40,522 --> 00:15:42,191
+‎你交不出义体金刚的实战数据
+But we have no further use for you
+
+235
+00:15:42,274 --> 00:15:45,110
+‎对我们而言毫无意义
+if you're unable to provide data on the cyberskeleton.
+
+236
+00:15:45,194 --> 00:15:47,446
+这一点，你已经违背了我们的协议
+In this, you have failed your assignment.
+
+237
+00:15:54,870 --> 00:15:56,330
+‎露西...
+Lucy…
+
+238
+00:15:56,413 --> 00:15:57,456
+‎大卫...
+David…
+
+239
+00:16:21,188 --> 00:16:22,272
+‎你看到了吧？
+You see?
+
+240
+00:16:22,356 --> 00:16:25,150
+我把义体金刚按约定送到了...
+The cyberskeleton returned to you as promised…
+
+241
+00:16:31,532 --> 00:16:32,908
+哦不,‎我不会让你死得这么简单的
+Oh no, you don't.
+
+242
+00:16:32,992 --> 00:16:34,868
+咱们可还没完呢
+You ain't flatlining just yet.
+
+243
+00:16:37,204 --> 00:16:39,123
+‎亚当重锤，快！
+Adam Smasher, hurry!
+
+244
+00:16:39,206 --> 00:16:40,708
+‎快杀了他！
+Go on, kill the boy!
+
+245
+00:16:40,791 --> 00:16:42,126
+你他妈是谁？
+Who the fuck are you?
+
+246
+00:16:42,209 --> 00:16:44,628
+‎你他妈是个雇佣兵！赶紧干你的活！
+You fuckin' merc! Do your job!
+
+247
+00:16:45,379 --> 00:16:48,048
+‎我的任务对象是这个小鬼
+My business is with the kid.
+
+248
+00:16:48,132 --> 00:16:50,009
+‎那就是亚当重锤？
+That's Adam Smasher?
+
+249
+00:16:50,676 --> 00:16:52,845
+‎你就是亚当重锤？
+So this is Adam Smasher in the chrome?
+
+250
+00:16:52,928 --> 00:16:54,763
+夜之城传说中的夜魔
+NC boogeyman of legend.
+
+251
+00:16:55,514 --> 00:16:59,977
+‎这身装备太重了不适合你，小鬼
+You're packing some pretty heavy artillery for your size, boy.
+
+252
+00:17:00,060 --> 00:17:03,522
+‎我很佩服你还能说得出话
+I'm surprised you could string two words together.
+
+253
+00:17:03,605 --> 00:17:05,357
+‎彼此彼此
+Likewise, choom.
+
+254
+00:17:05,441 --> 00:17:07,234
+听说你已经舍弃肉体全身义体化了
+Heard you went no-ganic full-borg,
+
+255
+00:17:07,317 --> 00:17:10,279
+‎所以我想问问，那里头还剩脑子吗？
+so I gotta ask. Any brain left in that chrome dome of yours?
+
+256
+00:17:10,863 --> 00:17:13,115
+‎你可以说我是与众不同的
+You could say I'm special.
+
+257
+00:17:13,198 --> 00:17:14,950
+我他妈也是与众不同的！
+Well, so the fuck am I!
+
+258
+00:17:15,034 --> 00:17:16,535
+‎你在逗我吗？
+That a joke?
+
+259
+00:17:18,871 --> 00:17:20,164
+创伤小组！
+Trauma Team!
+
+
+261
+00:17:22,791 --> 00:17:25,044
+‎谢天谢地总算得救了
+Thank god you made it
+
+262
+00:17:27,880 --> 00:17:30,799
+‎这个节骨眼上你还敢分心？
+Can you really afford distractions?
+
+263
+00:18:01,872 --> 00:18:04,374
+‎大卫，听得见我说话吗？
+David, come on! Can you hear me?
+
+264
+00:18:04,458 --> 00:18:06,794
+‎我就在这，是我，露西！
+I'm right here. It's me, Lucy!
+
+265
+00:18:07,419 --> 00:18:10,089
+大卫，给我回来！
+David, come back to me!
+
+266
+00:18:10,172 --> 00:18:11,298
+回来...
+Come back…
+
+267
+00:18:24,394 --> 00:18:25,813
+‎露西...
+Lucy…
+
+268
+00:18:27,022 --> 00:18:28,398
+‎大卫...
+Oh, David…
+
+269
+00:18:29,858 --> 00:18:31,200
+‎你还是装了
+You installed it.
+
+269
+00:18:31,200 --> 00:18:32,945
+‎是啊
+Yeah.
+
+270
+00:18:33,028 --> 00:18:35,447
+我就知道...
+Course, you did…
+
+271
+00:18:36,740 --> 00:18:39,034
+‎我也知道你装了就会死的
+And I knew you would die if you did.
+
+272
+00:18:39,785 --> 00:18:42,246
+‎所以我才不想让你安装也不想让你死
+I didn't want any of this.
+
+273
+00:18:42,955 --> 00:18:44,957
+我不想眼睁睁的看着你死...
+I didn't wanna watch you die…
+
+274
+00:18:45,541 --> 00:18:48,710
+这是我保护你远离这该死的城市唯一的办法
+It's the only way I could protect you from this damn city.
+
+275
+00:18:48,794 --> 00:18:51,463
+我之前有太多人没有救到
+Just too many I couldn't save before.
+
+276
+00:18:51,547 --> 00:18:54,591
+妈妈，曼恩，还有其他伙伴
+My mom, Maine, and the others in our crew.
+
+277
+00:18:54,675 --> 00:18:57,219
+‎绝不能再失去你了
+I couldn't let that happen.Not to you, too.
+
+278
+00:18:59,847 --> 00:19:02,391
+‎但是我不需要你拯救
+But you never had to save me.
+
+279
+00:19:02,474 --> 00:19:06,728
+我想要的只有你，只要你好好活着
+All I ever wanted was for you…was for you to live.
+
+280
+00:19:06,812 --> 00:19:08,939
+我不值得的，露西.
+I ain't worth it, Lucy.
+
+281
+00:19:09,481 --> 00:19:11,650
+除你之外，我已经一无所有了
+Besides you, I got nothing left.
+
+282
+00:19:11,733 --> 00:19:14,403
+但你还有一个梦想要实现
+But you still have a dream to stick around for.
+
+283
+00:19:15,112 --> 00:19:16,655
+你得去实现你的梦想
+I need you to see it through.
+
+284
+00:19:17,406 --> 00:19:21,743
+‎这也是我的梦想，只要能帮你达成，失去一切都无所谓
+That's my dream. Honestly,nothing else ever really mattered.
+
+285
+00:19:45,684 --> 00:19:48,812
+‎你说这些公司狗什么时候才会停？
+When are these corpo freaks ever gonna give it a goddamn rest?
+
+286
+00:19:48,896 --> 00:19:52,649
+‎NCPD还在帮他们，我看还早着呢
+NCPD's joined in on the fun.Settle and get comfy.
+
+287
+00:19:52,733 --> 00:19:54,359
+‎我快要没子弹了
+I'm starting to run low on lead…
+
+288
+00:20:00,324 --> 00:20:01,491
+‎我们回来了
+Hey, we made it,
+
+289
+00:20:02,075 --> 00:20:04,328
+你现在开心了，笨蛋
+You sure take your sweet time, gonk brain.
+
+290
+00:20:05,829 --> 00:20:07,247
+‎都给老子安静！
+Shut the fuck up!
+
+291
+00:20:07,331 --> 00:20:08,208
+‎法尔科
+Falco.
+
+291
+00:20:08,208 --> 00:20:09,208
+咋了？
+Yeah?
+
+292
+00:20:09,291 --> 00:20:10,375
+我有一个请求
+I need a favor.
+
+293
+00:20:10,459 --> 00:20:12,294
+‎好了，终于要撤了
+Now, imma rest it all.
+
+294
+00:20:13,587 --> 00:20:15,631
+‎很高兴你没事
+Glad you're back safe.
+
+295
+00:20:16,381 --> 00:20:18,383
+看在大卫的份上，我意思是
+For David's sake, I mean. 
+
+296
+00:20:20,928 --> 00:20:23,680
+‎别打断我说话--
+We're having a moment here--
+
+297
+00:20:23,764 --> 00:20:25,015
+混蛋！
+Goddamn!
+
+298
+00:20:25,098 --> 00:20:26,016
+混蛋！
+Goddamn!
+
+299
+00:20:26,099 --> 00:20:27,267
+混蛋！
+Goddamn!
+
+300
+00:20:39,112 --> 00:20:40,530
+‎丽贝卡！
+Rebecca!
+
+301
+00:20:42,366 --> 00:20:44,493
+婊子养...
+Son of a…
+
+302
+00:20:52,584 --> 00:20:54,836
+‎你也有斯安威斯坦？
+You have a Sandevistan?
+
+
+303
+00:20:54,920 --> 00:20:56,964
+‎这是基础的植入体
+A rudimentary implant.
+
+304
+00:20:57,047 --> 00:20:59,508
+‎你的对手是我！
+I'm the one you're after, ain't I?
+
+305
+00:20:59,591 --> 00:21:01,468
+对我来说都是一样的烂肉
+All the same meat to me.
+
+306
+00:21:01,551 --> 00:21:03,720
+‎我会把你们一个个全都杀了
+I'll slaughter each and every one of you.
+
+307
+00:21:03,804 --> 00:21:05,973
+我他妈的先宰了你
+Not unless I zero your ass first!
+
+308
+00:21:09,935 --> 00:21:12,104
+‎抑制剂用完了？
+Out of suppressants?
+
+309
+00:21:14,439 --> 00:21:17,234
+正如计划的一样
+Right on schedule.
+
+310
+00:21:17,317 --> 00:21:18,360
+不，你想都别想！
+No, you don't!
+
+311
+00:21:26,743 --> 00:21:27,577
+你是怎么....？
+How did you?
+
+312
+00:21:30,622 --> 00:21:34,418
+‎法尔科....大卫还没上车...求你....
+Falco… David's still back there… please.
+
+313
+00:21:34,501 --> 00:21:35,544
+掉头！
+Turn around!
+
+314
+00:21:35,627 --> 00:21:39,673
+‎我说过了你们都得死！
+None leave the slaughterhouse! Not alive!
+
+315
+00:21:40,257 --> 00:21:42,175
+你可有点分心了啊
+Get distracted much?
+
+316
+00:21:42,759 --> 00:21:43,927
+你...
+You…
+
+317
+00:21:44,511 --> 00:21:46,305
+你以为...
+Who are you…
+
+318
+00:21:46,847 --> 00:21:49,057
+你真的有资格挑战我？
+to challenge me?
+
+319
+00:21:49,683 --> 00:21:54,396
+没有反重力科技你站都站不起来
+You can't even stand without your antigrav crutches.
+
+320
+00:21:54,479 --> 00:21:57,816
+就这种程度你还真的以为自己与众不同？
+You think you're special coz you're strappy?
+
+321
+00:22:00,319 --> 00:22:02,779
+‎别逗我笑了！
+Don't make me laugh!
+
+322
+00:22:06,116 --> 00:22:08,100
+‎法尔科 快掉头！
+Falco! Turn back!
+
+322
+00:22:08,100 --> 00:22:08,952
+‎不行.
+No can do.
+
+323
+00:22:09,661 --> 00:22:11,580
+这是大卫最后的请求
+It was David's final request.
+
+324
+00:22:11,663 --> 00:22:13,874
+如果我现在掉头了....
+If I turn around now…
+
+325
+00:22:13,957 --> 00:22:15,334
+他就白白牺牲了
+he dies for nothing.
+
+326
+00:22:15,917 --> 00:22:18,545
+我们已经拿到报酬了
+We already have our reward money.
+
+327
+00:22:18,628 --> 00:22:21,089
+大卫想让我们平分，现在就只有你和我了
+David wants us to split it, you and me.
+
+328
+00:22:21,173 --> 00:22:24,092
+‎以及，他要我转告你
+He also told me to tell you…
+
+329
+00:22:25,677 --> 00:22:28,347
+<i>‎对不起，但愿我们能一起去月球</i>
+<i>Sorry, wish we can go to the moon together.</i>
+
+330
+00:23:11,223 --> 00:23:13,767
+毕竟，我还是挺享受的
+I had some fun, after all.
+
+331
+00:23:14,476 --> 00:23:18,772
+其实你可以成为一个有趣的意识体
+You know, you could prove an interesting construct.
+
+332
+00:23:18,855 --> 00:23:23,402
+‎无所谓，你觉得我他妈在乎吗？
+Whatever, choom.Like I give a shit.
+
+333
+00:23:24,444 --> 00:23:26,363
+‎哦，那好吧
+Oh, well.
+
+334
+00:23:56,768 --> 00:23:59,646
+<i>‎欢迎来到月球之旅！</i>
+<i>Thank you for joining us  on today's tour…</i>
+
+335
+00:23:59,729 --> 00:24:01,731
+<i>‎体验超梦无法模拟的</i>
+<i>Experience lunar gravity</i>
+
+336
+00:24:01,815 --> 00:24:05,402
+<i>真实月球引力</i>
+<i>in a way no brain deads can simulate…</i>
+
+293
+00:24:05,443 --> 00:24:10,365
+‎（月球之旅）
+
+337
+00:24:26,506 --> 00:24:28,675
+‎哇哦！看看这个！
+Whoa! Check this!
+
+338
+00:24:28,758 --> 00:24:30,760
+‎太阳好热啊！
+I could feel the sun!
+
+296
+00:26:41,850 --> 00:26:46,855
+‎字幕翻译：徐晨

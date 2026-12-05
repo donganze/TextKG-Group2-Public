@@ -1,0 +1,1683 @@
+60000
+00:00:06,464 --> 00:00:08,675
+‎Netflix 动漫剧集
+双语字幕合并：cipher0
+精校：Nicholas
+
+1
+00:00:40,081 --> 00:00:42,792
+<i>‎老兄，以为你还剩五分钟就下班了</i>
+<i>Man, thought you'd be off the clock by five,</i>
+
+2
+00:00:42,876 --> 00:00:45,754
+‎<i>结果还要出警，真倒霉</i>
+<i>they keep you on call. Shitluck.</i>
+
+3
+00:00:46,337 --> 00:00:48,089
+<i>队长说 如果你他妈不想干了</i>
+<i>Cap said I could leave my gun and badge</i>
+
+4
+00:00:48,173 --> 00:00:50,091
+‎<i>就可以早点回家听老妈唠叨</i>
+<i>if I went home to listen to my old lady</i>
+
+5
+00:00:50,175 --> 00:00:55,138
+<i>关于网购或者这一整天她干了什么</i>
+<i>go on and on about her online shopping or whatever the hell she did all day.</i>
+
+6
+00:00:55,221 --> 00:00:58,016
+‎<i>选择当人民公仆就是这样</i>
+<i>That’s what you get for choosing the life of a public servant.</i>
+
+7
+00:00:58,099 --> 00:01:00,477
+‎<i>竟然还他妈下着雨</i>
+<i>It just had to fucking rain.</i>
+
+8
+00:01:00,560 --> 00:01:03,146
+嘿？你他妈在干什么？给我退开
+Hmm? What the hell you doin'? Back it up.
+9
+00:01:03,229 --> 00:01:04,314
+想挨枪子吗？
+Looking to get shot?
+10
+00:01:30,924 --> 00:01:33,218
+‎是赛博疯子！
+Got us a cyber psycho!
+11
+00:01:33,885 --> 00:01:35,720
+‎呼叫暴恐机动队！
+Raise MaxTac now!
+12
+00:02:31,234 --> 00:02:32,902
+‎赶紧烧掉他的系统
+We need to fry the system fast.
+13
+00:02:32,986 --> 00:02:35,155
+这疯子有军用等级的ICE（入侵对抗电元）！
+Freak's supporting military-grade ICE!
+14
+00:02:35,238 --> 00:02:37,866
+意思就是我们的技术，不是吗？赶紧上！
+Meaning that our tech isn't? Get to it!
+15
+00:03:20,950 --> 00:03:22,327
+‎<i>所以…‎你觉得怎么样？</i>
+<i>So, what do you think?</i>
+
+16
+00:03:22,952 --> 00:03:25,330
+‎<i>还热乎呢，才几个小时</i>
+<i>Still warm, that. Couple hours old.</i>
+17
+00:03:25,413 --> 00:03:27,540
+‎<i>从录制它的边缘人身上直接搞来的</i>
+<i>Lifted from the edgerunner who scrolled it.</i>
+18
+00:03:27,624 --> 00:03:29,292
+<i>街上直达的哦</i>
+<i>Straight off the street.</i>
+19
+00:03:29,375 --> 00:03:30,793
+‎天啊，太棒了！
+So, what!
+
+20
+00:03:30,877 --> 00:03:34,172
+‎大夫 你得告诉我你从哪搞到这超梦的？
+Doc, hey, you gotta tell me who keeps feeding you these nuggets.
+
+21
+00:03:34,255 --> 00:03:35,632
+<i>当然是吉黑，还能有谁</i>
+<i>Kurosaki. Who else?</i>
+
+22
+00:03:35,715 --> 00:03:38,801
+<i>除了他没有人做的超梦能如此美妙新鲜</i>
+<i>Ain't no other editor who churns out BDs that sweet and preem.</i>
+
+23
+00:03:38,885 --> 00:03:41,137
+‎<i>普通货色可没法比</i>
+<i>Won't pull nothin' like that off the shelf, neither.</i>
+
+24
+00:03:41,221 --> 00:03:44,307
+‎不会吧 真的让我的脑袋好晕 快要吐了
+No shit. Brain's still buzzing.Gonna be sick.
+
+25
+00:03:44,390 --> 00:03:46,392
+<i>慢点，深呼吸</i>
+<i>Slow, deep breaths, choom.</i>
+
+26
+00:03:46,476 --> 00:03:49,145
+‎<i>毕竟你才刚刚离开那个赛博疯子的脑子</i>
+<i>Just left the head of a skezzed-out chrome junkie.</i>
+
+27
+00:03:49,229 --> 00:03:51,147
+<i>这玩意可不是开玩笑的</i>
+<i>Cyberpsychosis ain't no joke.</i>
+
+28
+00:03:51,231 --> 00:03:54,359
+<i>总之，不管疼还是不疼的，我这都还有更多片子可以给你</i>
+<i>Anyway, either hurt or don't,got more chips for you to slot.</i>
+
+29
+00:03:54,442 --> 00:03:55,818
+真的？还有？
+Really? What?
+
+30
+00:03:55,902 --> 00:03:58,071
+‎<i>一个特别的…</i>
+<i>Something special.</i>
+
+31
+00:03:59,322 --> 00:04:01,824
+‎嘿，赶紧给我关了！
+Huh? Cut the shit, man!
+
+32
+00:04:12,085 --> 00:04:15,505
+啊？
+Huh?
+
+33
+00:04:15,588 --> 00:04:18,424
+‎<i>余额不足 停止运转</i>
+<i>Cycle suspended due to insufficient funds.</i>
+
+34
+00:04:18,508 --> 00:04:21,511
+不会吧 又来了
+Geez, not again.
+‎<i>余额不足 停止--</i>
+</i>Cycle suspended due to in--</i>
+
+35
+00:04:21,594 --> 00:04:23,846
+‎<i>威斯特布鲁克发生惨剧</i>
+<i>It was a tragic scene in Westbrook today</i>
+
+36
+00:04:23,930 --> 00:04:25,014
+<i>一组公司车队</i>
+<i>when a corporate convoy</i>
+
+37
+00:04:25,098 --> 00:04:27,892
+-天啊，妈
+-God, Mom.
+<i>遭到六街帮伏击</i>
+<i>-was ambushed by 6th Street…</i>
+
+
+38
+00:04:30,311 --> 00:04:31,271
+‎早啊，宝贝
+Morning, Miho.
+
+39
+00:04:31,354 --> 00:04:33,106
+如果你一直睡沙发，
+If you keep sleeping on the couch,
+
+40
+00:04:33,189 --> 00:04:35,066
+早晚会得早发性关节炎的。
+gonna get early onset arthritis.
+
+41
+00:04:35,149 --> 00:04:37,902
+‎我知道.但大夜班结束太累了，就这样吧
+I know. Just dead after my night shift, is all.
+
+42
+00:04:37,986 --> 00:04:41,281
+‎洗衣机又停了，忘记充值了吗？
+You and the washing machine both.Forget to re-up it?
+
+43
+00:04:41,364 --> 00:04:42,907
+是啊
+Yeah.
+
+44
+00:04:42,991 --> 00:04:44,867
+‎我晚点来弄 好吗？
+I'll take care of it later, 'kay?
+
+45
+00:04:44,951 --> 00:04:48,162
+哦，钱，对了，你上次说上课需要升级你的装置.
+Oh, money, right.You mentioned a reef update for class.
+
+46
+00:04:48,246 --> 00:04:50,123
+‎什么时候要？
+That happen yet?When did you say you need it?
+
+47
+00:04:50,206 --> 00:04:54,043
+‎不不，没事了。我找义体医生帮我处理了
+No, no. It's fine. Got Doc to handle it.
+
+48
+00:04:54,877 --> 00:04:58,172
+‎-“处理”是什么意思？                     -好了，‎都搞定了
+-What do you mean "handle it"?    -I'm good. All set.
+
+49
+00:04:58,256 --> 00:05:00,341
+‎大卫，不要再去用那些盗版了
+Don't go cutting corners, D.
+
+50
+00:05:00,425 --> 00:05:04,429
+‎我这已经发工资了，你必须得更新正版，听到了吗？
+Already cashed my paycheck.You'll get it updated right. Hear me?
+
+51
+00:05:04,512 --> 00:05:07,348
+妈，真的吗？你还是先弄好那个洗衣机吧，好吗？
+Mom, seriously!Just feed the washer, alright?
+
+52
+00:05:07,432 --> 00:05:09,809
+我告诉你了，我这次只是忘了
+I forgot this time. I told you.
+
+53
+00:05:10,685 --> 00:05:12,520
+答应我你会去买正版更新
+Promise me you'll buy the update.
+
+54
+00:05:12,603 --> 00:05:14,439
+好，好
+Okay, okay.
+
+55
+00:05:14,522 --> 00:05:17,358
+你真的要穿那身去上学？
+And you're really going to school dressed like that?
+
+56
+00:05:17,442 --> 00:05:18,609
+校服湿透了
+Uniform’s soaked.
+
+57
+00:05:18,693 --> 00:05:20,111
+<i>‎被暴恐机动队枪毙的...</i>
+<i>A military-grade implant…</i>
+
+58
+00:05:20,194 --> 00:05:21,446
+-<i>...‎前中尉詹姆斯诺瑞斯</i>
+-<i>…was found missing from the body</i>
+59
+00:05:21,529 --> 00:05:24,449
+‎<i>其遗体内的军用植入芯片下落不明</i>
+<i>of Lt. Col. James Norris,shot dead by MaxTac…</i>
+
+60
+00:05:24,532 --> 00:05:27,827
+妈，你上电视了!‎ 好棒！
+Mom, you're on TV! Nova!
+
+61
+00:05:27,910 --> 00:05:30,705
+一点也不棒，大卫，那是腥风血雨.
+Not Nova, David. A bloodbath.
+
+62
+00:05:30,788 --> 00:05:34,042
+-快点上学去吧.-拜拜
+-Go on. Off to school.-Bye.
+
+
+63
+00:05:34,125 --> 00:05:35,668
+爱你哦，宝贝.
+Love you, Miho.
+
+64
+00:05:40,757 --> 00:05:43,468
+‎<i>曼恩？‎我是葛洛莉亚</i>
+<i>Maine? It's Gloria.</i>
+
+65
+00:05:50,767 --> 00:05:54,062
+哎
+Hmm…
+
+66
+00:06:31,057 --> 00:06:34,310
+‎<i>这里是创伤小组.所有车辆请立即让出空中通路</i>
+<i>Trauma Team.Clear a path immediately.</i>
+
+67
+00:06:34,894 --> 00:06:38,147
+‎<i>紧急疏散任务执行中，紧急疏散任务执行中.....</i>
+<i>Emergency evac underway. Emergency evac.....</i>
+
+68
+00:06:38,231 --> 00:06:40,900
+‎<i>所有浮空车请立即让出空中通路</i>
+<i>All AVs, vacate the airway.</i>
+
+69
+00:06:40,983 --> 00:06:45,321
+<i>‎再次重复 这里是创伤小组…</i>
+<i>Trauma Team. Clear a path immediately.Trauma Team. Clear a path.</i>
+
+70
+00:06:45,405 --> 00:06:46,572
+‎<i>（请止步）</i>
+<i>Don't walk.</i>
+
+71
+00:06:48,241 --> 00:06:49,325
+<i>（请止步）</i>
+<i>Don't walk.</i>
+
+72
+00:06:50,993 --> 00:06:55,081
+‎<i>（可通行）</i>
+<i>Walk. Walk. Walk.</i>
+
+73
+00:06:55,164 --> 00:06:57,583
+‎<i>（可通行）</i>
+<i>Walk. Walk.</i>
+
+
+71
+00:06:57,625 --> 00:07:01,295
+‎（魁臂系列）
+75
+00:08:00,897 --> 00:08:02,815
+‎同学们 早安
+Good morning to you, class.
+
+76
+00:08:02,899 --> 00:08:05,818
+‎今天出勤情况，无人缺勤
+Today's attendance. Zero absences.
+
+77
+00:08:05,902 --> 00:08:07,487
+‎大卫·马丁内斯
+David·Martinez
+
+78
+00:08:07,570 --> 00:08:10,156
+‎你没有穿学院的制服
+You are not in compliance with the Academy's dress code.
+
+79
+00:08:10,239 --> 00:08:12,158
+是啊，真的很抱歉
+Yeah. Real sorry about that.
+
+80
+00:08:12,241 --> 00:08:14,327
+现在我校服还在洗衣机里面呢
+Afraid my uniform's still at the cleaner's.
+
+81
+00:08:14,410 --> 00:08:16,370
+你有备用的吗？
+Do you have a spare uniform?
+
+82
+00:08:16,454 --> 00:08:17,914
+有啊，备用的也在里面.
+Yeah. Spare's there too.
+
+83
+00:08:17,997 --> 00:08:22,001
+‎了解，请于课后提交制服特例申请表
+Understood. Please submit a Uniform Exception form after class.
+
+84
+00:08:22,084 --> 00:08:24,337
+‎现在开始今天的课程
+Now, let us begin today's lesson.
+
+85
+00:08:24,420 --> 00:08:27,882
+-你们应该遵守...
+-You will observe…
+-<i>你个过街老鼠</i>
+-<i>Gutter rat. Rat off the street.</i>
+
+86
+00:08:27,965 --> 00:08:30,468
+<i>我的话肯定都不会在学校露脸</i>
+<i>Me? Nah. Wouldn't show my face.</i>
+
+87
+00:08:30,551 --> 00:08:34,138
+<i>好，好，无所谓，我比较在意学习</i>
+<i>Cray-crazy, I know,but some of us here to learn to learn.</i>
+
+88
+00:08:34,222 --> 00:08:36,015
+<i>‎用那个老古董学？</i>
+<i>With that fossiltech?</i>
+
+89
+00:08:36,098 --> 00:08:38,601
+<i>学校系统升级了，你那玩意根本不兼容吧</i>
+<i>Updates, man. Bet it's not compatible.</i>
+
+90
+00:08:38,684 --> 00:08:40,603
+</i>‎我让它兼容了</i>
+<i>I made it compatible.</i>
+
+91
+00:08:40,686 --> 00:08:42,522
+<i>啥？怎么搞的？</i>
+<i>Huh? How?</i>
+
+92
+00:08:42,605 --> 00:08:44,106
+‎<i>就是这么搞的</i>
+<i>How I had to.</i>
+
+93
+00:08:44,190 --> 00:08:45,816
+<i>穷得像条狗一样</i>
+<i>Life's gotta be gotta be shit</i>
+
+94
+00:08:45,900 --> 00:08:48,361
+<i>一个便宜的头环都能把棺材本花没了</i>
+<i>when a two-bit wreath costs your life savings.</i>
+
+95
+00:08:48,444 --> 00:08:49,278
+现在
+At this time,
+
+96
+00:08:49,362 --> 00:08:52,782
+请所有同学登入“绿茵教室”准备进行冥想
+I ask all students to log into the Green Room for meditation.
+
+97
+00:08:52,865 --> 00:08:54,367
+指望你了，大夫
+Countin’on ya, Doc.
+
+98
+00:08:59,205 --> 00:09:00,623
+-</i>怎么会？</i>
+-<i>Seriously?</i>
+‎-什么情况？
+-What?
+
+99
+00:09:00,706 --> 00:09:02,416
+<i>又是马丁内斯搞的</i>
+<i>Martinez again!</i>
+
+100
+00:09:02,500 --> 00:09:05,878
+<i>又来！</i>
+<i>Not again!</i>
+
+101
+00:09:08,881 --> 00:09:11,968
+‎对于犬子造成的困扰 实在非常抱歉
+I'm so sorry for the inconvenience my son has caused.
+
+102
+00:09:12,051 --> 00:09:15,346
+‎马丁内斯夫人，我不认为这都是钱的问题
+I wouldn't call this a matter of money, Mrs. Martinez.
+
+103
+00:09:15,429 --> 00:09:19,475
+‎虽说学院系统维修确实需要一大笔钱
+Although I must say it was quite an expense for us to restore the system.
+
+104
+00:09:19,559 --> 00:09:22,270
+‎当然，我会支付维修费的
+Of course,and I will pay for the repairs.
+
+105
+00:09:22,353 --> 00:09:23,187
+嗯？
+Hmm?
+
+106
+00:09:23,271 --> 00:09:26,899
+‎照我的理解 是大卫‎不想付费进行正版升级
+As I understand it,Mr. Martinez modified his headset
+
+107
+00:09:26,983 --> 00:09:30,945
+‎所以利用黑市的盗版程序修改了超梦头环
+with backalley softwareto avoid paying for the licensed update.
+
+108
+00:09:31,028 --> 00:09:34,782
+这可不像是个家里经济条件稳定的学生会做的事
+This is not behavior befitting a pupil from a financially stable home.
+
+109
+00:09:34,865 --> 00:09:37,910
+没问题的，真的，我们赔得起的
+It's not a problem, really.We can afford it.
+
+110
+00:09:37,994 --> 00:09:39,161
+顺便借这个机会
+Be that as it may,
+
+111
+00:09:39,245 --> 00:09:41,998
+我想和你谈一下大卫的情况
+I see an opportunity here to improve David's situation.
+
+112
+00:09:42,081 --> 00:09:43,165
+‎具体什么情况？
+Meaning what, exactly?
+
+113
+00:09:43,249 --> 00:09:46,127
+‎其实大卫在班上不怎么合群
+David is not a good fit with his classmates.
+
+114
+00:09:47,128 --> 00:09:49,547
+‎或许换一个环境会对他有帮…..
+He could benefit from a change in environment.
+
+115
+00:09:49,630 --> 00:09:52,758
+别，拜托了，他一定要留在这里
+No! Wait, please.I mean, he has to stay here.
+
+116
+00:09:52,842 --> 00:09:56,304
+他应该和其他孩子一样留在荒坂学院学习
+He deserves this education as much as every other child in this school.
+
+117
+00:09:56,387 --> 00:09:59,140
+到底出什么事了？我不是已经叫你去升级了吗？
+What happened?Didn't I tell you to get the upgrade?
+
+118
+00:09:59,223 --> 00:10:02,351
+是的，都是大夫的错，给了我一个有毛病的头环
+Yeah. Doc's damn fault.Gave me a faulty port drive.
+
+119
+00:10:02,435 --> 00:10:04,937
+你去大夫那修改了你的头环系统是吧？
+You tried to get around the system, didn't you?
+
+120
+00:10:05,021 --> 00:10:07,356
+现在好了，我们得花费十倍的钱
+Now, it'll cost us ten times more.
+
+121
+00:10:07,440 --> 00:10:08,774
+‎对不起.
+Sorry.
+
+122
+00:10:08,858 --> 00:10:10,401
+如果你知道要道歉，
+If it's something you gotta apologize for,
+123
+00:10:10,484 --> 00:10:12,486
+倒不如一开始就不要做
+maybe don't do it in the first place, hey?
+124
+00:10:12,570 --> 00:10:14,989
+‎第一次问的时候你说没有钱，所以.....
+You said you didn't have the eddies when I asked, so…
+
+125
+00:10:15,072 --> 00:10:16,824
+我那时还在等着发工资！
+I was waiting for payday!
+
+126
+00:10:16,907 --> 00:10:19,994
+你也知道我们根本没有大把钞票闲置在家里
+You know we don't got that kind of cash just lying around.
+
+127
+00:10:20,077 --> 00:10:23,039
+你就不能不抖腿吗？
+Can't you sit still a minute?
+
+128
+00:10:25,333 --> 00:10:28,085
+‎其实 我最近在考虑…
+You know,I've been thinkin’lately.
+
+129
+00:10:28,169 --> 00:10:29,587
+考虑什么？
+About what?
+
+130
+00:10:29,670 --> 00:10:33,215
+‎也许我可以绰学，找找工作之类的
+Maybe I drop out.Find some work or whatever.
+
+131
+00:10:33,299 --> 00:10:34,884
+你听听自己在说什么胡话？
+Do you hear yourself?
+
+132
+00:10:34,967 --> 00:10:37,928
+拜托，妈，你也知道我们根本赔不起维修费的
+C'mon, seriously.You know we can't afford those repairs.
+
+133
+00:10:39,013 --> 00:10:43,726
+再说了，你都不知道我在学院显得有多么格格不入
+Plus, you got no idea just how bad I stand out compared to all of them.
+
+134
+00:10:43,809 --> 00:10:47,396
+我这种底层人只会被他们看不起
+Anyone sides a true blue corpo gets shit on.
+
+135
+00:10:47,480 --> 00:10:49,398
+即使我毕业了，他们也一样不会接纳我的
+Even if I do graduate, they'll never accept me.
+
+136
+00:10:49,482 --> 00:10:52,026
+圣多明戈的孩子永远都当不了白领
+No kid from Santo will ever be a suit.
+
+137
+00:10:52,109 --> 00:10:54,028
+而且我本来也不想变成他们那样
+I don't wanna be one anyway.
+
+138
+00:10:57,698 --> 00:10:58,824
+那，你告诉我.
+So, you tell me.
+
+139
+00:10:58,908 --> 00:11:01,452
+What have I been busting my ass for then, huh?
+我拼死拼活得工作是为了什么？
+
+140
+00:11:02,119 --> 00:11:05,498
+我做的一切都是为了你啊，大卫.
+Everything I do, I do for you, D.
+
+141
+00:11:05,581 --> 00:11:06,874
+你难道不明白吗？
+Don't you see that?
+
+142
+00:11:06,957 --> 00:11:11,087
+你真的伤透了我的心，
+You're breaking my heart, Miho.
+
+143
+00:11:11,170 --> 00:11:12,171
+等等.什么？
+Wait. What?
+
+144
+00:11:12,254 --> 00:11:16,842
+我的宝贝，‎你这么聪明 又有才华
+My sweet baby boy. So smart, so talented.
+
+145
+00:11:16,926 --> 00:11:18,177
+你就是我的一切
+You're everything to me.
+
+146
+00:11:18,260 --> 00:11:22,098
+我想给你一个好的学习环境，给你一个可以在这个城市奋斗改变命运的机会
+I want to give you a fighting chance in this city and a good education.
+
+147
+00:11:22,181 --> 00:11:26,977
+这就是为什么我付出了我全部的时间与精力，忙到家都回不了
+It's why I put in all of those hours.Why I'm never home.
+
+148
+00:11:29,105 --> 00:11:30,648
+额，真的很抱歉
+Uh, I'm sorry.
+
+149
+00:11:31,273 --> 00:11:35,069
+我不该这么说的，妈，拜托别哭了
+Shouldn't have brought it up.Don't cry, Mom.
+
+150
+00:11:35,152 --> 00:11:37,780
+你真的觉得我不知道他们在学校怎么对你的吗？
+Think I don't know how they treat you?
+
+151
+00:11:37,863 --> 00:11:39,782
+难道我被对待的方式还有什么不同吗？
+Think I don't get treated the same way?
+
+152
+00:11:41,075 --> 00:11:43,619
+但这也是为何你必须证明他们错了
+But that's why you gotta prove them wrong.
+
+153
+00:11:43,703 --> 00:11:45,955
+你必须努力，跨越阶层成为精英
+You have to work hard and rise through the ranks.
+
+154
+00:11:46,038 --> 00:11:50,084
+立于荒坂塔的顶端！我知道你一定可以做到
+My son at Arasaka Tower top floor!I can just see it.
+
+155
+00:11:50,167 --> 00:11:52,628
+你一定可以的，大卫，你是我的儿子啊.
+You've got this, D. You're my son.
+
+156
+00:11:53,212 --> 00:11:54,922
+好吧，说起来容易做起来难
+Yeah, well, easier said than done.
+
+157
+00:11:55,506 --> 00:11:57,425
+嗯？
+Huh?
+
+158
+00:12:00,136 --> 00:12:02,888
+去他妈的！
+Fuck 'em up!
+
+159
+00:12:05,433 --> 00:12:08,686
+‎-别让他们跑了！
+-Don't let 'em get away!
+‎-公司狗的轿车装甲是钛合金做的！
+-Suit's limo's titanium plated!
+
+160
+00:12:08,769 --> 00:12:11,230
+开始狩猎吧，野兽兄弟们！
+The hunt's on, my beastbros!
+
+161
+00:12:23,075 --> 00:12:24,618
+‎动物帮可不是好惹的！
+No one fucks with the Animals!
+
+162
+00:12:24,702 --> 00:12:27,246
+-混蛋
+-Suckers…
+-妈！刹车！快刹车！
+-Mom! Brake! Brake hard!
+
+163
+00:12:27,329 --> 00:12:28,831
+小心！
+Watch out!
+
+164
+00:12:40,134 --> 00:12:42,636
+妈？妈！
+Mom? Mom!
+
+165
+00:12:50,436 --> 00:12:53,439
+‎创伤小组？谢天谢地啊
+Is that the Trauma Team? Oh, thank Christ.
+
+166
+00:12:55,316 --> 00:12:57,693
+他不是客户
+He's not a client.
+
+167
+00:12:57,777 --> 00:12:59,236
+这个女人也不是
+Neither is she.
+
+168
+00:12:59,320 --> 00:13:00,279
+嘿，等一下！
+Hey, wait!
+
+169
+00:13:00,362 --> 00:13:03,949
+保护客户，把他们留给市政运尸车
+Secure the policyholder.Leave them to the city meat wagons.
+
+
+170
+00:13:04,033 --> 00:13:04,743
+‎收到
+Copy that.
+
+602
+00:13:04,744 --> 00:13:05,743
+‎什么？
+What?
+
+
+171
+00:13:05,826 --> 00:13:08,496
+搞什么鬼？嘿！你们要去哪？
+What the hell? Hey! Where are you going?
+
+
+172
+00:13:09,455 --> 00:13:10,748
+该死的！
+Shit!
+
+173
+00:13:10,831 --> 00:13:12,750
+‎不是吧，要把我们丢在这里等死吗？
+No way. Just gonna leave us here?
+
+174
+00:13:12,833 --> 00:13:15,753
+妈！妈！
+Mom! Momma!
+
+175
+00:13:15,836 --> 00:13:17,755
+妈，醒醒啊妈！
+Mom, wake up!
+
+176
+00:13:17,838 --> 00:13:19,757
+我操他......
+Fucking piece of…
+
+177
+00:13:19,840 --> 00:13:24,303
+妈！该死，让我出去！
+Mom! Dammit, get off me!
+
+178
+00:13:24,386 --> 00:13:28,015
+该死.妈的必须得出去！草
+Shit. Get the fuck off!Dammit!
+
+179
+00:13:28,098 --> 00:13:31,060
+妈！
+Mom!
+
+180
+00:13:31,143 --> 00:13:32,520
+草！
+Fuck!
+
+181
+00:13:36,482 --> 00:13:38,108
+‎手术成功了 
+Surgery was a success.
+
+182
+00:13:38,192 --> 00:13:41,237
+你母亲还在昏迷中，但是还算稳定
+Your mother hasn't come to just yet,but she's stable.
+
+183
+00:13:41,320 --> 00:13:43,447
+‎我们会安排住院观察几天
+Need her to stay a few more nights.
+
+184
+00:13:43,531 --> 00:13:45,825
+‎哦，不能让我看看她吗？
+Oh. Then, is it okay if I see her?
+
+185
+00:13:45,908 --> 00:13:49,578
+不行，伙计，探病可不在你的套餐内
+No can do, buddy.Visitation ain't part of your package.
+
+186
+00:13:49,662 --> 00:13:51,080
+好吧.
+Oh. Right.
+
+187
+00:13:51,163 --> 00:13:54,041
+好了，‎这是账单 请签收
+Anyway, I should get started on the paperwork.
+
+188
+00:13:54,124 --> 00:13:55,543
+‎还有你妈妈的物品 我也带来了
+Brought your mom's things.
+
+189
+00:13:55,626 --> 00:13:58,504
+‎请于三天之内付清款项
+And don't forget to zip us those eds.Got three days.
+
+190
+00:13:58,587 --> 00:14:00,089
+-好的.
+-Yeah.
+
+191
+00:14:00,172 --> 00:14:01,507
+这就是为什么夜之城的人
+There's a reason everyone in Night City
+
+192
+00:14:01,590 --> 00:14:03,175
+都会买保险.
+wants insurance.
+
+193
+00:14:03,259 --> 00:14:04,260
+保重.
+Stay safe now.
+
+194
+00:14:05,010 --> 00:14:07,513
+‎想卖一个篮球芯片…
+Yeah, hoop ship. Version back.
+
+195
+00:14:08,305 --> 00:14:10,808
+就这点？你逗我呢？
+Is that all? You low-balling me? Huh?
+
+196
+00:14:11,600 --> 00:14:13,811
+‎算了 当我没说.
+Nah, forget it, choom.
+
+197
+00:14:14,478 --> 00:14:16,397
+该死！
+Dammit! Hmm?
+
+198
+00:14:18,983 --> 00:14:20,651
+‎可恶！
+What the fuck?
+182
+00:14:18,941 --> 00:14:20,609
+‎（拒绝入内 租金逾期未缴）
+199
+00:14:28,158 --> 00:14:30,035
+‎还有一个账户…
+Another account. Christ.
+
+200
+00:14:30,119 --> 00:14:33,581
+刚刚好.我从不知道她存了这么多钱.
+Just enough. She saved so much.Never knew.
+
+201
+00:14:34,290 --> 00:14:36,584
+‎这样住院的费用就解决了
+So, that, it settled the medical.
+
+202
+00:14:38,794 --> 00:14:41,547
+还得付租金，嗯？
+Still gotta cover rent. Huh?
+
+203
+00:14:42,172 --> 00:14:45,801
+‎大夫 我发的照片看到了吗？听着
+Doc? Hey, you get the still I sent?Listen.
+
+204
+00:14:45,885 --> 00:14:50,055
+不要以为我忘了你那破烂盗版货，你可欠我一顿胖揍
+Don't think I'd forgotten I owe you a kick in the nuts for that shoddy bootleg.
+
+205
+00:14:50,139 --> 00:14:51,640
+不过看看这个
+But check this.
+
+206
+00:14:52,266 --> 00:14:53,392
+义体
+Cyberware.
+
+207
+00:14:54,018 --> 00:14:57,855
+嗯，看起来还是军用级别的，不是吗？
+Yeah, looks, uh, military, doesn't it?
+
+208
+00:14:57,938 --> 00:14:59,565
+假设我感兴趣而且价格合适
+How do you think it would fetch
+
+209
+00:14:59,648 --> 00:15:02,526
+你觉得能卖多少？
+if I was interested and the price was right?
+
+210
+00:15:03,319 --> 00:15:05,154
+‎只是假设
+Not selling. Just want an estimate.
+
+211
+00:15:08,115 --> 00:15:10,951
+去你妈的. 怎么可能那么便宜.
+Nah, fuck that noise.No way it's that cheap.
+
+212
+00:15:13,954 --> 00:15:15,956
+拜托，老哥
+Oh, come on, choom.
+
+213
+00:15:18,042 --> 00:15:20,085
+不论如何！我也不会卖！
+Whatev! Wasn't selling anyways.
+
+214
+00:15:20,169 --> 00:15:23,923
+还有，你就别指望我在学校推广你那黑超梦了.
+By the way. Don't expect me to push your XBDs at school anymore!
+
+215
+00:15:25,716 --> 00:15:28,469
+‎把我当傻子…
+Any pinchin' hack had taken me for a gonk.
+
+216
+00:15:29,553 --> 00:15:31,639
+‎型号是斯安威斯坦
+A Sandevistan.
+
+217
+00:15:31,722 --> 00:15:36,143
+‎没有序列号 应该是军用等级，这怎么可能...
+No serial number and what?Military-grade, this thing, really?
+
+218
+00:15:36,226 --> 00:15:39,188
+‎这肯定是非法的，但是管它的
+It definitely ain't legal. But whatev.
+
+219
+00:15:39,271 --> 00:15:41,690
+‎哇！这是什么逆天参数？
+Whoa! The hell are these specs?
+
+220
+00:15:54,954 --> 00:15:56,622
+昂？
+Huh? Ah!
+
+221
+00:16:02,044 --> 00:16:04,505
+一点小建议，马丁内斯
+Little piece of advice, Martinez.
+
+222
+00:16:04,588 --> 00:16:07,424
+-搞清楚状况
+-Learn to take a hint.
+-什么？
+-About what?
+
+223
+00:16:07,508 --> 00:16:10,344
+我们班根本不欢迎你，明白吗？
+Our class.You're not welcome. Got it?
+
+224
+00:16:10,427 --> 00:16:11,971
+啊？听着如果这是关于昨天.....
+Huh? If this is about yesterday--
+
+225
+00:16:12,054 --> 00:16:14,264
+-谁他妈跟你说昨天了？
+-Who said anything about yesterday?
+-啥？
+-What?
+
+226
+00:16:14,348 --> 00:16:17,935
+你可能觉得我这么对你是因为你是个穷鬼.其实并不是.
+You probably figure I give you a hard time'cause you're poor. Simply untrue.
+
+227
+00:16:18,018 --> 00:16:20,020
+我可是很慷慨开明的
+I'm rather charitably inclined.
+
+228
+00:16:20,104 --> 00:16:22,523
+毕竟生在底层也不是你的错
+Not your fault you were bornon the wrong side of society.
+
+229
+00:16:22,606 --> 00:16:25,401
+也没有规定说街头穷小子
+There's no rule that says a street kid
+
+230
+00:16:25,484 --> 00:16:26,902
+不能在荒坂学院就读
+can't make it at the Academy,
+
+231
+00:16:26,986 --> 00:16:28,654
+当然前提是他们能付清学费
+provided they pay their way.
+
+232
+00:16:28,737 --> 00:16:31,490
+‎不过我无法原谅的是另一件事
+What cracks my chrome is something else entirely.
+
+233
+00:16:31,573 --> 00:16:32,908
+-你知道嘛？
+-Know what?
+-听着，哥们
+-Look, choom.
+
+234
+00:16:32,992 --> 00:16:35,327
+你嘴里蹦出的话，我一个字也没听懂
+I haven't understood a single thing coming out of your mouth.
+
+235
+00:16:35,411 --> 00:16:36,745
+-‎没错就是这个！
+-That right there!
+-嗯？
+-Hmm…
+
+236
+00:16:36,829 --> 00:16:39,498
+是时候滚蛋了，赶紧退学吧，有什么不好的呢？
+Time to get gone.Just drop out, why don't ya?
+
+237
+00:16:39,581 --> 00:16:41,709
+-啥？
+-Huh?
+-你根本就不适合这，你就是个怪胎
+-You're a misfit, an anomaly.
+
+238
+00:16:41,792 --> 00:16:45,004
+垃圾人渣，无药可救的那种
+Human but trash, and there's nothing that can change that.
+
+239
+00:16:45,087 --> 00:16:48,382
+都烂到骨子里了，马丁内斯
+Rot in you runs as deep as your bones, Martinez.
+
+240
+00:16:48,465 --> 00:16:51,885
+你唯一能做的事就是别连累我们
+Best you can do is not spread it to the rest of us.
+
+241
+00:16:51,969 --> 00:16:53,512
+我刚刚是听错了吗？
+Did I just short-circ?
+
+242
+00:16:53,595 --> 00:16:56,473
+你不是说只要我能交学费就没问题吗
+Said you didn't care as long as I paid tuition.
+
+243
+00:16:56,557 --> 00:16:58,976
+我听说你妈来学校见校长了
+I heard your mommy came in to see the principal,
+
+244
+00:16:59,059 --> 00:17:01,270
+为你的烂事祈求原谅
+ask forgiveness for your little stunt.
+
+245
+00:17:01,353 --> 00:17:02,563
+这可引起了不小的轰动
+Caused quite a scene,
+
+246
+00:17:02,646 --> 00:17:05,607
+哭着求校长不要开除她的宝贝儿子
+crying for her baby boy,begging for him not to get expelled.
+
+247
+00:17:05,691 --> 00:17:06,900
+真是丢人
+So shameless.
+
+248
+00:17:06,984 --> 00:17:09,695
+话说，从咱们刚刚开始谈这个的时候我就挺好奇的，
+You know, since we're chatting,I've just always wondered.
+
+249
+00:17:09,778 --> 00:17:13,157
+她到底是从哪弄的钱给你付荒坂学费的？
+How could she afford to send you to Arasaka Academy anyway?
+
+250
+00:17:13,240 --> 00:17:16,160
+不想说明一下吗，马丁内斯？
+Care to explain, Martinez?
+
+251
+00:17:16,744 --> 00:17:20,414
+快点讲讲嘛，你妈到底是干什么供你上学的？
+Go on. Tell us.How does Mommy pay your way?
+
+252
+00:17:20,497 --> 00:17:22,791
+夜之城的底层男女
+What's any Night City bottomfeeder
+
+253
+00:17:22,875 --> 00:17:24,918
+有什么赚快钱的方法呢？
+do to make a quick eurobuck, huh?
+
+254
+00:17:25,002 --> 00:17:28,547
+哦！我能想到的也就是些下流淫贱的勾当了
+Oh! A couple of pretty salacious things come to mind.
+
+255
+00:17:28,630 --> 00:17:29,673
+够了！
+Tired of this shit.
+
+256
+00:17:29,757 --> 00:17:31,676
+-站住，小子，谁说我们完事了？
+-Hold on, choom. Who said we were done?
+600
+00:17:32,676--> 00:17:33,000
+-滚！
+-Fuck off!
+257
+00:17:41,977 --> 00:17:45,314
+嗯？
+Huh? Oh? What?
+
+258
+00:17:45,397 --> 00:17:48,650
+哈？
+Huh? Ha!
+
+259
+00:17:53,113 --> 00:17:56,533
+‎你那是哪来的便宜货？免费芯片？
+Got anything slotted?Anime freeware maybe?
+
+260
+00:17:56,617 --> 00:18:01,538
+啊？
+Hmm? Hmm. Aww!
+
+261
+00:18:21,767 --> 00:18:23,102
+我就知道.
+I knew it.
+
+262
+00:18:23,185 --> 00:18:28,065
+‎魁臂400系列 可真是功夫芯片中的精华
+Nothing like the Strongarms 400 to bring out the best in your kung-fu chipware.
+
+263
+00:18:28,148 --> 00:18:30,442
+‎你那还是原生关节？太弱了！
+Organic knuckles? Seriously?
+
+264
+00:18:30,526 --> 00:18:34,071
+还想再试试吗？建议你想报仇还是先装上好点的义体吧
+Wanna try me again?I suggest you pack some serious chrome.
+
+265
+00:18:34,154 --> 00:18:35,989
+或者干脆退学.
+Or just drop out.
+
+266
+00:18:36,073 --> 00:18:38,575
+你知道该选什么.
+You know what I'd prefer.
+
+267
+00:18:43,997 --> 00:18:46,625
+<i>你好，是马丁内斯先生吗？</i>
+<i>Mr. Martinez?</i>
+
+268
+00:18:47,459 --> 00:18:51,213
+<i>我是来通知你葛洛莉亚·马丁内斯的情况的</i>
+<i>I'm calling in regards to Gloria Martinez's condition.</i>
+
+269
+00:18:51,880 --> 00:18:54,258
+-嗯？
+-Huh?
+-她早上还很稳定的
+-She was stable this morning,
+
+270
+00:18:54,341 --> 00:18:57,719
+但之后她的情况开始一落千丈，目前已过世
+but then her vitals began to nosedive really out of nowhere.
+
+271
+00:18:57,803 --> 00:19:02,599
+但你明明告诉我手术是成功的
+But you said the surgery was successful.
+
+272
+00:19:02,683 --> 00:19:06,019
+是的，不过优惠套餐我们能做的也就那么多了.
+True. But only so much we can do on the discount package.
+
+273
+00:19:06,103 --> 00:19:09,189
+疲惫成她那样，我早就怀疑她撑不了多久了
+Worn down as she was,I doubt she'd had lasted much longer.
+
+274
+00:19:09,273 --> 00:19:11,233
+看起来应该是工作过度了
+Overworked, seemed to me.
+
+275
+00:19:11,316 --> 00:19:14,486
+总之，这是我们能提供的丧葬方案.
+Anyway, I'm supposed to tell you we offer some burial options.
+
+276
+00:19:14,570 --> 00:19:17,865
+孩子，这就是为什么在夜之城必须注意不能过度劳累
+People in Night City want corpo gigs for a reason, kid.
+
+277
+00:19:18,657 --> 00:19:21,869
+<i>亲爱的顾客，请您节哀顺变 </i>
+<i>Greetings, valued customer. We are sorry for your loss.</i>
+
+278
+00:19:21,952 --> 00:19:23,912
+<i>为了能让您在这艰难时期能减少麻烦</i>
+<i>To ease things at this difficult time,</i>
+
+279
+00:19:23,996 --> 00:19:26,081
+‎<i>我们可以运送逝者的遗体</i>
+<i>we can deliver the body of your dearly departed</i>
+
+280
+00:19:26,165 --> 00:19:28,250
+<i>至府上或丧葬中心</i>
+<i>to your home or to a funeral home.</i>
+
+281
+00:19:28,333 --> 00:19:29,501
+<i>请问您还想了解更多吗？</i>
+<i>Would you like to learn more?</i>
+
+282
+00:19:29,585 --> 00:19:31,128
+<i>我还有得选吗？</i>
+<i>I got a choice?</i>
+
+283
+00:19:31,211 --> 00:19:33,797
+<i>这款预算亲民的自取火葬服务您看合适吗？</i>
+<i>Is our budget-friendly cremation service right for you?</i>
+
+284
+00:19:33,881 --> 00:19:37,968
+<i>这里可以免费自取，您可以当天带逝者回家</i>
+<i>Waive those pesky delivery fees and bring your loved one home today.</i>
+
+286
+00:19:47,269 --> 00:19:48,937
+-<i>你好，马丁内斯女士</i>
+-<i>Good day, Mrs. Martinez.</i>
+
+287
+00:19:49,021 --> 00:19:50,522
+‎-<i>我们收到了</i>
+-<i>We've received a quote for the repairs</i>
+
+
+288
+00:19:50,606 --> 00:19:52,149
+-<i>系统维修的明细账单</i>
+-<i>to our system infrastructure.</i>
+
+
+289
+00:19:52,232 --> 00:19:55,652
+‎<i>已按照协议将资料发送给您了<i>
+<i>As agreed, I've sent you an e-mail with the payment details.</i>
+
+290
+00:19:55,736 --> 00:19:57,487
+‎<i>还有，也许您应该多加考虑一下？<i>
+<i>Also, perhaps you've had time to think?</i>
+
+291
+00:19:57,571 --> 00:19:58,780
+<i>请及时联系我<i>
+<i>Do let me know.</i>
+
+292
+00:19:58,864 --> 00:20:00,866
+<i>你只要联系我，我们马上就可以开始协商<i>
+<i>Just say the word and we'll begin making arrangements</i>
+
+293
+00:20:00,949 --> 00:20:03,327
+<i>给大卫转学的事项<i>
+<i>for David's transfer to another institution.</i>
+
+294
+00:20:03,410 --> 00:20:05,746
+<i>请注意，如果您想继续家电使用合约<i>
+<i>Please note.To maintain your utilities contract,</i>
+
+295
+00:20:05,829 --> 00:20:08,498
+<i>‎您需要支付500欧的罚金<i>
+<i>you must pay a penalty of 500 euro-dollars</i>
+
+296
+00:20:08,582 --> 00:20:12,377
+‎<i>外加逾期款项和滞纳金<i>
+<i>in addition to any past due amounts and late fees.</i>
+
+297
+00:20:12,461 --> 00:20:14,379
+<i>‎若持续未缴</i>
+<i>If you cannot pay by the deadline,</i>
+
+298
+00:20:14,463 --> 00:20:17,966
+<i> 您的供电服务将被关闭</i>
+<i>your services will be terminated in the following order…</i>
+
+299
+00:20:18,050 --> 00:20:20,719
+<i>创伤小组</i>
+<i>Trauma Team.</i>
+<i>‎请前方立即让出通路</i>
+<i>Clear a path immediately.</i>
+
+300
+00:20:20,802 --> 00:20:22,846
+-<i>...创伤...</i>
+-<i>…medical…</i>
+-<i>叮叮，马丁内斯！</i>
+-<i>Ding-ding, Martinez!</i>
+
+301
+00:20:22,930 --> 00:20:24,932
+<i>我又来了，到时间了.</i>
+<i>Me again. Time's up.</i>
+
+302
+00:20:25,015 --> 00:20:27,226
+<i>该交房租了</i>
+<i>Rent's long past due.</i>
+
+303
+00:20:27,309 --> 00:20:29,895
+<i>你再他妈的这样我可不止要换门锁</i>
+<i>Keep this shit up and I won't just change your lock,</i>
+
+304
+00:20:29,978 --> 00:20:31,951
+<i>我会直接把你们赶出去</i>
+<i>I'll throw your ass out</i>
+
+601
+00:20:31,952 --> 00:20:32,981
+</i>让你们露宿街头，明白了吗？</i>
+<i>on the street. You feel me?</i>
+
+305
+00:20:49,331 --> 00:20:52,793
+昨天我给你看的植入体，‎你说能卖一万？
+The implant I showed you,you said you'd take it off me for 10K?
+
+306
+00:20:53,877 --> 00:20:56,255
+现在六千？你昨天才说一万！
+Six now? Said ten yesterday, choom!
+
+307
+00:20:56,338 --> 00:20:58,382
+拜托，才他妈过了一天而已.
+Come on. That's just one fucking day.
+
+308
+00:20:58,465 --> 00:21:00,634
+咱们可都心知肚明那东西远不止那个价
+And we both know that it's worth way more!
+
+309
+00:21:00,717 --> 00:21:02,886
+当然，我调查过这个，并且我--
+Hell yeah, I looked into it, and I--
+
+310
+00:21:05,472 --> 00:21:08,558
+什么？好啊，去你妈的！混蛋.
+Oh, yeah? Well, fuck you too! Bitch.
+279
+00:21:10,102 --> 00:21:14,231
+‎（来电：胜男）
+
+311
+00:21:14,356 --> 00:21:17,359
+<i>‎我是胜男 听说你妈妈死了<i>
+<i>Katsuo here. I heard about your mom.</i>
+
+312
+00:21:17,442 --> 00:21:21,113
+<i>‎我知道我该向你致以哀悼<i>
+<i>I could offer my sympathies,</i>
+<i>‎但我真的没法同情你<i>
+<i>but find it hard to sympathize.</i>
+
+313
+00:21:21,196 --> 00:21:23,282
+<i>天知道她都忍耐了些什么<i>
+<i>God only knows what she had to endure</i>
+
+314
+00:21:23,365 --> 00:21:26,285
+<i>为了把她的白眼狼儿子送进和他无缘的荒坂学院<i>
+<i>to send her delinquent son to an Academy he doesn't belong at.</i>
+
+315
+00:21:27,035 --> 00:21:29,454
+<i>她的那些法子都肮脏得难以言表<i>
+<i>Her methods couldn't have been noble</i>
+
+316
+00:21:29,538 --> 00:21:33,583
+<i>结果死在一场车祸里，太无聊了<i>
+<i>if she died in a car accident. So mundane.</i>
+
+317
+00:21:33,667 --> 00:21:34,710
+<i>但你知道吗？<i>
+<i>But you know?</i>
+
+318
+00:21:34,793 --> 00:21:37,796
+<i>报应。这是一个教训，大卫<i>
+<i>Karma. There's a lesson in this, David.</i>
+
+319
+00:21:39,131 --> 00:21:41,967
+<i>‎‎你母亲偏离了她的路妄图跨越阶层，然后她死了<i>
+<i>Your mother tried to live beyond her means and died.</i>
+
+320
+00:21:42,718 --> 00:21:44,052
+<i>前车之鉴，后车之师</i>
+<i>Don't make the same mistake.</i>
+287
+00:21:57,357 --> 00:21:58,150
+‎（访客登门）
+321
+00:22:00,610 --> 00:22:02,654
+‎搞什么鬼，草，谁啊？
+Christ. The hell. Who is that?
+
+322
+00:22:03,322 --> 00:22:05,657
+‎是你啊 大卫
+David, hey.
+
+323
+00:22:06,992 --> 00:22:08,785
+‎那就是斯安威斯坦吗？
+That the big bad Sandy?
+
+324
+00:22:08,869 --> 00:22:12,372
+‎这座城市没有任何一个警察或中间人不在搜罗这个美人
+Not a badge or fixer in town who's not looking for that beauty.
+
+325
+00:22:12,456 --> 00:22:14,166
+我告诉过你了...
+I told you though…
+
+326
+00:22:14,249 --> 00:22:18,086
+‎没人敢从你手上买这玩意
+ain't gonna find anyone that's willing to take it off your hands.
+
+327
+00:22:18,170 --> 00:22:20,672
+‎我不是来卖的
+I'm not here to sell.
+
+328
+00:22:20,756 --> 00:22:25,177
+我想把它装入我的体内，是时候他妈的好好改造一下自己了
+I want this fused here.'Bout time I chrome the fuck up.
