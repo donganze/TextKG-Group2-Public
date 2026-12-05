@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-10_补表.py —— 补出汇报要用的剩余明细表（星级、交叉、弹幕、长评、英文字轨）
+10_补表.py —— 补出汇报要用的剩余明细表（星级、交叉、弹幕、长评）
 口径与 07_初步分析.py 完全一致，跑完与 指标.csv 对得上。
 输出（06_分析结果/）：
-  星级分布.csv、交叉提及.csv、弹幕统计.csv、弹幕高频词.csv、长评主题词.csv、英文字轨统计.csv
+  星级分布.csv、交叉提及.csv、弹幕统计.csv、弹幕关键词.csv、弹幕高频词.csv、长评主题词.csv
+  英文轨相关表见 11_英文轨补全.py
 """
 import csv
 import re
@@ -127,31 +128,12 @@ def task_long_reviews():
     return rows
 
 
-def task_english():
-    rows = []
-    for s in ("S1", "S2"):
-        d = SUB / s / "clean_en"
-        if not d.exists():
-            rows.append([s, 0, 0, 0, 0, ""])
-            continue
-        full = d / f"{s}_EN_全文.txt"
-        files = [full] if full.exists() else sorted(d.glob("第*集.txt"))
-        text = "\n".join(p.read_text(encoding="utf-8", errors="ignore") for p in files)
-        words = len(re.findall(r"[A-Za-z']+", text))
-        def hit(w):
-            return len(re.findall(r"(?<![A-Za-z])" + w + r"(?![A-Za-z])", text))
-        rows.append([s, words, hit("David"), hit("King"), hit("Capri")])
-    write_csv("英文字轨统计.csv", ["季", "英文词数", "David", "King", "Capri"], rows)
-    return rows
-
-
 def main():
     print("星级：", task_stars())
     print("交叉：", task_cross())
     print("弹幕：", task_danmaku())
     print("弹幕关键词：", task_danmaku_keywords()[:6])
     print("长评：", len(task_long_reviews()), "行")
-    print("英文：", task_english())
     print("输出：", OUT)
 
 
