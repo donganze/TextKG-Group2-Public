@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 SK = Path(r"D:\工作区1\dsh-browser-install\pnpm-store\v11\projects\f0376bbf900ca7cd0a51ec3d3d8f3cdf\node_modules\dsh-guizang-design\skills\guizang-ppt-skill")
-OUT = Path(r"C:\Users\donganze\Desktop\texthomework\结课作业\汇报网页")
+OUT = Path(r"C:\Users\donganze\Desktop\texthomework\信管2503董安泽202521054070\结课作业\汇报网页")
 IMG = OUT / "images"
 
 html = (SK / "assets" / "template.html").read_text(encoding="utf-8")
